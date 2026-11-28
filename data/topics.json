@@ -1,50 +1,6 @@
 {
   "topics": [
     {
-      "id": "5ad12dd098fc2300",
-      "title": "Okapi",
-      "summary": "AI agents that fix API breaking changes in your repos Discussion | Link",
-      "url": "https://www.producthunt.com/products/okapi-2",
-      "source": "www.producthunt.com",
-      "published": "2026-10-15T09:03:34-07:00",
-      "discovered_at": "2026-11-06T06:42:58.505571+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "68783ba29b625137",
-      "title": "Tao Browser",
-      "summary": "Private browser with a separate login for every company Discussion | Link",
-      "url": "https://www.producthunt.com/products/tao-browser",
-      "source": "www.producthunt.com",
-      "published": "2026-11-02T20:35:21-08:00",
-      "discovered_at": "2026-11-06T06:42:58.505705+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "e9009c9d308a6b47",
-      "title": "DearCameo",
-      "summary": "Social network where only the dead have accounts — DearMate Discussion | Link",
-      "url": "https://www.producthunt.com/products/dearcameo",
-      "source": "www.producthunt.com",
-      "published": "2026-11-03T08:47:22-08:00",
-      "discovered_at": "2026-11-06T06:42:58.505860+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "c61e7b1cd5c604b5",
-      "title": "MCPCore",
-      "summary": "Build and host MCP servers with no-code workflows Discussion | Link",
-      "url": "https://www.producthunt.com/products/mcpcore",
-      "source": "www.producthunt.com",
-      "published": "2026-10-31T12:36:00-07:00",
-      "discovered_at": "2026-11-06T06:42:58.505975+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "6d17f4b98e0463c2",
       "title": "Bambu Lab H3C",
       "summary": "Print multi-material projects faster and easier Discussion | Link",
@@ -10997,6 +10953,50 @@
       "source": "www.producthunt.com",
       "published": "2026-11-27T14:38:08-08:00",
       "discovered_at": "2026-11-28T08:04:29.717494+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "f9b82d561b55cea7",
+      "title": "Wender Desktop",
+      "summary": "A 100% free Paper alternative Discussion | Link",
+      "url": "https://www.producthunt.com/products/wender",
+      "source": "www.producthunt.com",
+      "published": "2026-11-27T09:15:03-08:00",
+      "discovered_at": "2026-11-28T20:00:44.110865+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "2dabe7b5f78c0120",
+      "title": "RankTheSearch",
+      "summary": "Make the TikTok posts your buyers are already searching for Discussion | Link",
+      "url": "https://www.producthunt.com/products/rankthesearch",
+      "source": "www.producthunt.com",
+      "published": "2026-11-27T13:53:53-08:00",
+      "discovered_at": "2026-11-28T20:00:44.110292+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "73418ee1660e90f3",
+      "title": "NOVA",
+      "summary": "Development to deployment, and everything after. Discussion | Link",
+      "url": "https://www.producthunt.com/products/nova-26",
+      "source": "www.producthunt.com",
+      "published": "2026-11-27T05:04:35-08:00",
+      "discovered_at": "2026-11-28T20:00:44.110515+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "1f8cf38c24afe3ad",
+      "title": "Tallhorn",
+      "summary": "A native MongoDB® client where AI agents ask before writing Discussion | Link",
+      "url": "https://www.producthunt.com/products/tallhorn",
+      "source": "www.producthunt.com",
+      "published": "2026-11-22T05:31:17-08:00",
+      "discovered_at": "2026-11-28T20:00:44.110730+00:00",
       "score": 22.2,
       "status": "new"
     }
