@@ -1,17 +1,6 @@
 {
   "topics": [
     {
-      "id": "6d17f4b98e0463c2",
-      "title": "Bambu Lab H3C",
-      "summary": "Print multi-material projects faster and easier Discussion | Link",
-      "url": "https://www.producthunt.com/products/bambu-lab-h3c",
-      "source": "www.producthunt.com",
-      "published": "2026-11-03T18:19:41-08:00",
-      "discovered_at": "2026-11-06T06:42:58.506083+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "aec08737ac6e51b5",
       "title": "Nock",
       "summary": "A notch for Windows, in 1 MB of Rust Discussion | Link",
@@ -10998,6 +10987,17 @@
       "published": "2026-11-22T05:31:17-08:00",
       "discovered_at": "2026-11-28T20:00:44.110730+00:00",
       "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "60f4d31e83afe249",
+      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+      "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+      "source": "science.nasa.gov",
+      "published": "Sun, 29 Nov 2026 05:05:00 +0000",
+      "discovered_at": "2026-11-29T07:25:12.154174+00:00",
+      "score": 28.2,
       "status": "new"
     }
   ]
