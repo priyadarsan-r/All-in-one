@@ -389,6 +389,21 @@
       "script_id": "cd-aff8bef07e825c2f",
       "video": "output/cd-aff8bef07e825c2f-SILENT-REVIEW.mp4",
       "status": "review_required"
+    },
+    {
+      "script_id": "cd-3ceb51cfed67a3c6",
+      "video": "output/cd-3ceb51cfed67a3c6-SILENT-REVIEW.mp4",
+      "status": "review_required"
+    },
+    {
+      "script_id": "cd-386ceca26b5038a0",
+      "video": "output/cd-386ceca26b5038a0-SILENT-REVIEW.mp4",
+      "status": "review_required"
+    },
+    {
+      "script_id": "cd-1cd8d2b53f0cef25",
+      "video": "output/cd-1cd8d2b53f0cef25-SILENT-REVIEW.mp4",
+      "status": "review_required"
     }
   ]
 }

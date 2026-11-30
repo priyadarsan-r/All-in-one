@@ -3041,6 +3041,123 @@
       "created_at": "2026-11-29T07:43:02.470641+00:00",
       "status": "rendered",
       "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: CadYam",
+      "narration": "Here's something worth discovering. CadYam. Design homes, fashion, videos, and more with your AI agent Discussion | Link. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "CadYam — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "CadYam",
+          "visual_query": "CadYam",
+          "duration": 8
+        },
+        {
+          "text": "Design homes, fashion, videos, and more with your AI agent Discussion | Link",
+          "visual_query": "CadYam visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "CadYam"
+      ],
+      "sources": [
+        "https://www.producthunt.com/products/cadyam"
+      ],
+      "needs_human_review": true,
+      "id": "cd-3ceb51cfed67a3c6",
+      "topic_id": "3ceb51cfed67a3c6",
+      "created_at": "2026-11-30T08:43:30.526945+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "narration": "Here's something worth discovering. NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25. NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency&#8217;s Northrop Grumman Commercial Resupply Serv. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25 — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+          "visual_query": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+          "duration": 8
+        },
+        {
+          "text": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Sta",
+          "visual_query": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25 visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25"
+      ],
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-386ceca26b5038a0",
+      "topic_id": "386ceca26b5038a0",
+      "created_at": "2026-11-30T08:43:30.526982+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: TIL that Lycia Naff who briefly appeared in 1990 movie Total Recall as a three-breasted sex worker subsequently received a flood of media inquiries and invitations to talk shows including from Johnny Carson. She turned them all down and regretted it afterwards.",
+      "narration": "Here's something worth discovering. TIL that Lycia Naff who briefly appeared in 1990 movie Total Recall as a three-breasted sex worker subsequently received a flood of media inquiries and invitations to talk shows including from Johnny Carson. She turned them all down and regretted it afterwards.. &#32; submitted by &#32; /u/PeasantLich [link] &#32; [comments]. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "TIL that Lycia Naff who briefly appeared in 1990 movie Total Recall as a three-breasted sex worker subsequently received a flood of media inquiries and invitations to talk shows including from Johnny Carson. She turned them all down and regretted it afterwards. — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "TIL that Lycia Naff who briefly appeared in 1990 movie Total Recall as a three-breasted sex worker subsequently received a flood of media inquiries and invitations to talk shows including from Johnny Carson. She turned them all down and regretted it afterwards.",
+          "visual_query": "TIL that Lycia Naff who briefly appeared in 1990 movie Total Recall as a three-breasted sex worker subsequently received a flood of media inquiries and invitations to talk shows including from Johnny Carson. She turned them all down and regretted it afterwards.",
+          "duration": 8
+        },
+        {
+          "text": "&#32; submitted by &#32; /u/PeasantLich [link] &#32; [comments]",
+          "visual_query": "TIL that Lycia Naff who briefly appeared in 1990 movie Total Recall as a three-breasted sex worker subsequently received a flood of media inquiries and invitations to talk shows including from Johnny Carson. She turned them all down and regretted it afterwards. visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "TIL that Lycia Naff who briefly appeared in 1990 movie Total Recall as a three-breasted sex worker subsequently received a flood of media inquiries and invitations to talk shows including from Johnny Carson. She turned them all down and regretted it afterwards."
+      ],
+      "sources": [
+        "https://www.reddit.com/r/todayilearned/comments/1xrpp9a/til_that_lycia_naff_who_briefly_appeared_in_1990/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-1cd8d2b53f0cef25",
+      "topic_id": "1cd8d2b53f0cef25",
+      "created_at": "2026-11-30T08:43:30.527001+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
     }
   ]
 }

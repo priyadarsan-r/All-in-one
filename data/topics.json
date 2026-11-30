@@ -1,105 +1,6 @@
 {
   "topics": [
     {
-      "id": "a8422f62348fa856",
-      "title": "TraceX",
-      "summary": "The AI engineer for your production issues Discussion | Link",
-      "url": "https://www.producthunt.com/products/tracex",
-      "source": "www.producthunt.com",
-      "published": "2026-11-05T00:53:29-08:00",
-      "discovered_at": "2026-11-06T19:23:39.591816+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "677152a33e65746d",
-      "title": "Cursor Craft",
-      "summary": "Custom cursors for Mac Discussion | Link",
-      "url": "https://www.producthunt.com/products/cursor-craft",
-      "source": "www.producthunt.com",
-      "published": "2026-11-05T17:53:45-08:00",
-      "discovered_at": "2026-11-06T19:23:39.590713+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "27e72c518fa6b67a",
-      "title": "pwned.coffee",
-      "summary": "A live board of security flaws Discussion | Link",
-      "url": "https://www.producthunt.com/products/pwned-coffee",
-      "source": "www.producthunt.com",
-      "published": "2026-11-05T02:27:12-08:00",
-      "discovered_at": "2026-11-06T19:23:39.591077+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "371ba4000f3235ef",
-      "title": "PostMyPace",
-      "summary": "Turn your run into a ready-to-post Instagram Story or Reel Discussion | Link",
-      "url": "https://www.producthunt.com/products/postmypace",
-      "source": "www.producthunt.com",
-      "published": "2026-11-05T05:26:15-08:00",
-      "discovered_at": "2026-11-06T19:23:39.591125+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "2e241168bb5b4e20",
-      "title": "Openroster",
-      "summary": "Which \"Open\" companies are actually open source Discussion | Link",
-      "url": "https://www.producthunt.com/products/openroster",
-      "source": "www.producthunt.com",
-      "published": "2026-11-05T06:19:55-08:00",
-      "discovered_at": "2026-11-06T19:23:39.591167+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "4901983da390a153",
-      "title": "Shipnoted",
-      "summary": "Changelog + feedback board for closing the loop on your git Discussion | Link",
-      "url": "https://www.producthunt.com/products/shipnoted",
-      "source": "www.producthunt.com",
-      "published": "2026-11-05T10:10:18-08:00",
-      "discovered_at": "2026-11-06T19:23:39.591207+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "f3b12dfd79f63561",
-      "title": "Meshia",
-      "summary": "Your autonomous research lab Discussion | Link",
-      "url": "https://www.producthunt.com/products/meshia",
-      "source": "www.producthunt.com",
-      "published": "2026-09-08T20:42:27-07:00",
-      "discovered_at": "2026-11-06T19:23:39.591246+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "f4f77169576fc9c3",
-      "title": "Chronos DB",
-      "summary": "The database for the autonomous AI era. Discussion | Link",
-      "url": "https://www.producthunt.com/products/chronos-db",
-      "source": "www.producthunt.com",
-      "published": "2026-11-04T06:55:53-08:00",
-      "discovered_at": "2026-11-06T19:23:39.591321+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "24b51256929f9850",
-      "title": "Textwhisk",
-      "summary": "Turn selected text into quick actions on your Mac Discussion | Link",
-      "url": "https://www.producthunt.com/products/textwhisk",
-      "source": "www.producthunt.com",
-      "published": "2026-11-03T23:13:12-08:00",
-      "discovered_at": "2026-11-06T19:23:39.591358+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "0a800d80aca4e36c",
       "title": "Kivo",
       "summary": "Free on device dictation for any Mac app and AI agent Discussion | Link",
@@ -1769,7 +1670,7 @@
       "published": "2026-11-09T11:52:04+00:00",
       "discovered_at": "2026-11-09T22:20:59.184825+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "7ba460ec82063709",
@@ -10789,7 +10690,7 @@
       "published": "2026-11-23T11:35:55-08:00",
       "discovered_at": "2026-11-30T08:19:03.010435+00:00",
       "score": 33.5,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "386ceca26b5038a0",
@@ -10800,7 +10701,7 @@
       "published": "Sun, 29 Nov 2026 20:17:39 +0000",
       "discovered_at": "2026-11-30T08:19:03.537885+00:00",
       "score": 30.5,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "ab530ce4dad21467",
@@ -10997,6 +10898,105 @@
       "source": "www.producthunt.com",
       "published": "2026-11-25T14:27:36-08:00",
       "discovered_at": "2026-11-30T08:19:03.009951+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "5b3cad766a68a4ce",
+      "title": "Kogvio 2.0",
+      "summary": "The System-Wide AI Vision Copilot Discussion | Link",
+      "url": "https://www.producthunt.com/products/kogvio",
+      "source": "www.producthunt.com",
+      "published": "2026-11-29T11:43:13-08:00",
+      "discovered_at": "2026-11-30T08:43:29.845416+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "39cdbcb530e9cc77",
+      "title": "MAI Cyber 2 Flash",
+      "summary": "Microsoft’s low-cost security AI with a 1M-token context Discussion | Link",
+      "url": "https://www.producthunt.com/products/mai-image-2-3",
+      "source": "www.producthunt.com",
+      "published": "2026-11-18T08:19:04-08:00",
+      "discovered_at": "2026-11-30T08:43:29.845661+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "fe5877caa7d6248c",
+      "title": "Episode",
+      "summary": "Import Claude or Figma pages and A/B test them live Discussion | Link",
+      "url": "https://www.producthunt.com/products/episode-2",
+      "source": "www.producthunt.com",
+      "published": "2026-11-23T07:55:39-08:00",
+      "discovered_at": "2026-11-30T08:43:29.845802+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "ec4d5f3354241893",
+      "title": "HeyDot",
+      "summary": "Say \"Hey\" + your dot's name and ChatGPT picks up Discussion | Link",
+      "url": "https://www.producthunt.com/products/heydot",
+      "source": "www.producthunt.com",
+      "published": "2026-11-29T14:15:54-08:00",
+      "discovered_at": "2026-11-30T08:43:29.845958+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "07dadfe5b44eab14",
+      "title": "Rystic",
+      "summary": "Realistic API simulators for testing your agents Discussion | Link",
+      "url": "https://www.producthunt.com/products/rystic",
+      "source": "www.producthunt.com",
+      "published": "2026-11-27T14:38:21-08:00",
+      "discovered_at": "2026-11-30T08:43:29.846067+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "9e77133dd976f1d6",
+      "title": "Superserve",
+      "summary": "Virtual machines for long-running agents Discussion | Link",
+      "url": "https://www.producthunt.com/products/superserve",
+      "source": "www.producthunt.com",
+      "published": "2026-11-27T14:38:18-08:00",
+      "discovered_at": "2026-11-30T08:43:29.846184+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "08c794f923dbdb7e",
+      "title": "Fere AI 2.0",
+      "summary": "Pick an AI agent, fund it, and it trades for you 24/7 Discussion | Link",
+      "url": "https://www.producthunt.com/products/fere-ai",
+      "source": "www.producthunt.com",
+      "published": "2026-11-25T15:29:23-08:00",
+      "discovered_at": "2026-11-30T08:43:29.846312+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "5e8d4e77979f5654",
+      "title": "6:30",
+      "summary": "A calculator that actually sets alarms Discussion | Link",
+      "url": "https://www.producthunt.com/products/6-30",
+      "source": "www.producthunt.com",
+      "published": "2026-11-29T18:19:16-08:00",
+      "discovered_at": "2026-11-30T08:43:29.846417+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "4432d4169e2bbbd6",
+      "title": "Alpenglow Bathes Himalayas in Gold",
+      "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+      "source": "science.nasa.gov",
+      "published": "Mon, 30 Nov 2026 05:01:00 +0000",
+      "discovered_at": "2026-11-30T08:43:30.224327+00:00",
       "score": 22.2,
       "status": "new"
     }
