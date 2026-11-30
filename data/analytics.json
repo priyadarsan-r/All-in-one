@@ -129,6 +129,11 @@
       "collected_at": "2026-11-28T23:43:43.853516+00:00",
       "published_count": 0,
       "note": "No platform performance metrics queried yet; add Insights/YouTube Analytics scopes."
+    },
+    {
+      "collected_at": "2026-11-30T00:22:55.430572+00:00",
+      "published_count": 0,
+      "note": "No platform performance metrics queried yet; add Insights/YouTube Analytics scopes."
     }
   ]
 }
