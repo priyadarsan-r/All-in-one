@@ -1,226 +1,6 @@
 {
   "topics": [
     {
-      "id": "2158f96892db530c",
-      "title": "TIL that The People's Republic of China leases Giant Pandas to zoos around the world for around $1Million per panda. Any cubs born from leased Pandas remain the property of the PRC.",
-      "summary": "&#32; submitted by &#32; /u/Crocs_of_Steel [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xprrut/til_that_the_peoples_republic_of_china_leases/",
-      "source": "www.reddit.com",
-      "published": "2026-11-06T23:43:18+00:00",
-      "discovered_at": "2026-11-07T05:57:13.158049+00:00",
-      "score": 28.2,
-      "status": "scripted"
-    },
-    {
-      "id": "e4c73fa71b53408f",
-      "title": "TIL that in 1960, scientists published a paper in Science predicting that the world's population would reach infinity on Friday, November 13, 2026. They picked the date partly because it was the lead author's birthday.",
-      "summary": "&#32; submitted by &#32; /u/DerpyPai [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xplv0g/til_that_in_1960_scientists_published_a_paper_in/",
-      "source": "www.reddit.com",
-      "published": "2026-11-06T19:31:07+00:00",
-      "discovered_at": "2026-11-07T05:57:13.158586+00:00",
-      "score": 28.2,
-      "status": "scripted"
-    },
-    {
-      "id": "2622ef181baf4a7b",
-      "title": "TIL Richard Nixon's daughter, Julie Nixon, has been married to Dwight D. Eisenhower's grandson since 1968",
-      "summary": "&#32; submitted by &#32; /u/tandyman234 [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xpu2ru/til_richard_nixons_daughter_julie_nixon_has_been/",
-      "source": "www.reddit.com",
-      "published": "2026-11-07T01:32:45+00:00",
-      "discovered_at": "2026-11-07T05:57:13.157907+00:00",
-      "score": 26.0,
-      "status": "new"
-    },
-    {
-      "id": "44072f49185b71ff",
-      "title": "Any Video to Text",
-      "summary": "Paste a video link, get the transcript in seconds Discussion | Link",
-      "url": "https://www.producthunt.com/products/any-video-to-text",
-      "source": "www.producthunt.com",
-      "published": "2026-11-03T11:34:34-08:00",
-      "discovered_at": "2026-11-07T05:57:11.727382+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "4e2f37648ac62e08",
-      "title": "Letterpress-1",
-      "summary": "One script install to automate growth for your website Discussion | Link",
-      "url": "https://www.producthunt.com/products/letterpress-1",
-      "source": "www.producthunt.com",
-      "published": "2026-11-05T23:15:25-08:00",
-      "discovered_at": "2026-11-07T05:57:11.725811+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "5060214cc3f6022f",
-      "title": "Turnstone",
-      "summary": "Grok Bot alternative that runs on your AI, completely free Discussion | Link",
-      "url": "https://www.producthunt.com/products/turnstone",
-      "source": "www.producthunt.com",
-      "published": "2026-08-19T21:40:12-07:00",
-      "discovered_at": "2026-11-07T05:57:11.726068+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "4290a22f1dae773b",
-      "title": "Tobira Site Agent",
-      "summary": "Turn your website into an AI agent that sells to AI agents Discussion | Link",
-      "url": "https://www.producthunt.com/products/tobira-ai",
-      "source": "www.producthunt.com",
-      "published": "2026-10-24T04:25:07-07:00",
-      "discovered_at": "2026-11-07T05:57:11.726216+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "78f443367748fbc2",
-      "title": "MacDupl",
-      "summary": "Run every account in its own app Discussion | Link",
-      "url": "https://www.producthunt.com/products/macdupl-run-every-acc-in-its-own-app",
-      "source": "www.producthunt.com",
-      "published": "2026-11-05T14:47:07-08:00",
-      "discovered_at": "2026-11-07T05:57:11.728065+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "0f1f96e6a6b80e4a",
-      "title": "crystl",
-      "summary": "multitasking terminal for AI coding agents, built for macOS Discussion | Link",
-      "url": "https://www.producthunt.com/products/crystl-multitasking-terminal",
-      "source": "www.producthunt.com",
-      "published": "2026-11-05T18:44:33-08:00",
-      "discovered_at": "2026-11-07T05:57:11.726372+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "fe0e0a0f939890d6",
-      "title": "Mechvibes 3",
-      "summary": "Give your keyboard and mouse any sound you like Discussion | Link",
-      "url": "https://www.producthunt.com/products/mechvibes",
-      "source": "www.producthunt.com",
-      "published": "2026-10-30T09:02:11-07:00",
-      "discovered_at": "2026-11-07T05:57:11.726497+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "fd320e3a11a74447",
-      "title": "Datastripes Data Stories",
-      "summary": "Turn any spreadsheet into a data story in seconds Discussion | Link",
-      "url": "https://www.producthunt.com/products/datastripes",
-      "source": "www.producthunt.com",
-      "published": "2026-11-04T05:49:01-08:00",
-      "discovered_at": "2026-11-07T05:57:11.726614+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "1d20a812b1c26018",
-      "title": "Alysis Code",
-      "summary": "Open-source AI coding agent Discussion | Link",
-      "url": "https://www.producthunt.com/products/alysis-code",
-      "source": "www.producthunt.com",
-      "published": "2026-11-03T04:47:30-08:00",
-      "discovered_at": "2026-11-07T05:57:11.726740+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "9301b0c482398804",
-      "title": "EdgeBar",
-      "summary": "Control your Mac’s volume and brightness from the trackpad Discussion | Link",
-      "url": "https://www.producthunt.com/products/edgebar",
-      "source": "www.producthunt.com",
-      "published": "2026-11-02T03:39:27-08:00",
-      "discovered_at": "2026-11-07T05:57:11.726860+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "ac092e615c659f1d",
-      "title": "Koltrix",
-      "summary": "Your whole email stack, run by agents you control. Discussion | Link",
-      "url": "https://www.producthunt.com/products/koltrix",
-      "source": "www.producthunt.com",
-      "published": "2026-11-04T00:18:39-08:00",
-      "discovered_at": "2026-11-07T05:57:11.726991+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "e7aee0d049705ef2",
-      "title": "OrgSync",
-      "summary": "Company brain for Claude, ChatGPT & Codex teams Discussion | Link",
-      "url": "https://www.producthunt.com/products/orgsync-2",
-      "source": "www.producthunt.com",
-      "published": "2026-11-04T07:12:38-08:00",
-      "discovered_at": "2026-11-07T05:57:11.727117+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "a1939ac12d1077bb",
-      "title": "Winq",
-      "summary": "Focus on a window or display you're looking at Discussion | Link",
-      "url": "https://www.producthunt.com/products/winq",
-      "source": "www.producthunt.com",
-      "published": "2026-10-31T13:14:14-07:00",
-      "discovered_at": "2026-11-07T05:57:11.727243+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "ebda39a7e8f5ac53",
-      "title": "SafeGrd",
-      "summary": "Safae database backups that AI can restore but not delete Discussion | Link",
-      "url": "https://www.producthunt.com/products/safegrd",
-      "source": "www.producthunt.com",
-      "published": "2026-11-02T03:51:56-08:00",
-      "discovered_at": "2026-11-07T05:57:11.727495+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "f0fc77a2cd1af314",
-      "title": "BuildFerry",
-      "summary": "Install iOS test builds on any iPhone with one link Discussion | Link",
-      "url": "https://www.producthunt.com/products/buildferry",
-      "source": "www.producthunt.com",
-      "published": "2026-11-05T09:46:58-08:00",
-      "discovered_at": "2026-11-07T05:57:11.727719+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "fb841f7524343004",
-      "title": "Plainmail",
-      "summary": "Real email on every domain you own, for $5 a month flat Discussion | Link",
-      "url": "https://www.producthunt.com/products/plainmail",
-      "source": "www.producthunt.com",
-      "published": "2026-11-05T10:55:10-08:00",
-      "discovered_at": "2026-11-07T05:57:11.727839+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "2ded0adc127fb0cf",
-      "title": "APOD: 2026 November 7 – De Gerlache-Kocher Massif",
-      "summary": "APOD Science APOD APOD: 2026 November 7 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. De Gerlache-Kocher Massif [&#8230;]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-7-de-gerlache-kocher-massif/",
-      "source": "science.nasa.gov",
-      "published": "Sat, 07 Nov 2026 05:05:00 +0000",
-      "discovered_at": "2026-11-07T06:14:39.861063+00:00",
-      "score": 28.2,
-      "status": "scripted"
-    },
-    {
       "id": "1045d20d2950c22c",
       "title": "OpenVisio",
       "summary": "One workspace for your team and its AI coding agents Discussion | Link",
@@ -1670,7 +1450,7 @@
       "published": "Mon, 09 Nov 2026 16:56:29 +0000",
       "discovered_at": "2026-11-09T22:20:59.914941+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "09817fb72b5c0217",
@@ -2088,7 +1868,7 @@
       "published": "Tue, 10 Nov 2026 05:05:00 +0000",
       "discovered_at": "2026-11-10T07:30:26.124575+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "f8805c4a5faa5e64",
@@ -2352,7 +2132,7 @@
       "published": "2026-11-10T18:40:44+00:00",
       "discovered_at": "2026-11-10T19:43:09.197900+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "6d7a71f747c137a9",
@@ -10998,6 +10778,226 @@
       "published": "Mon, 30 Nov 2026 16:16:57 +0000",
       "discovered_at": "2026-12-01T02:00:22.313987+00:00",
       "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "129c8fa0d0dfa6db",
+      "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+      "summary": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+      "source": "science.nasa.gov",
+      "published": "Tue, 01 Dec 2026 05:05:00 +0000",
+      "discovered_at": "2026-12-01T16:21:48.981908+00:00",
+      "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "d43b641d064411b7",
+      "title": "Hexby.ai",
+      "summary": "Design directly in your codebase with your agents & team Discussion | Link",
+      "url": "https://www.producthunt.com/products/hexby-ai",
+      "source": "www.producthunt.com",
+      "published": "2026-11-24T21:40:03-08:00",
+      "discovered_at": "2026-12-01T16:21:48.391899+00:00",
+      "score": 27.5,
+      "status": "new"
+    },
+    {
+      "id": "26abad04a933d463",
+      "title": "Dear Santa",
+      "summary": "Personalized Santa video that says your child's name Discussion | Link",
+      "url": "https://www.producthunt.com/products/dear-santa-2",
+      "source": "www.producthunt.com",
+      "published": "2026-11-20T10:33:20-08:00",
+      "discovered_at": "2026-12-01T16:21:48.391496+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "0b19b67c4a9ee8b6",
+      "title": "VideoGen ChatGPT Plugin",
+      "summary": "Generate and edit videos in ChatGPT; ChatGPT video generator Discussion | Link",
+      "url": "https://www.producthunt.com/products/videogen",
+      "source": "www.producthunt.com",
+      "published": "2026-11-25T13:03:59-08:00",
+      "discovered_at": "2026-12-01T16:21:48.392599+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "68cfd6d8df7260c3",
+      "title": "Hope You Come",
+      "summary": "Beautiful event invitations in a few clicks or via MCP Discussion | Link",
+      "url": "https://www.producthunt.com/products/hope-you-come",
+      "source": "www.producthunt.com",
+      "published": "2026-11-19T16:41:34-08:00",
+      "discovered_at": "2026-12-01T16:21:48.391264+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "fca699367d40a714",
+      "title": "KCAP Desktop App",
+      "summary": "Shared memory for coding agents, on your own machine Discussion | Link",
+      "url": "https://www.producthunt.com/products/capacitor-shared-mem-for-coding-agents",
+      "source": "www.producthunt.com",
+      "published": "2026-11-23T08:56:27-08:00",
+      "discovered_at": "2026-12-01T16:21:48.391424+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "953859ba7a958c72",
+      "title": "Apple Music Replay ’26",
+      "summary": "Your 2026 in music, and every year before it Discussion | Link",
+      "url": "https://www.producthunt.com/products/apple",
+      "source": "www.producthunt.com",
+      "published": "2026-11-30T19:47:03-08:00",
+      "discovered_at": "2026-12-01T16:21:48.391829+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "83540f3aa221be78",
+      "title": "Gander",
+      "summary": "Your own hands-free tour guide. Just look and ask! Discussion | Link",
+      "url": "https://www.producthunt.com/products/gander",
+      "source": "www.producthunt.com",
+      "published": "2026-10-13T06:48:58-07:00",
+      "discovered_at": "2026-12-01T16:21:48.392542+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "90a652d73dd433a4",
+      "title": "Nor’easter Churns Atlantic Waters",
+      "summary": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+      "source": "science.nasa.gov",
+      "published": "Tue, 01 Dec 2026 05:00:00 +0000",
+      "discovered_at": "2026-12-01T16:21:48.982121+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "c9befe75f8927a5a",
+      "title": "Reckon",
+      "summary": "a natural-language calculator Discussion | Link",
+      "url": "https://www.producthunt.com/products/reckon-2",
+      "source": "www.producthunt.com",
+      "published": "2026-11-30T06:30:52-08:00",
+      "discovered_at": "2026-12-01T16:21:48.390969+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "f0b38a5b957f69b8",
+      "title": "Upgaze",
+      "summary": "A teleprompter in your MacBook's notch, right by the camera Discussion | Link",
+      "url": "https://www.producthunt.com/products/upgaze",
+      "source": "www.producthunt.com",
+      "published": "2026-11-30T11:54:23-08:00",
+      "discovered_at": "2026-12-01T16:21:48.391177+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "13b5c3cee85dd2f0",
+      "title": "Besydr",
+      "summary": "A self-learning supervisor for coding agents Discussion | Link",
+      "url": "https://www.producthunt.com/products/besydr",
+      "source": "www.producthunt.com",
+      "published": "2026-11-30T17:59:56-08:00",
+      "discovered_at": "2026-12-01T16:21:48.391346+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "3361205669965e20",
+      "title": "TrueDraft CAD",
+      "summary": "Open-source 2D/3D multi-story floor plan CAD in your browser Discussion | Link",
+      "url": "https://www.producthunt.com/products/truedraft-cad",
+      "source": "www.producthunt.com",
+      "published": "2026-11-29T06:30:34-08:00",
+      "discovered_at": "2026-12-01T16:21:48.391562+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "8f71cac93ca30364",
+      "title": "keypaste",
+      "summary": "Passwords, keys and AI agent access in one file you own Discussion | Link",
+      "url": "https://www.producthunt.com/products/keypaste-2",
+      "source": "www.producthunt.com",
+      "published": "2026-11-19T08:50:26-08:00",
+      "discovered_at": "2026-12-01T16:21:48.391624+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "15b895d5932e337b",
+      "title": "Tally",
+      "summary": "Your expenses, tracked by AI Discussion | Link",
+      "url": "https://www.producthunt.com/products/tally-15",
+      "source": "www.producthunt.com",
+      "published": "2026-11-30T12:58:52-08:00",
+      "discovered_at": "2026-12-01T16:21:48.391684+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "b6af7fe73ef0cea0",
+      "title": "Excellent",
+      "summary": "Find and stop what your AI agents get wrong Discussion | Link",
+      "url": "https://www.producthunt.com/products/excellent-for-mac",
+      "source": "www.producthunt.com",
+      "published": "2026-11-23T19:54:22-08:00",
+      "discovered_at": "2026-12-01T16:21:48.391757+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "290ff3de016f8b8e",
+      "title": "Obvious",
+      "summary": "Build your dream software factory Discussion | Link",
+      "url": "https://www.producthunt.com/products/obvious",
+      "source": "www.producthunt.com",
+      "published": "2026-11-26T07:16:52-08:00",
+      "discovered_at": "2026-12-01T16:21:48.391960+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "266722e528d48fbb",
+      "title": "Arcangel",
+      "summary": "Snap a sketch, patent your idea and license it for income Discussion | Link",
+      "url": "https://www.producthunt.com/products/arcangel-ai",
+      "source": "www.producthunt.com",
+      "published": "2026-11-18T12:54:09-08:00",
+      "discovered_at": "2026-12-01T16:21:48.392019+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "5d6462a46d055070",
+      "title": "Responsly AI",
+      "summary": "AI that replies to your Google reviews for you Discussion | Link",
+      "url": "https://www.producthunt.com/products/responsly-ai",
+      "source": "www.producthunt.com",
+      "published": "2026-11-12T04:39:49-08:00",
+      "discovered_at": "2026-12-01T16:21:48.392078+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "c8a34807abd08e14",
+      "title": "AWS Quick Docs, Sheets & Slides",
+      "summary": "Amazon's AI-native alternative to Microsoft Office Discussion | Link",
+      "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
+      "source": "www.producthunt.com",
+      "published": "2026-11-30T19:08:02-08:00",
+      "discovered_at": "2026-12-01T16:21:48.392136+00:00",
+      "score": 22.2,
       "status": "new"
     }
   ]

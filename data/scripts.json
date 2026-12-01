@@ -3158,6 +3158,123 @@
       "created_at": "2026-11-30T08:43:30.527001+00:00",
       "status": "rendered",
       "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: Astronauts Across Generations Share the Stage",
+      "narration": "Here's something worth discovering. Astronauts Across Generations Share the Stage. On Nov. 6, 2026, Purpose Entertainment hosted the Artemis Celebration Gala at NASA&#8217;s Kennedy Space Center Visitor Complex in Merritt Island, Florida. Held on the eve of NASA&#8217;s MAX POWER event, the gala celebr. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "Astronauts Across Generations Share the Stage — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "Astronauts Across Generations Share the Stage",
+          "visual_query": "Astronauts Across Generations Share the Stage",
+          "duration": 8
+        },
+        {
+          "text": "On Nov. 6, 2026, Purpose Entertainment hosted the Artemis Celebration Gala at NASA&#8217;s Kennedy Space Center Visitor ",
+          "visual_query": "Astronauts Across Generations Share the Stage visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "Astronauts Across Generations Share the Stage"
+      ],
+      "sources": [
+        "https://www.nasa.gov/image-article/astronauts-across-generations-share-the-stage/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-7ba460ec82063709",
+      "topic_id": "7ba460ec82063709",
+      "created_at": "2026-12-01T16:21:49.257198+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: APOD: 2026 November 10 – Saturn Behind the Moon",
+      "narration": "Here's something worth discovering. APOD: 2026 November 10 – Saturn Behind the Moon. APOD Science APOD APOD: 2026 November 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "APOD: 2026 November 10 – Saturn Behind the Moon — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "APOD: 2026 November 10 – Saturn Behind the Moon",
+          "visual_query": "APOD: 2026 November 10 – Saturn Behind the Moon",
+          "duration": 8
+        },
+        {
+          "text": "APOD Science APOD APOD: 2026 November 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About D",
+          "visual_query": "APOD: 2026 November 10 – Saturn Behind the Moon visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "APOD: 2026 November 10 – Saturn Behind the Moon"
+      ],
+      "sources": [
+        "https://science.nasa.gov/image-article/apod-2026-november-10-saturn-behind-the-moon/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-db8a3b217c3220da",
+      "topic_id": "db8a3b217c3220da",
+      "created_at": "2026-12-01T16:21:49.257231+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: TIL that in the last century the world has lost about 75% of its edible plant varieties according to FAO, leaving our global food system heavily dependent on only 150 to 200 kinds of crops.",
+      "narration": "Here's something worth discovering. TIL that in the last century the world has lost about 75% of its edible plant varieties according to FAO, leaving our global food system heavily dependent on only 150 to 200 kinds of crops.. &#32; submitted by &#32; /u/ManagerGames [link] &#32; [comments]. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "TIL that in the last century the world has lost about 75% of its edible plant varieties according to FAO, leaving our global food system heavily dependent on only 150 to 200 kinds of crops. — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "TIL that in the last century the world has lost about 75% of its edible plant varieties according to FAO, leaving our global food system heavily dependent on only 150 to 200 kinds of crops.",
+          "visual_query": "TIL that in the last century the world has lost about 75% of its edible plant varieties according to FAO, leaving our global food system heavily dependent on only 150 to 200 kinds of crops.",
+          "duration": 8
+        },
+        {
+          "text": "&#32; submitted by &#32; /u/ManagerGames [link] &#32; [comments]",
+          "visual_query": "TIL that in the last century the world has lost about 75% of its edible plant varieties according to FAO, leaving our global food system heavily dependent on only 150 to 200 kinds of crops. visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "TIL that in the last century the world has lost about 75% of its edible plant varieties according to FAO, leaving our global food system heavily dependent on only 150 to 200 kinds of crops."
+      ],
+      "sources": [
+        "https://www.reddit.com/r/todayilearned/comments/1xsuxtp/til_that_in_the_last_century_the_world_has_lost/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-cae462c7dee1a936",
+      "topic_id": "cae462c7dee1a936",
+      "created_at": "2026-12-01T16:21:49.257249+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
     }
   ]
 }
