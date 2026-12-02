@@ -1,226 +1,6 @@
 {
   "topics": [
     {
-      "id": "9389d2af30a5563b",
-      "title": "Instagram Edits for Desktop",
-      "summary": "Instagram's free desktop video editor with AI agents Discussion | Link",
-      "url": "https://www.producthunt.com/products/instagram",
-      "source": "www.producthunt.com",
-      "published": "2026-11-05T16:46:05-08:00",
-      "discovered_at": "2026-11-07T12:59:14.542378+00:00",
-      "score": 27.5,
-      "status": "new"
-    },
-    {
-      "id": "233ad7d4d7af3af4",
-      "title": "Fleeep",
-      "summary": "The notes app for people who make things. Discussion | Link",
-      "url": "https://www.producthunt.com/products/fleeep",
-      "source": "www.producthunt.com",
-      "published": "2026-11-03T04:41:45-08:00",
-      "discovered_at": "2026-11-07T12:59:14.543271+00:00",
-      "score": 27.5,
-      "status": "new"
-    },
-    {
-      "id": "aaf65b78fd5842ac",
-      "title": "TIL The Largest Employer in the Texas Panhandle is the Primary Nuclear Weapons Manufacturing Facility in the U.S.",
-      "summary": "&#32; submitted by &#32; /u/sarcastic_traveler [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xpz512/til_the_largest_employer_in_the_texas_panhandle/",
-      "source": "www.reddit.com",
-      "published": "2026-11-07T06:04:26+00:00",
-      "discovered_at": "2026-11-07T12:59:15.127986+00:00",
-      "score": 27.5,
-      "status": "new"
-    },
-    {
-      "id": "6527e5e82d57d33d",
-      "title": "LiveReview",
-      "summary": "Free, Risk-Aware Code Review: Auto Approve Low-Risk Changes Discussion | Link",
-      "url": "https://www.producthunt.com/products/livereview",
-      "source": "www.producthunt.com",
-      "published": "2026-10-26T05:40:53-07:00",
-      "discovered_at": "2026-11-07T12:59:14.542557+00:00",
-      "score": 26.8,
-      "status": "new"
-    },
-    {
-      "id": "5481fe231bb267fc",
-      "title": "Dino Kids",
-      "summary": "Free, ad-free learning app for kids 3+ in five languages Discussion | Link",
-      "url": "https://www.producthunt.com/products/dino-kids",
-      "source": "www.producthunt.com",
-      "published": "2026-11-03T23:14:57-08:00",
-      "discovered_at": "2026-11-07T12:59:14.543156+00:00",
-      "score": 26.8,
-      "status": "new"
-    },
-    {
-      "id": "eaa6e7d3cf220fdc",
-      "title": "Quest",
-      "summary": "Your personal AI advisor for a more intentional life Discussion | Link",
-      "url": "https://www.producthunt.com/products/quest-d8e9c4e8-cc0d-4b07-baee-e3dbf712c279",
-      "source": "www.producthunt.com",
-      "published": "2026-10-21T08:22:29-07:00",
-      "discovered_at": "2026-11-07T12:59:14.542688+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "089efa67d1efa132",
-      "title": "seam",
-      "summary": "Turn your Mac's notch into a Dynamic Island Discussion | Link",
-      "url": "https://www.producthunt.com/products/seam-2",
-      "source": "www.producthunt.com",
-      "published": "2026-10-27T09:54:19-07:00",
-      "discovered_at": "2026-11-07T12:59:14.542738+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "8a2d9000844faf93",
-      "title": "Google Omni 1.2 Flash",
-      "summary": "Gemini Omni 1.2 Flash: 15s AI video at $0.07 per second Discussion | Link",
-      "url": "https://www.producthunt.com/products/google-omni-1-2-flash",
-      "source": "www.producthunt.com",
-      "published": "2026-11-05T09:10:35-08:00",
-      "discovered_at": "2026-11-07T12:59:14.542951+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "39ff90801223d3fa",
-      "title": "Muse Realtime Avatar",
-      "summary": "Turn voice chats with Muse into live video calls Discussion | Link",
-      "url": "https://www.producthunt.com/products/meta-ai",
-      "source": "www.producthunt.com",
-      "published": "2026-11-06T10:21:58-08:00",
-      "discovered_at": "2026-11-07T12:59:14.543194+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "30431d90a83c28fc",
-      "title": "The Writer's Quarter",
-      "summary": "AI-Free Writing & Novel Planning Software Discussion | Link",
-      "url": "https://www.producthunt.com/products/the-writer-s-quarter",
-      "source": "www.producthunt.com",
-      "published": "2026-11-06T08:06:36-08:00",
-      "discovered_at": "2026-11-07T12:59:14.542783+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "1e0513ca6c652862",
-      "title": "Sequence Tool",
-      "summary": "Edit with words: long recordings into polished stories Discussion | Link",
-      "url": "https://www.producthunt.com/products/sequence-tool",
-      "source": "www.producthunt.com",
-      "published": "2026-11-06T06:55:13-08:00",
-      "discovered_at": "2026-11-07T12:59:14.543308+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "320238ab965fa40e",
-      "title": "Exa Monitors v2",
-      "summary": "Web search on a schedule that calls your agent, $2/1k runs Discussion | Link",
-      "url": "https://www.producthunt.com/products/exa-ai",
-      "source": "www.producthunt.com",
-      "published": "2026-11-02T10:27:33-08:00",
-      "discovered_at": "2026-11-07T12:59:14.542625+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "fa281b2f740f2c76",
-      "title": "Deal Pilot",
-      "summary": "AI SDR that books meetings in Japan, the US & SE Asia Discussion | Link",
-      "url": "https://www.producthunt.com/products/deal-pilot",
-      "source": "www.producthunt.com",
-      "published": "2026-11-01T16:27:34-08:00",
-      "discovered_at": "2026-11-07T12:59:14.542827+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "0322ee3e8df93f47",
-      "title": "PacerTrip",
-      "summary": "Pick a marathon abroad. We plan the trip around race day. Discussion | Link",
-      "url": "https://www.producthunt.com/products/pacertrip",
-      "source": "www.producthunt.com",
-      "published": "2026-10-22T04:54:24-07:00",
-      "discovered_at": "2026-11-07T12:59:14.542868+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "9294e3ee5943656e",
-      "title": "Standflow",
-      "summary": "Sit, stand, perch, and move on a rhythm from your menu bar Discussion | Link",
-      "url": "https://www.producthunt.com/products/standflow",
-      "source": "www.producthunt.com",
-      "published": "2026-10-31T15:13:34-07:00",
-      "discovered_at": "2026-11-07T12:59:14.542909+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "35e49dc988014443",
-      "title": "Capnot",
-      "summary": "Make Screen Demos Clear, Even on Mute Discussion | Link",
-      "url": "https://www.producthunt.com/products/capnot",
-      "source": "www.producthunt.com",
-      "published": "2026-11-06T02:25:37-08:00",
-      "discovered_at": "2026-11-07T12:59:14.542992+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "dc3ac785a9781db9",
-      "title": "ClarifierAI for Chrome",
-      "summary": "Use AI for writing & translating in your Chrome Discussion | Link",
-      "url": "https://www.producthunt.com/products/clarifierai-rewrite-text-2",
-      "source": "www.producthunt.com",
-      "published": "2026-10-26T03:38:44-07:00",
-      "discovered_at": "2026-11-07T12:59:14.543033+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "aa6858f80213e292",
-      "title": "GPT‑6 Cyber",
-      "summary": "OpenAI’s cyber model, with vetted access for defenders Discussion | Link",
-      "url": "https://www.producthunt.com/products/openai",
-      "source": "www.producthunt.com",
-      "published": "2026-11-05T09:12:40-08:00",
-      "discovered_at": "2026-11-07T12:59:14.543077+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "e5ba18b509ed952c",
-      "title": "ChatGPT Images 2.6",
-      "summary": "Create, edit, and animate images with AI Discussion | Link",
-      "url": "https://www.producthunt.com/products/openai",
-      "source": "www.producthunt.com",
-      "published": "2026-11-05T08:20:03-08:00",
-      "discovered_at": "2026-11-07T12:59:14.543118+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "f87bef1c2836c007",
-      "title": "Sendoff",
-      "summary": "Say \"send it.\" to automatically email your list Discussion | Link",
-      "url": "https://www.producthunt.com/products/sendoff-2",
-      "source": "www.producthunt.com",
-      "published": "2026-11-03T08:55:01-08:00",
-      "discovered_at": "2026-11-07T12:59:14.543232+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "970362ed7a7d3cfe",
       "title": "TIL Virginia’s state flag was designed by George Wythe, who signed the Declaration of Independence, and Alaska’s was designed by a thirteen-year-old named Benny Benson.",
       "summary": "&#32; submitted by &#32; /u/RedditIsAGranfaloon [link] &#32; [comments]",
@@ -1934,7 +1714,7 @@
       "published": "2026-11-10T18:52:14+00:00",
       "discovered_at": "2026-11-10T19:43:09.198010+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "b4e93462d4a2f5c7",
@@ -10800,7 +10580,7 @@
       "published": "Tue, 01 Dec 2026 17:00:05 +0000",
       "discovered_at": "2026-12-02T02:24:52.866004+00:00",
       "score": 31.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "33fc592f31ffb70d",
@@ -10997,6 +10777,226 @@
       "source": "www.producthunt.com",
       "published": "2026-11-21T09:25:11-08:00",
       "discovered_at": "2026-12-02T02:24:51.901841+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "5378bb46e7123106",
+      "title": "Approach Above Africa",
+      "summary": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria&#8217;s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including [&#8230;]",
+      "url": "https://www.nasa.gov/image-article/approach-above-africa/",
+      "source": "www.nasa.gov",
+      "published": "Wed, 02 Dec 2026 18:18:09 +0000",
+      "discovered_at": "2026-12-02T21:44:47.366924+00:00",
+      "score": 30.5,
+      "status": "scripted"
+    },
+    {
+      "id": "7eb812846b769907",
+      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+      "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission.&#160;&#160; The evening began with remarks from [&#8230;]",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+      "source": "www.nasa.gov",
+      "published": "Wed, 02 Dec 2026 20:22:56 +0000",
+      "discovered_at": "2026-12-02T21:44:47.366702+00:00",
+      "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "3e2a4cb3ddaa7f21",
+      "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+      "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science &#038; Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Weather […]",
+      "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
+      "source": "science.nasa.gov",
+      "published": "Wed, 02 Dec 2026 17:04:56 +0000",
+      "discovered_at": "2026-12-02T21:44:47.367146+00:00",
+      "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "86c82d60e0a4ffe6",
+      "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
+      "summary": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Curious [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
+      "source": "science.nasa.gov",
+      "published": "Wed, 02 Dec 2026 05:05:00 +0000",
+      "discovered_at": "2026-12-02T21:44:47.367248+00:00",
+      "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "2892a8abbfe13f27",
+      "title": "Snuggly",
+      "summary": "Mac clipboard history that strips trackers & hidden prompts Discussion | Link",
+      "url": "https://www.producthunt.com/products/snuggly",
+      "source": "www.producthunt.com",
+      "published": "2026-12-01T16:09:33-08:00",
+      "discovered_at": "2026-12-02T21:44:46.746085+00:00",
+      "score": 26.0,
+      "status": "new"
+    },
+    {
+      "id": "5878dec288d641c6",
+      "title": "Thrivea",
+      "summary": "Free hiring for startups, HR for every day after Discussion | Link",
+      "url": "https://www.producthunt.com/products/thrivea",
+      "source": "www.producthunt.com",
+      "published": "2026-11-20T09:53:34-08:00",
+      "discovered_at": "2026-12-02T21:44:46.745067+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "45b249708c3065a9",
+      "title": "Phanera",
+      "summary": "Open-source AI personas that usability test your website Discussion | Link",
+      "url": "https://www.producthunt.com/products/phanera",
+      "source": "www.producthunt.com",
+      "published": "2026-12-01T08:29:29-08:00",
+      "discovered_at": "2026-12-02T21:44:46.745155+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "50f3d9dff7c7966f",
+      "title": "Localhero.ai",
+      "summary": "Make your app multilingual Discussion | Link",
+      "url": "https://www.producthunt.com/products/localhero-ai",
+      "source": "www.producthunt.com",
+      "published": "2026-11-23T14:12:21-08:00",
+      "discovered_at": "2026-12-02T21:44:46.745545+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "2a4b21daf0af5214",
+      "title": "jager.social",
+      "summary": "Clean up your late-night posts from WhatsApp or Telegram Discussion | Link",
+      "url": "https://www.producthunt.com/products/jager-social",
+      "source": "www.producthunt.com",
+      "published": "2026-11-29T04:59:03-08:00",
+      "discovered_at": "2026-12-02T21:44:46.745605+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "3016f6d4820d4c34",
+      "title": "Offreel",
+      "summary": "Instagram and YouTube without Reels and Shorts Discussion | Link",
+      "url": "https://www.producthunt.com/products/offreel",
+      "source": "www.producthunt.com",
+      "published": "2026-12-01T12:46:37-08:00",
+      "discovered_at": "2026-12-02T21:44:46.745784+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "1b5a77bdbfe3f06f",
+      "title": "Keyclash",
+      "summary": "Find Mac shortcut conflicts and see which keys are free Discussion | Link",
+      "url": "https://www.producthunt.com/products/keyclash-2",
+      "source": "www.producthunt.com",
+      "published": "2026-11-21T14:00:26-08:00",
+      "discovered_at": "2026-12-02T21:44:46.746162+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "4c3c3626755dc4c4",
+      "title": "Tailwing",
+      "summary": "The most private AI note-taker, free and on your Mac Discussion | Link",
+      "url": "https://www.producthunt.com/products/tailwing",
+      "source": "www.producthunt.com",
+      "published": "2026-11-30T18:26:01-08:00",
+      "discovered_at": "2026-12-02T21:44:46.746281+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "8d8302c11c496987",
+      "title": "Wellows 2.0",
+      "summary": "Get cited in ChatGPT and Google AI, and stay cited Discussion | Link",
+      "url": "https://www.producthunt.com/products/wellows-3",
+      "source": "www.producthunt.com",
+      "published": "2026-11-27T04:08:36-08:00",
+      "discovered_at": "2026-12-02T21:44:46.744691+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "b20bccbbd7460bb1",
+      "title": "Amazon Ergo",
+      "summary": "Amazon's open-weight coding AI at 400+ tokens/sec Discussion | Link",
+      "url": "https://www.producthunt.com/products/amazon-ergo",
+      "source": "www.producthunt.com",
+      "published": "2026-12-01T17:51:30-08:00",
+      "discovered_at": "2026-12-02T21:44:46.744905+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "36696121baf332a4",
+      "title": "Landbase",
+      "summary": "Go beyond web search with business data built for AI agents. Discussion | Link",
+      "url": "https://www.producthunt.com/products/landbase",
+      "source": "www.producthunt.com",
+      "published": "2026-11-18T11:25:37-08:00",
+      "discovered_at": "2026-12-02T21:44:46.744992+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "e8087d6b6f8b9216",
+      "title": "Buildrship",
+      "summary": "Paste a link to launch in 30 seconds to an audience Discussion | Link",
+      "url": "https://www.producthunt.com/products/buildrship",
+      "source": "www.producthunt.com",
+      "published": "2026-11-14T06:16:45-08:00",
+      "discovered_at": "2026-12-02T21:44:46.745229+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "e9f65a2b30f42dc7",
+      "title": "REA Cloud",
+      "summary": "Reverse engineer software in your browser Discussion | Link",
+      "url": "https://www.producthunt.com/products/rea-cloud",
+      "source": "www.producthunt.com",
+      "published": "2026-12-01T14:32:14-08:00",
+      "discovered_at": "2026-12-02T21:44:46.745295+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "e3eeb7d7035e595e",
+      "title": "Atelier by Drippy",
+      "summary": "AI-Powered 3D Creative Studio for Modern Streetwear Brands Discussion | Link",
+      "url": "https://www.producthunt.com/products/drippy-beta",
+      "source": "www.producthunt.com",
+      "published": "2026-11-27T04:33:05-08:00",
+      "discovered_at": "2026-12-02T21:44:46.745359+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "a22c309d4ec2dc9e",
+      "title": "Ritemark",
+      "summary": "Your AI, extended from one chat box to all your documents Discussion | Link",
+      "url": "https://www.producthunt.com/products/ritemark",
+      "source": "www.producthunt.com",
+      "published": "2026-12-01T11:00:03-08:00",
+      "discovered_at": "2026-12-02T21:44:46.745422+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "5275bdedfe545138",
+      "title": "Rebound",
+      "summary": "Listen live with friends, every song at the same second Discussion | Link",
+      "url": "https://www.producthunt.com/products/rebound-3",
+      "source": "www.producthunt.com",
+      "published": "2026-12-01T05:42:02-08:00",
+      "discovered_at": "2026-12-02T21:44:46.745484+00:00",
       "score": 22.2,
       "status": "new"
     }

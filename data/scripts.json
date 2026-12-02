@@ -3275,6 +3275,123 @@
       "created_at": "2026-12-01T16:21:49.257249+00:00",
       "status": "rendered",
       "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: What’s Up: December 2026 Skywatching Tips from NASA",
+      "narration": "Here's something worth discovering. What’s Up: December 2026 Skywatching Tips from NASA. A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraf. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "What’s Up: December 2026 Skywatching Tips from NASA — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "What’s Up: December 2026 Skywatching Tips from NASA",
+          "visual_query": "What’s Up: December 2026 Skywatching Tips from NASA",
+          "duration": 8
+        },
+        {
+          "text": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks ",
+          "visual_query": "What’s Up: December 2026 Skywatching Tips from NASA visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "What’s Up: December 2026 Skywatching Tips from NASA"
+      ],
+      "sources": [
+        "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-d5a74f1ff2f671d3",
+      "topic_id": "d5a74f1ff2f671d3",
+      "created_at": "2026-12-02T21:44:47.635733+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: Approach Above Africa",
+      "narration": "Here's something worth discovering. Approach Above Africa. In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock h. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "Approach Above Africa — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "Approach Above Africa",
+          "visual_query": "Approach Above Africa",
+          "duration": 8
+        },
+        {
+          "text": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, app",
+          "visual_query": "Approach Above Africa visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "Approach Above Africa"
+      ],
+      "sources": [
+        "https://www.nasa.gov/image-article/approach-above-africa/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-5378bb46e7123106",
+      "topic_id": "5378bb46e7123106",
+      "created_at": "2026-12-02T21:44:47.635766+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: TIL the wettest place in N.America is on Vancouver Island, Canada and averages 6,903 mm (271.8 in) of precipitation per year. In 1997, a record 9,307 mm (366.4 in) of precipitation fell.",
+      "narration": "Here's something worth discovering. TIL the wettest place in N.America is on Vancouver Island, Canada and averages 6,903 mm (271.8 in) of precipitation per year. In 1997, a record 9,307 mm (366.4 in) of precipitation fell.. &#32; submitted by &#32; /u/foodfighter [link] &#32; [comments]. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "TIL the wettest place in N.America is on Vancouver Island, Canada and averages 6,903 mm (271.8 in) of precipitation per year. In 1997, a record 9,307 mm (366.4 in) of precipitation fell. — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "TIL the wettest place in N.America is on Vancouver Island, Canada and averages 6,903 mm (271.8 in) of precipitation per year. In 1997, a record 9,307 mm (366.4 in) of precipitation fell.",
+          "visual_query": "TIL the wettest place in N.America is on Vancouver Island, Canada and averages 6,903 mm (271.8 in) of precipitation per year. In 1997, a record 9,307 mm (366.4 in) of precipitation fell.",
+          "duration": 8
+        },
+        {
+          "text": "&#32; submitted by &#32; /u/foodfighter [link] &#32; [comments]",
+          "visual_query": "TIL the wettest place in N.America is on Vancouver Island, Canada and averages 6,903 mm (271.8 in) of precipitation per year. In 1997, a record 9,307 mm (366.4 in) of precipitation fell. visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "TIL the wettest place in N.America is on Vancouver Island, Canada and averages 6,903 mm (271.8 in) of precipitation per year. In 1997, a record 9,307 mm (366.4 in) of precipitation fell."
+      ],
+      "sources": [
+        "https://www.reddit.com/r/todayilearned/comments/1xsv8n0/til_the_wettest_place_in_namerica_is_on_vancouver/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-6d7a71f747c137a9",
+      "topic_id": "6d7a71f747c137a9",
+      "created_at": "2026-12-02T21:44:47.635779+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
     }
   ]
 }
