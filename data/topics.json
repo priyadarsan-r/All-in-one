@@ -1,17 +1,6 @@
 {
   "topics": [
     {
-      "id": "a52feb7f4e27ede0",
-      "title": "CHAPEA Mission 2 Crew Reflects After 378 Days on Simulated Mars",
-      "summary": "After 378 days without windows, the sounds of the outside world, or real-time calls with family and friends, four research volunteers stepped out of NASA’s Mars Dune Alpha habitat on Oct. 31, completing the agency’s second yearlong Mars surface simulation.&#160; Ross Elder, Ellen Ellis, James Spicer, and Matthew Montgomery&#160;entered the roughly 1,700-square-foot, 3D-printed habitat at [&#8230;]",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/chapea-mission-2-crew-reflects-after-378-days-on-simulated-mars/",
-      "source": "www.nasa.gov",
-      "published": "Mon, 09 Nov 2026 11:00:00 +0000",
-      "discovered_at": "2026-11-09T22:20:59.915213+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
       "id": "8402f664665ca8f0",
       "title": "Egoist AI Passport",
       "summary": "Secure and share your personal data with AI tools. Discussion | Link",
@@ -10998,6 +10987,17 @@
       "published": "2026-12-03T22:31:39-08:00",
       "discovered_at": "2026-12-05T20:28:24.776274+00:00",
       "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "61e02de2b8f703d5",
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "source": "science.nasa.gov",
+      "published": "Sun, 06 Dec 2026 05:05:00 +0000",
+      "discovered_at": "2026-12-06T07:29:43.264137+00:00",
+      "score": 28.2,
       "status": "new"
     }
   ]
