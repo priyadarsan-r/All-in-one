@@ -1,116 +1,6 @@
 {
   "topics": [
     {
-      "id": "c52823538835cfb3",
-      "title": "TIL the Slow Loris is a two-tongued nocturnal Primate, and is the only known venomous primate. Slow Lorises are known to groom themselves and their young with their toothcomb depositing the toxin on their fur to protect against predators. It also uses its secondary tongue as a toothbrush for debris.",
-      "summary": "&#32; submitted by &#32; /u/WestTransportation12 [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xs1wji/til_the_slow_loris_is_a_twotongued_nocturnal/",
-      "source": "www.reddit.com",
-      "published": "2026-11-09T19:55:54+00:00",
-      "discovered_at": "2026-11-10T07:30:25.613196+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "320677b6c8cad0e1",
-      "title": "TIL that the Mack M100SX had a 29.3-liter V12 diesel engine producing 1,000 hp, but its top speed was only 28 mph (45 kph) and it weighs nearly 48 tons before you even add a load. Only three were produced and only one survives today.",
-      "summary": "&#32; submitted by &#32; /u/ManagerGames [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xrkosn/til_that_the_mack_m100sx_had_a_293liter_v12/",
-      "source": "www.reddit.com",
-      "published": "2026-11-09T06:42:25+00:00",
-      "discovered_at": "2026-11-10T07:30:25.613268+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "7dd633dda0957a53",
-      "title": "TIL in 2013, a team of Stanford researchers led by Dr. Christina Smolke genetically engineered yeast to produce hydrocodone, an opoid, in just 3 to 5 days, unlike the agricultural path which take more than a year",
-      "summary": "&#32; submitted by &#32; /u/Johannes_P [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xro56z/til_in_2013_a_team_of_stanford_researchers_led_by/",
-      "source": "www.reddit.com",
-      "published": "2026-11-09T10:20:24+00:00",
-      "discovered_at": "2026-11-10T07:30:25.613356+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "21640006adc1fb5c",
-      "title": "Curiosity Blog, Sols 5050-5055: It’s Nazca, Our 49th Drill Hole",
-      "summary": "Written by Susanne P. Schwenzer, Professor of Planetary Mineralogy at The Open University, UK Earth planning date: Friday, Oct. 23, 2026 As regular readers of this blog will know, we returned to the area where we found disc shaped inclusions in the rocks, which we interpreted as potential crystals. If they are indeed crystals, and […]",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5050-5055-its-nazca-our-49th-drill-hole/",
-      "source": "science.nasa.gov",
-      "published": "Tue, 10 Nov 2026 01:05:48 +0000",
-      "discovered_at": "2026-11-10T07:30:26.124975+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "ae71860bd39896d3",
-      "title": "Rubies on Mars?",
-      "summary": "Written by Roger C. Wiens, SuperCam Principal Investigator for NASA’s Perseverance rover at Purdue University Nov. 4, 2026 Exploration on Mars turns up the unexpected. Perseverance is equipped with a fantastic set of instruments for studying the rock record of this ancient planet. Both PIXL and SuperCam have great capabilities for detecting all kinds of […]",
-      "url": "https://science.nasa.gov/blog/rubies-on-mars/",
-      "source": "science.nasa.gov",
-      "published": "Mon, 09 Nov 2026 22:27:12 +0000",
-      "discovered_at": "2026-11-10T07:30:26.125064+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "457fb20b013094fb",
-      "title": "La NASA busca a la próxima generación de astronautas",
-      "summary": "Read this release in English here.La NASA busca a los exploradores que ayudarán a escribir el próximo capítulo de los vuelos espaciales tripulados. Ya está abierto el plazo de inscripción para la próxima promoción de astronautas de la agencia, que se incorporarán a la NASA en un momento en el que Estados Unidos regresa a [&#8230;]",
-      "url": "https://www.nasa.gov/news-release/la-nasa-busca-a-la-proxima-generacion-de-astronautas/",
-      "source": "www.nasa.gov",
-      "published": "Mon, 09 Nov 2026 19:27:20 +0000",
-      "discovered_at": "2026-11-10T07:30:26.125233+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "d0fdaf0d69a26793",
-      "title": "NASA Scientists Show How Gravitational Waves Can Reveal New Worlds",
-      "summary": "The LISA (Laser Interferometer Space Antenna) observatory, now in development, will detect gravitational waves, the tiny ripples in space-time caused by orbiting masses. Now two studies led by NASA astrophysicists show in new detail how LISA could reveal a new and unique population of exoplanets — worlds beyond our solar system — throughout our galaxy. […]",
-      "url": "https://science.nasa.gov/missions/lisa/gravitational-waves-can-reveal-new-worlds/",
-      "source": "science.nasa.gov",
-      "published": "Tue, 10 Nov 2026 16:00:26 +0000",
-      "discovered_at": "2026-11-10T19:43:09.836727+00:00",
-      "score": 32.0,
-      "status": "scripted"
-    },
-    {
-      "id": "8feb388d5c17ca59",
-      "title": "NASA Invites Media, Public to Join Voyager 1 One-Light Day Activities",
-      "summary": "Launched nearly 50 years ago in 1977, NASA’s Voyager 1 on Wednesday, Nov. 18 will have traveled one light-day from Earth, which is more than 16 billion miles (25.9 billion kilometers). Voyager 1 is the most distant human-made object, and any light from Earth would take 24 hours to reach the spacecraft. NASA will highlight [&#8230;]",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-join-voyager-1-one-light-day-activities/",
-      "source": "www.nasa.gov",
-      "published": "Tue, 10 Nov 2026 19:22:45 +0000",
-      "discovered_at": "2026-11-10T19:43:09.836293+00:00",
-      "score": 30.5,
-      "status": "scripted"
-    },
-    {
-      "id": "c7bce026ed30d5a0",
-      "title": "Tokens by UI Colors",
-      "summary": "Build your product’s visual language with design tokens Discussion | Link",
-      "url": "https://www.producthunt.com/products/tokens-by-ui-colors",
-      "source": "www.producthunt.com",
-      "published": "2026-11-09T09:29:48-08:00",
-      "discovered_at": "2026-11-10T19:43:08.501759+00:00",
-      "score": 29.8,
-      "status": "scripted"
-    },
-    {
-      "id": "57d6c419cab232c2",
-      "title": "TIL about the \"final parsec problem\": when two galaxies merge, their central black holes should stall roughly 3 light-years apart, but somehow they don't, and astronomers still debate why.",
-      "summary": "&#32; submitted by &#32; /u/casuspenguen [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xst8ea/til_about_the_final_parsec_problem_when_two/",
-      "source": "www.reddit.com",
-      "published": "2026-11-10T17:37:52+00:00",
-      "discovered_at": "2026-11-10T19:43:09.197230+00:00",
-      "score": 29.8,
-      "status": "scripted"
-    },
-    {
       "id": "cae462c7dee1a936",
       "title": "TIL that in the last century the world has lost about 75% of its edible plant varieties according to FAO, leaving our global food system heavily dependent on only 150 to 200 kinds of crops.",
       "summary": "&#32; submitted by &#32; /u/ManagerGames [link] &#32; [comments]",
@@ -10569,7 +10459,7 @@
       "published": "2026-11-16T17:15:15-08:00",
       "discovered_at": "2026-12-06T20:29:28.974047+00:00",
       "score": 32.0,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "92e55532847dc55e",
@@ -10580,7 +10470,7 @@
       "published": "2026-11-28T20:23:11-08:00",
       "discovered_at": "2026-12-06T20:29:28.974205+00:00",
       "score": 30.5,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "7caaa92df7d1cc80",
@@ -10789,7 +10679,7 @@
       "published": "2026-11-28T17:07:16-08:00",
       "discovered_at": "2026-12-07T08:05:50.596070+00:00",
       "score": 30.5,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "4a613a8a85f1f133",
@@ -10997,6 +10887,116 @@
       "source": "www.producthunt.com",
       "published": "2026-11-29T19:57:06-08:00",
       "discovered_at": "2026-12-07T08:05:50.596136+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "9f971b8f0463ae50",
+      "title": "axel.md",
+      "summary": "Agent orchestration in the terminal, designed for Rex Discussion | Link",
+      "url": "https://www.producthunt.com/products/axel-3",
+      "source": "www.producthunt.com",
+      "published": "2026-11-03T14:39:14-08:00",
+      "discovered_at": "2026-12-07T08:35:51.026248+00:00",
+      "score": 27.5,
+      "status": "new"
+    },
+    {
+      "id": "956e826d516ad0eb",
+      "title": "HelpRange",
+      "summary": "Let buyers ask their own AI about your data room Discussion | Link",
+      "url": "https://www.producthunt.com/products/helprange",
+      "source": "www.producthunt.com",
+      "published": "2026-12-06T01:09:23-08:00",
+      "discovered_at": "2026-12-07T08:35:51.025868+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "5ac0a799d04466b5",
+      "title": "HippO",
+      "summary": "Your workstation's AI coding agents, in your pocket Discussion | Link",
+      "url": "https://www.producthunt.com/products/hippo-3",
+      "source": "www.producthunt.com",
+      "published": "2026-12-06T22:03:43-08:00",
+      "discovered_at": "2026-12-07T08:35:51.026061+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "d45799f5277eb677",
+      "title": "Cruise",
+      "summary": "Open-source software factory: from ticket to reviewed PR Discussion | Link",
+      "url": "https://www.producthunt.com/products/cruise-2",
+      "source": "www.producthunt.com",
+      "published": "2026-12-01T17:21:03-08:00",
+      "discovered_at": "2026-12-07T08:35:51.026145+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "9692c87dcd10cf51",
+      "title": "Prestream",
+      "summary": "Interview answers in your Mac's notch, 100% local Discussion | Link",
+      "url": "https://www.producthunt.com/products/prestream",
+      "source": "www.producthunt.com",
+      "published": "2026-12-06T07:47:49-08:00",
+      "discovered_at": "2026-12-07T08:35:51.026204+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "a9a932eb8bc003be",
+      "title": "Verduni",
+      "summary": "Language learning, Tap-to-translate PDF & eBook reader Discussion | Link",
+      "url": "https://www.producthunt.com/products/verduni",
+      "source": "www.producthunt.com",
+      "published": "2026-12-06T16:37:07-08:00",
+      "discovered_at": "2026-12-07T08:35:51.026290+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "3fb584235bfeaf4c",
+      "title": "OpenBase by Afterfault",
+      "summary": "Browser infrastructure for AI agents Discussion | Link",
+      "url": "https://www.producthunt.com/products/openbase-by-afterfault",
+      "source": "www.producthunt.com",
+      "published": "2026-12-06T08:56:30-08:00",
+      "discovered_at": "2026-12-07T08:35:51.026343+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "792d56ac70228e7c",
+      "title": "Index for Mac",
+      "summary": "A Finder that finds things for you Discussion | Link",
+      "url": "https://www.producthunt.com/products/unite-for-macos",
+      "source": "www.producthunt.com",
+      "published": "2026-12-06T07:37:59-08:00",
+      "discovered_at": "2026-12-07T08:35:51.026402+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "c178648a3e160cdd",
+      "title": "SubQ Savant",
+      "summary": "A 4M-token reasoning model for long documents and code Discussion | Link",
+      "url": "https://www.producthunt.com/products/subq-savant",
+      "source": "www.producthunt.com",
+      "published": "2026-12-02T08:17:14-08:00",
+      "discovered_at": "2026-12-07T08:35:51.026475+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "eab316a9598630b6",
+      "title": "Opaline",
+      "summary": "Local analytics for Claude Code, Codex and Antigravity Discussion | Link",
+      "url": "https://www.producthunt.com/products/rudel",
+      "source": "www.producthunt.com",
+      "published": "2026-12-06T12:27:39-08:00",
+      "discovered_at": "2026-12-07T08:35:51.026516+00:00",
       "score": 22.2,
       "status": "new"
     }

@@ -3743,6 +3743,123 @@
       "created_at": "2026-12-06T07:50:32.552054+00:00",
       "status": "rendered",
       "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: Ultramock",
+      "narration": "Here's something worth discovering. Ultramock. The design tool for creating premium product visuals Discussion | Link. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "Ultramock — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "Ultramock",
+          "visual_query": "Ultramock",
+          "duration": 8
+        },
+        {
+          "text": "The design tool for creating premium product visuals Discussion | Link",
+          "visual_query": "Ultramock visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "Ultramock"
+      ],
+      "sources": [
+        "https://www.producthunt.com/products/ultramock"
+      ],
+      "needs_human_review": true,
+      "id": "cd-5a54bcbc464304fd",
+      "topic_id": "5a54bcbc464304fd",
+      "created_at": "2026-12-07T08:35:52.044936+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: Where Did I Go? Travel Recap",
+      "narration": "Here's something worth discovering. Where Did I Go? Travel Recap. Your photos already know every country you've been to Discussion | Link. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "Where Did I Go? Travel Recap — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "Where Did I Go? Travel Recap",
+          "visual_query": "Where Did I Go? Travel Recap",
+          "duration": 8
+        },
+        {
+          "text": "Your photos already know every country you've been to Discussion | Link",
+          "visual_query": "Where Did I Go? Travel Recap visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "Where Did I Go? Travel Recap"
+      ],
+      "sources": [
+        "https://www.producthunt.com/products/where-did-i-go-travel-recap"
+      ],
+      "needs_human_review": true,
+      "id": "cd-92e55532847dc55e",
+      "topic_id": "92e55532847dc55e",
+      "created_at": "2026-12-07T08:35:52.044966+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: OpenPencil",
+      "narration": "Here's something worth discovering. OpenPencil. Open-source, self-hostable Figma-compatible design workspace Discussion | Link. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "OpenPencil — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "OpenPencil",
+          "visual_query": "OpenPencil",
+          "duration": 8
+        },
+        {
+          "text": "Open-source, self-hostable Figma-compatible design workspace Discussion | Link",
+          "visual_query": "OpenPencil visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "OpenPencil"
+      ],
+      "sources": [
+        "https://www.producthunt.com/products/openpencil-2"
+      ],
+      "needs_human_review": true,
+      "id": "cd-582fa0ca59fdbd37",
+      "topic_id": "582fa0ca59fdbd37",
+      "created_at": "2026-12-07T08:35:52.044977+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
     }
   ]
 }
