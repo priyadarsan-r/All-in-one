@@ -1,226 +1,6 @@
 {
   "topics": [
     {
-      "id": "cc6d800c6916e6bb",
-      "title": "Ownkube",
-      "summary": "Deploy apps from your coding agent with one prompt Discussion | Link",
-      "url": "https://www.producthunt.com/products/ownkube",
-      "source": "www.producthunt.com",
-      "published": "2026-10-20T07:25:22-07:00",
-      "discovered_at": "2026-11-10T19:43:08.500628+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "26e95be4fd8fe580",
-      "title": "Wipecraft",
-      "summary": "Mac System Data cleaner with on-device AI mode Discussion | Link",
-      "url": "https://www.producthunt.com/products/wipecraft",
-      "source": "www.producthunt.com",
-      "published": "2026-11-09T03:50:59-08:00",
-      "discovered_at": "2026-11-10T19:43:08.500958+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "a2a978a1e78f0249",
-      "title": "TOWeb 15",
-      "summary": "Rewritten as a native Mac & Windows app, with AI and MCP Discussion | Link",
-      "url": "https://www.producthunt.com/products/toweb",
-      "source": "www.producthunt.com",
-      "published": "2026-11-03T10:07:07-08:00",
-      "discovered_at": "2026-11-10T19:43:08.501068+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "1ebe1c5c2862b5c8",
-      "title": "Operum",
-      "summary": "Your AI product team, with expert workflows built in Discussion | Link",
-      "url": "https://www.producthunt.com/products/operum",
-      "source": "www.producthunt.com",
-      "published": "2026-10-10T20:07:59-07:00",
-      "discovered_at": "2026-11-10T19:43:08.501530+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "f6afaf81a857a4e6",
-      "title": "TIL about mate choice copying, a phenomenon which occurs when an individual of an animal species copies another individual's mate choice. This behavior is speculated to be one of the driving forces of sexual selection, and it has been observed in many species, including fish, birds, rats, and humans",
-      "summary": "&#32; submitted by &#32; /u/ScienceTeacher1994 [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xszgu8/til_about_mate_choice_copying_a_phenomenon_which/",
-      "source": "www.reddit.com",
-      "published": "2026-11-10T21:36:37+00:00",
-      "discovered_at": "2026-11-11T06:16:39.241210+00:00",
-      "score": 28.2,
-      "status": "scripted"
-    },
-    {
-      "id": "e30cbdb6582187f7",
-      "title": "APOD: 2026 November 11 – NGC 4449: Small Galaxy, Big Impact",
-      "summary": "APOD Science APOD APOD: 2026 November 11 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 4449: [&#8230;]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-11-ngc-4449-small-galaxy-big-impact/",
-      "source": "science.nasa.gov",
-      "published": "Wed, 11 Nov 2026 05:05:00 +0000",
-      "discovered_at": "2026-11-11T06:16:39.993346+00:00",
-      "score": 28.2,
-      "status": "scripted"
-    },
-    {
-      "id": "15d39b6c7d2d3cfb",
-      "title": "AppuBot",
-      "summary": "Grok Bot alternative that runs on your AI, completely free Discussion | Link",
-      "url": "https://www.producthunt.com/products/appubot",
-      "source": "www.producthunt.com",
-      "published": "2026-11-09T20:16:01-08:00",
-      "discovered_at": "2026-11-11T06:16:38.540888+00:00",
-      "score": 26.8,
-      "status": "new"
-    },
-    {
-      "id": "073fb58962e4c9f9",
-      "title": "MuJoCo 4",
-      "summary": "A physics engine for robots with its own studio Discussion | Link",
-      "url": "https://www.producthunt.com/products/google",
-      "source": "www.producthunt.com",
-      "published": "2026-11-09T22:23:09-08:00",
-      "discovered_at": "2026-11-11T06:16:38.540946+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "237032093d200880",
-      "title": "TIL the catchphrase \"Danger, Will Robinson\" was only said one time in the '65-'68 run of Lost In Space, but is the most well known line.",
-      "summary": "&#32; submitted by &#32; /u/specialkwsu [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xt0f19/til_the_catchphrase_danger_will_robinson_was_only/",
-      "source": "www.reddit.com",
-      "published": "2026-11-10T22:15:40+00:00",
-      "discovered_at": "2026-11-11T06:16:39.240355+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "b0a69bc0ee6c501a",
-      "title": "TIL about Samuel Opuku, who, between November 22-25 2019, threw three buckets of human waste on five different people across Toronto. University students across the city began to know him as the “Peepee Poopoo Man,” and despite a criminal investigation, Opuku’s motives are still unknown.",
-      "summary": "&#32; submitted by &#32; /u/altrightobserver [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xt7kxj/til_about_samuel_opuku_who_between_november_2225/",
-      "source": "www.reddit.com",
-      "published": "2026-11-11T03:44:08+00:00",
-      "discovered_at": "2026-11-11T06:16:39.240777+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "adb71ecf540d3b31",
-      "title": "SideKick By Open",
-      "summary": "“Claude, but for your product” is here. Discussion | Link",
-      "url": "https://www.producthunt.com/products/open-for-sales",
-      "source": "www.producthunt.com",
-      "published": "2026-11-09T04:59:46-08:00",
-      "discovered_at": "2026-11-11T06:16:38.539964+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "430bb62d2f053c8c",
-      "title": "Ember",
-      "summary": "Free, open-source Slack you host on Cloudflare in one click Discussion | Link",
-      "url": "https://www.producthunt.com/products/ember-117",
-      "source": "www.producthunt.com",
-      "published": "2026-11-09T09:00:33-08:00",
-      "discovered_at": "2026-11-11T06:16:38.540072+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "a8a7ff296dc830ab",
-      "title": "Nadhif",
-      "summary": "Check Mac, server and website security Discussion | Link",
-      "url": "https://www.producthunt.com/products/nadhif",
-      "source": "www.producthunt.com",
-      "published": "2026-11-04T17:12:09-08:00",
-      "discovered_at": "2026-11-11T06:16:38.540611+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "c4c7534d4cbf9a16",
-      "title": "TIL studies have found monkeys also experience noticeable discomfort when presented with an uncanny valley approximation of monkeys.",
-      "summary": "&#32; submitted by &#32; /u/Punch_A_Police_Horse [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xsrzdx/til_studies_have_found_monkeys_also_experience/",
-      "source": "www.reddit.com",
-      "published": "2026-11-10T16:50:53+00:00",
-      "discovered_at": "2026-11-11T06:16:39.240492+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "16b622922abf8bab",
-      "title": "OpenVibe",
-      "summary": "A canvas of real terminals for your AI coding agents Discussion | Link",
-      "url": "https://www.producthunt.com/products/openvibe-2",
-      "source": "www.producthunt.com",
-      "published": "2026-11-09T09:34:57-08:00",
-      "discovered_at": "2026-11-11T06:16:38.539785+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "dd52a5cfd00f59b0",
-      "title": "Levo",
-      "summary": "Your AI agent finds what's safe to delete on your Mac Discussion | Link",
-      "url": "https://www.producthunt.com/products/levo-3",
-      "source": "www.producthunt.com",
-      "published": "2026-11-07T13:30:59-08:00",
-      "discovered_at": "2026-11-11T06:16:38.540149+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "d852296d250b010f",
-      "title": "ForAgent",
-      "summary": "Private phone numbers so AI agents can call each other Discussion | Link",
-      "url": "https://www.producthunt.com/products/foragent",
-      "source": "www.producthunt.com",
-      "published": "2026-11-04T23:09:58-08:00",
-      "discovered_at": "2026-11-11T06:16:38.540227+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "6a95f4839cc0c159",
-      "title": "Maxma",
-      "summary": "The 24/7 AI teammate that scales your paid ad performance Discussion | Link",
-      "url": "https://www.producthunt.com/products/maxma-2",
-      "source": "www.producthunt.com",
-      "published": "2026-10-23T17:59:22-07:00",
-      "discovered_at": "2026-11-11T06:16:38.540294+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "d25ca81f2b443594",
-      "title": "ChromePing",
-      "summary": "Talk to anyone by phone, in a language you don't speak Discussion | Link",
-      "url": "https://www.producthunt.com/products/chromeping",
-      "source": "www.producthunt.com",
-      "published": "2026-11-04T22:37:36-08:00",
-      "discovered_at": "2026-11-11T06:16:38.540358+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "4dbba309821c11d0",
-      "title": "Latch.ai",
-      "summary": "Automate complex accounting work without a single prompt Discussion | Link",
-      "url": "https://www.producthunt.com/products/latch-ai-2",
-      "source": "www.producthunt.com",
-      "published": "2026-10-28T13:19:05-07:00",
-      "discovered_at": "2026-11-11T06:16:38.540421+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "181c895dec220f8b",
       "title": "Kata Send",
       "summary": "Cold email infrastructure for AI agents Discussion | Link",
@@ -10877,7 +10657,7 @@
       "published": "Mon, 07 Dec 2026 23:12:16 +0000",
       "discovered_at": "2026-12-08T01:58:39.658402+00:00",
       "score": 32.0,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "b5f1c9d9547124a7",
@@ -10888,7 +10668,7 @@
       "published": "Mon, 07 Dec 2026 20:36:13 +0000",
       "discovered_at": "2026-12-08T01:58:39.658882+00:00",
       "score": 32.0,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "7b42742ad22159b7",
@@ -10997,6 +10777,226 @@
       "source": "science.nasa.gov",
       "published": "Mon, 07 Dec 2026 20:34:40 +0000",
       "discovered_at": "2026-12-08T01:58:39.658966+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "bf39702146953827",
+      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+      "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+      "source": "science.nasa.gov",
+      "published": "Tue, 08 Dec 2026 08:16:43 +0000",
+      "discovered_at": "2026-12-08T11:02:09.976746+00:00",
+      "score": 31.2,
+      "status": "scripted"
+    },
+    {
+      "id": "f6f425bdcb26b321",
+      "title": "Suncly for Agent Tool Assurance",
+      "summary": "Verify how your MCP tools actually behave Discussion | Link",
+      "url": "https://www.producthunt.com/products/suncly",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T08:56:55-08:00",
+      "discovered_at": "2026-12-08T11:02:09.454454+00:00",
+      "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "50873849daf350bb",
+      "title": "MagicOS by Magic Patterns",
+      "summary": "Claude Design alternative Discussion | Link",
+      "url": "https://www.producthunt.com/products/magicpatterns",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T13:22:37-08:00",
+      "discovered_at": "2026-12-08T11:02:09.454321+00:00",
+      "score": 27.5,
+      "status": "new"
+    },
+    {
+      "id": "5b0a984e1a53b6ee",
+      "title": "Yarkr",
+      "summary": "Explore 469k+ pieces of know-how, written down for AI Discussion | Link",
+      "url": "https://www.producthunt.com/products/yarkr",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T00:56:22-08:00",
+      "discovered_at": "2026-12-08T11:02:09.454582+00:00",
+      "score": 26.0,
+      "status": "new"
+    },
+    {
+      "id": "7fd60fb601149bd8",
+      "title": "Trigger.dev: Agent observability",
+      "summary": "See why your AI agent runs fail, then fix and replay them Discussion | Link",
+      "url": "https://www.producthunt.com/products/trigger-dev",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T12:39:20-08:00",
+      "discovered_at": "2026-12-08T11:02:09.455096+00:00",
+      "score": 26.0,
+      "status": "new"
+    },
+    {
+      "id": "3fe110a80466d391",
+      "title": "Callhome by Casco",
+      "summary": "Test webhooks without leaving your coding agent Discussion | Link",
+      "url": "https://www.producthunt.com/products/callhome-by-casco",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T12:25:43-08:00",
+      "discovered_at": "2026-12-08T11:02:09.453914+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "98edf7859041b654",
+      "title": "EnvKit",
+      "summary": "Free Local Dev Stack for Windows, macOS & Linux Discussion | Link",
+      "url": "https://www.producthunt.com/products/envkit",
+      "source": "www.producthunt.com",
+      "published": "2026-12-02T11:57:13-08:00",
+      "discovered_at": "2026-12-08T11:02:09.454172+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "9305809761329159",
+      "title": "Kitsune",
+      "summary": "A light, beautiful Linux GUI client for the Tailscale CLI Discussion | Link",
+      "url": "https://www.producthunt.com/products/kitsune-2",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T12:19:13-08:00",
+      "discovered_at": "2026-12-08T11:02:09.455155+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "653beab953477134",
+      "title": "redu.cloud Sandboxes",
+      "summary": "Open-source performance sandboxes Discussion | Link",
+      "url": "https://www.producthunt.com/products/redu-cloud",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T07:18:42-08:00",
+      "discovered_at": "2026-12-08T11:02:09.454085+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "7209c191f02482e1",
+      "title": "Athletica",
+      "summary": "Recovery and training for hybrid athletes Discussion | Link",
+      "url": "https://www.producthunt.com/products/athletica-3",
+      "source": "www.producthunt.com",
+      "published": "2026-12-03T05:46:29-08:00",
+      "discovered_at": "2026-12-08T11:02:09.454249+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "76feffbcb8c10114",
+      "title": "Plooi",
+      "summary": "SFTP, SSH, SQL, sync & backups for every server you manage Discussion | Link",
+      "url": "https://www.producthunt.com/products/plooi",
+      "source": "www.producthunt.com",
+      "published": "2026-12-02T12:04:57-08:00",
+      "discovered_at": "2026-12-08T11:02:09.454388+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "7cc87d99d7f7b119",
+      "title": "Livery",
+      "summary": "Open-source, white-label editor for transactional emails Discussion | Link",
+      "url": "https://www.producthunt.com/products/livery-2",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T09:00:15-08:00",
+      "discovered_at": "2026-12-08T11:02:09.454518+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "aa04f2bdfcd3bf48",
+      "title": "simpane",
+      "summary": "iOS Simulator and Android Emulator inside your terminal Discussion | Link",
+      "url": "https://www.producthunt.com/products/simpane",
+      "source": "www.producthunt.com",
+      "published": "2026-12-06T02:41:57-08:00",
+      "discovered_at": "2026-12-08T11:02:09.454643+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "d603480a8d2f1e4b",
+      "title": "Aux Browser",
+      "summary": "The browser built for you and your agents Discussion | Link",
+      "url": "https://www.producthunt.com/products/aux-browser",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T09:42:50-08:00",
+      "discovered_at": "2026-12-08T11:02:09.454726+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "e225065cf45c6b68",
+      "title": "Enform",
+      "summary": "Surveys in your brand, built from one sentence Discussion | Link",
+      "url": "https://www.producthunt.com/products/enform",
+      "source": "www.producthunt.com",
+      "published": "2026-11-25T06:21:50-08:00",
+      "discovered_at": "2026-12-08T11:02:09.454790+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "933944168c953a36",
+      "title": "Signal",
+      "summary": "Turn one customer interview into a full case study campaign Discussion | Link",
+      "url": "https://www.producthunt.com/products/vouch-4",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T18:34:51-08:00",
+      "discovered_at": "2026-12-08T11:02:09.454857+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "330d7a304c418b47",
+      "title": "Reflex Workflows",
+      "summary": "Build AI workflows into the software that runs your business Discussion | Link",
+      "url": "https://www.producthunt.com/products/reflex-5",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T16:01:36-08:00",
+      "discovered_at": "2026-12-08T11:02:09.454919+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "a4b8c7bc57893ebd",
+      "title": "Loopback Inbox",
+      "summary": "One inbox for every agent you run Discussion | Link",
+      "url": "https://www.producthunt.com/products/loopback-inbox",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T15:51:14-08:00",
+      "discovered_at": "2026-12-08T11:02:09.454980+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "e7dffdd7749ce7f1",
+      "title": "Sparkle",
+      "summary": "Live call intelligence, for builders Discussion | Link",
+      "url": "https://www.producthunt.com/products/sparkle-92c04a8e-fec3-4236-ab87-a116a90afb42",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T13:45:01-08:00",
+      "discovered_at": "2026-12-08T11:02:09.455037+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "28c1afb8804dd4d2",
+      "title": "Zo Cloud",
+      "summary": "Infrastructure for autonomous software Discussion | Link",
+      "url": "https://www.producthunt.com/products/zo-computer",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T10:24:06-08:00",
+      "discovered_at": "2026-12-08T11:02:09.455211+00:00",
       "score": 22.2,
       "status": "new"
     }
