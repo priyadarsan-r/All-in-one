@@ -3977,6 +3977,123 @@
       "created_at": "2026-12-08T11:02:10.231080+00:00",
       "status": "rendered",
       "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: NASA’s Mars Rovers Close Out Year of Records, New Science",
+      "narration": "Here's something worth discovering. NASA’s Mars Rovers Close Out Year of Records, New Science. NASA’s two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer in its ascent of Mount Sharp an. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "NASA’s Mars Rovers Close Out Year of Records, New Science — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+          "visual_query": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+          "duration": 8
+        },
+        {
+          "text": "NASA’s two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehi",
+          "visual_query": "NASA’s Mars Rovers Close Out Year of Records, New Science visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "NASA’s Mars Rovers Close Out Year of Records, New Science"
+      ],
+      "sources": [
+        "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-35015a0023f7646d",
+      "topic_id": "35015a0023f7646d",
+      "created_at": "2026-12-09T11:42:55.047270+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "narration": "Here's something worth discovering. NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat. Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+          "visual_query": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+          "duration": 8
+        },
+        {
+          "text": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement",
+          "visual_query": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat"
+      ],
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-fe0ce1f95f490cd3",
+      "topic_id": "fe0ce1f95f490cd3",
+      "created_at": "2026-12-09T11:42:55.047297+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "narration": "Here's something worth discovering. NASA Releases First Images From Nancy Grace Roman Space Telescope. Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outs. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "NASA Releases First Images From Nancy Grace Roman Space Telescope — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+          "visual_query": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+          "duration": 8
+        },
+        {
+          "text": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in hi",
+          "visual_query": "NASA Releases First Images From Nancy Grace Roman Space Telescope visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "NASA Releases First Images From Nancy Grace Roman Space Telescope"
+      ],
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-7b42742ad22159b7",
+      "topic_id": "7b42742ad22159b7",
+      "created_at": "2026-12-09T11:42:55.047311+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
     }
   ]
 }

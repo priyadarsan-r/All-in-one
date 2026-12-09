@@ -1,182 +1,6 @@
 {
   "topics": [
     {
-      "id": "8f958bbe32012026",
-      "title": "Valin",
-      "summary": "Your private memory for everything you save. Discussion | Link",
-      "url": "https://www.producthunt.com/products/valin",
-      "source": "www.producthunt.com",
-      "published": "2026-11-10T05:06:44-08:00",
-      "discovered_at": "2026-11-11T14:29:46.041733+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "26a90d5580670d1d",
-      "title": "nizima ACTION!!",
-      "summary": "Powerful editing, expressive characters, zero installs. Discussion | Link",
-      "url": "https://www.producthunt.com/products/nizima-action-by-live2d",
-      "source": "www.producthunt.com",
-      "published": "2026-11-10T02:30:42-08:00",
-      "discovered_at": "2026-11-11T14:29:46.041771+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "0eb9ab947b972079",
-      "title": "StableBar",
-      "summary": "A native, open-source menu bar for macOS Discussion | Link",
-      "url": "https://www.producthunt.com/products/stablebar",
-      "source": "www.producthunt.com",
-      "published": "2026-11-10T05:11:57-08:00",
-      "discovered_at": "2026-11-11T14:29:46.041808+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "c85adeb21a896305",
-      "title": "Kippy AI",
-      "summary": "Learn languages while having fun! Discussion | Link",
-      "url": "https://www.producthunt.com/products/kippy-ai",
-      "source": "www.producthunt.com",
-      "published": "2026-11-08T03:17:04-08:00",
-      "discovered_at": "2026-11-11T14:29:46.041843+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "7b066d8869464ae9",
-      "title": "TIL that former Tsar Simeon II of Bulgaria and the current Dalai Lama are the only two people still living who were heads of state during World War II",
-      "summary": "&#32; submitted by &#32; /u/TooManySnipers [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xtx0yl/til_that_former_tsar_simeon_ii_of_bulgaria_and/",
-      "source": "www.reddit.com",
-      "published": "2026-11-11T23:24:42+00:00",
-      "discovered_at": "2026-11-12T00:42:27.311253+00:00",
-      "score": 28.2,
-      "status": "scripted"
-    },
-    {
-      "id": "e4101abf107c730a",
-      "title": "TIL Canada has the longest coastline in the world",
-      "summary": "&#32; submitted by &#32; /u/iStar08 [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xttcsv/til_canada_has_the_longest_coastline_in_the_world/",
-      "source": "www.reddit.com",
-      "published": "2026-11-11T20:53:57+00:00",
-      "discovered_at": "2026-11-12T00:42:27.311164+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "64f38816a89b4ea9",
-      "title": "TIL about the USS Tang, the submarine that sank more enemy ships (33) than any other American sub in World War II. Launched in 1943, she was sunk by her own torpedo in October 1944, killing most of her crew.",
-      "summary": "&#32; submitted by &#32; /u/RaccoonCityTacos [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xtws16/til_about_the_uss_tang_the_submarine_that_sank/",
-      "source": "www.reddit.com",
-      "published": "2026-11-11T23:13:48+00:00",
-      "discovered_at": "2026-11-12T00:42:27.311609+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "613a60f536ec1291",
-      "title": "TIL that Wendy Rush, widow of Stockton Rush CEO of Oceangate who died during the trip down to Titanic, is the great great granddaughter of Ida and Isidor Straus who died during the sinking of the Titanic in 1912",
-      "summary": "&#32; submitted by &#32; /u/RemarkableExample542 [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xtq4qp/til_that_wendy_rush_widow_of_stockton_rush_ceo_of/",
-      "source": "www.reddit.com",
-      "published": "2026-11-11T18:50:54+00:00",
-      "discovered_at": "2026-11-12T00:42:27.311687+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "edd8d44eead71e64",
-      "title": "TIL although China’s men’s national soccer team has qualified for the FIFA World Cup only once, in 2002, President Xi Jinping has an ambitious initiative known as the “Chinese Football Dream,” with the ultimate goal of turning China into a world-class soccer power and winning the World Cup by 2050.",
-      "summary": "&#32; submitted by &#32; /u/carboncopy95437 [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xtu8aj/til_although_chinas_mens_national_soccer_team_has/",
-      "source": "www.reddit.com",
-      "published": "2026-11-11T21:28:28+00:00",
-      "discovered_at": "2026-11-12T00:42:27.311762+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "5eab5dc17cb11335",
-      "title": "Seedream 5.5 by ByteDance",
-      "summary": "ByteDance's AI image model built for 100-round editing Discussion | Link",
-      "url": "https://www.producthunt.com/products/seedream-4-0",
-      "source": "www.producthunt.com",
-      "published": "2026-11-09T05:57:21-08:00",
-      "discovered_at": "2026-11-12T00:42:26.896256+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "262e59f45c2bb895",
-      "title": "Muse Ember by Meta",
-      "summary": "Meta's low-cost AI model for high-volume agent tasks Discussion | Link",
-      "url": "https://www.producthunt.com/products/meta-ai",
-      "source": "www.producthunt.com",
-      "published": "2026-11-09T14:14:58-08:00",
-      "discovered_at": "2026-11-12T00:42:26.896458+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "f1410734437c68ee",
-      "title": "Subscriptrack",
-      "summary": "Connect your email, see every subscription you pay for Discussion | Link",
-      "url": "https://www.producthunt.com/products/subscriptrack",
-      "source": "www.producthunt.com",
-      "published": "2026-11-10T06:06:07-08:00",
-      "discovered_at": "2026-11-12T00:42:26.896571+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "a34df7cd063c6586",
-      "title": "Mitra MCP",
-      "summary": "Give your AI agents access to your personal phone line Discussion | Link",
-      "url": "https://www.producthunt.com/products/mitra-5",
-      "source": "www.producthunt.com",
-      "published": "2026-11-10T10:52:46-08:00",
-      "discovered_at": "2026-11-12T00:42:26.896655+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "37b17b31aefdacba",
-      "title": "Earlybird",
-      "summary": "29M-param speech-to-text that outputs words before they end Discussion | Link",
-      "url": "https://www.producthunt.com/products/earlybird-5",
-      "source": "www.producthunt.com",
-      "published": "2026-11-10T15:11:21-08:00",
-      "discovered_at": "2026-11-12T00:42:26.896726+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "0c38720cb969799f",
-      "title": "Padrail",
-      "summary": "Turn your MacBook trackpad edges into controls Discussion | Link",
-      "url": "https://www.producthunt.com/products/padrail",
-      "source": "www.producthunt.com",
-      "published": "2026-11-10T12:27:40-08:00",
-      "discovered_at": "2026-11-12T00:42:26.896855+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "edaa4eb227bc7778",
-      "title": "RigSpark",
-      "summary": "Know which AI to run on your own computer Discussion | Link",
-      "url": "https://www.producthunt.com/products/rigspark",
-      "source": "www.producthunt.com",
-      "published": "2026-11-10T17:26:24-08:00",
-      "discovered_at": "2026-11-12T00:42:26.896925+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "54de42aba9e3c15e",
       "title": "Binqo",
       "summary": "A tiny friend in your Mac's notch Discussion | Link",
@@ -10239,7 +10063,7 @@
       "published": "Mon, 07 Dec 2026 20:37:09 +0000",
       "discovered_at": "2026-12-08T01:58:39.658666+00:00",
       "score": 29.0,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "e5cf2b1ea475b1d2",
@@ -10569,7 +10393,7 @@
       "published": "Tue, 08 Dec 2026 16:58:13 +0000",
       "discovered_at": "2026-12-08T18:22:08.149944+00:00",
       "score": 33.5,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "8eb9b82d4a07347f",
@@ -10789,7 +10613,7 @@
       "published": "Tue, 08 Dec 2026 22:09:10 +0000",
       "discovered_at": "2026-12-09T11:18:25.186631+00:00",
       "score": 30.5,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "ae9d73561fe5a0e0",
@@ -10997,6 +10821,182 @@
       "source": "www.producthunt.com",
       "published": "2026-12-07T09:20:39-08:00",
       "discovered_at": "2026-12-09T11:18:24.886190+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "d4533a1b88cfb5c2",
+      "title": "Switch AI",
+      "summary": "Your AI agents are now teammates in Slack or Teams Discussion | Link",
+      "url": "https://www.producthunt.com/products/switch-11",
+      "source": "www.producthunt.com",
+      "published": "2026-11-09T11:28:51-08:00",
+      "discovered_at": "2026-12-09T11:42:54.154076+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "0c30422e73d665b8",
+      "title": "powerlifter.tech",
+      "summary": "Link in bio for powerlifters: meet results, PRs, links Discussion | Link",
+      "url": "https://www.producthunt.com/products/powerlifter-tech",
+      "source": "www.producthunt.com",
+      "published": "2026-12-08T03:52:21-08:00",
+      "discovered_at": "2026-12-09T11:42:54.154272+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "eb73a5b8f375cef4",
+      "title": "Typist",
+      "summary": "Voice keyboard that types Hinglish the way you text Discussion | Link",
+      "url": "https://www.producthunt.com/products/typist-3",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T19:56:32-08:00",
+      "discovered_at": "2026-12-09T11:42:54.154338+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "7a57812a1f3080a9",
+      "title": "StatsRaven",
+      "summary": "Self-hosted analytics you can talk to Discussion | Link",
+      "url": "https://www.producthunt.com/products/statsraven",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T04:08:41-08:00",
+      "discovered_at": "2026-12-09T11:42:54.154402+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "ba20bef831293d00",
+      "title": "Nekomi",
+      "summary": "Mixed-language AI subtitles on web, Premiere & Resolve Discussion | Link",
+      "url": "https://www.producthunt.com/products/nekomi",
+      "source": "www.producthunt.com",
+      "published": "2026-12-05T22:29:38-08:00",
+      "discovered_at": "2026-12-09T11:42:54.154456+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "b97746423c05b889",
+      "title": "ReleaseBase",
+      "summary": "Turn commits into polished release notes, then ship them Discussion | Link",
+      "url": "https://www.producthunt.com/products/releasebase-2",
+      "source": "www.producthunt.com",
+      "published": "2026-12-05T07:08:51-08:00",
+      "discovered_at": "2026-12-09T11:42:54.154502+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "f0c6960f0a8b2935",
+      "title": "Mina 2.0",
+      "summary": "AI sales teammate that works the whole call with your reps Discussion | Link",
+      "url": "https://www.producthunt.com/products/mina-meeting-assistant",
+      "source": "www.producthunt.com",
+      "published": "2026-12-04T08:04:31-08:00",
+      "discovered_at": "2026-12-09T11:42:54.154548+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "a2093d91bb301bf9",
+      "title": "Haiva Companion",
+      "summary": "Your private AI companion, even offline Discussion | Link",
+      "url": "https://www.producthunt.com/products/haiva",
+      "source": "www.producthunt.com",
+      "published": "2026-12-02T22:56:10-08:00",
+      "discovered_at": "2026-12-09T11:42:54.154592+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "b33319a7b1e522c5",
+      "title": "Viktor Jobs",
+      "summary": "Delegate outcomes, not tasks Discussion | Link",
+      "url": "https://www.producthunt.com/products/viktor",
+      "source": "www.producthunt.com",
+      "published": "2026-12-02T11:55:36-08:00",
+      "discovered_at": "2026-12-09T11:42:54.154634+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "a7cab96d96ff4346",
+      "title": "Switch for Claude",
+      "summary": "Every Claude account open at once, with live usage limits Discussion | Link",
+      "url": "https://www.producthunt.com/products/switch-for-claude",
+      "source": "www.producthunt.com",
+      "published": "2026-11-18T08:03:47-08:00",
+      "discovered_at": "2026-12-09T11:42:54.154687+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "3f1a2abeaf878f90",
+      "title": "Mistral Crashtral",
+      "summary": "Mistral's physics model for frontal crash simulation Discussion | Link",
+      "url": "https://www.producthunt.com/products/mistral-7b",
+      "source": "www.producthunt.com",
+      "published": "2026-12-03T09:38:47-08:00",
+      "discovered_at": "2026-12-09T11:42:54.154743+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "0e819bb72cdc3bea",
+      "title": "Gramec",
+      "summary": "Listen to whole albums again, the old-fashioned way Discussion | Link",
+      "url": "https://www.producthunt.com/products/gramec",
+      "source": "www.producthunt.com",
+      "published": "2026-12-08T08:14:38-08:00",
+      "discovered_at": "2026-12-09T11:42:54.154799+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "6510ba5b18439ea2",
+      "title": "Blutui",
+      "summary": "Agentic web development built for agencies Discussion | Link",
+      "url": "https://www.producthunt.com/products/blutui",
+      "source": "www.producthunt.com",
+      "published": "2026-11-29T17:38:42-08:00",
+      "discovered_at": "2026-12-09T11:42:54.154845+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "f6e56b5bdc7eff4f",
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
+      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+      "source": "science.nasa.gov",
+      "published": "Tue, 08 Dec 2026 18:04:11 +0000",
+      "discovered_at": "2026-12-09T11:42:54.829694+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "ba87d1785b558fcb",
+      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]",
+      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+      "source": "science.nasa.gov",
+      "published": "Tue, 08 Dec 2026 17:50:34 +0000",
+      "discovered_at": "2026-12-09T11:42:54.829931+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "690ede274b6dd12e",
+      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+      "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long […]",
+      "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+      "source": "science.nasa.gov",
+      "published": "Tue, 08 Dec 2026 17:49:50 +0000",
+      "discovered_at": "2026-12-09T11:42:54.830016+00:00",
       "score": 22.2,
       "status": "new"
     }
