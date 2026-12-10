@@ -1,138 +1,6 @@
 {
   "topics": [
     {
-      "id": "9ff0ce61aa73777b",
-      "title": "Marqly 7.0",
-      "summary": "Bookmarks you can query to find the things you saved Discussion | Link",
-      "url": "https://www.producthunt.com/products/marqly",
-      "source": "www.producthunt.com",
-      "published": "2026-11-11T09:31:09-08:00",
-      "discovered_at": "2026-11-12T15:13:10.645167+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "8e9b6b82753ed0b0",
-      "title": "Harness Memory",
-      "summary": "Long-term memory for agents, across every harness Discussion | Link",
-      "url": "https://www.producthunt.com/products/epsilla",
-      "source": "www.producthunt.com",
-      "published": "2026-11-11T00:31:32-08:00",
-      "discovered_at": "2026-11-12T15:13:10.645247+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "6d5a7fffc819279b",
-      "title": "Gemini Decisions API",
-      "summary": "Fast, calibrated multimodal decisions Discussion | Link",
-      "url": "https://www.producthunt.com/products/google",
-      "source": "www.producthunt.com",
-      "published": "2026-11-11T11:44:51-08:00",
-      "discovered_at": "2026-11-12T15:13:10.645321+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "59468c5c530d61ba",
-      "title": "Sluice",
-      "summary": "Room to build on your Mac, even with 20 agents at once Discussion | Link",
-      "url": "https://www.producthunt.com/products/sluice-2",
-      "source": "www.producthunt.com",
-      "published": "2026-11-11T09:23:51-08:00",
-      "discovered_at": "2026-11-12T15:13:10.645513+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "7b43af970b0a822f",
-      "title": "NASA Ames Stars of the Month: November 2026",
-      "summary": "The NASA Ames Science Directorate recognizes the outstanding contributions of (pictured left to right) Alyssa Villanueva, Steve Howell, and Samuel LeBlanc. Their commitment to the NASA mission represents the entrepreneurial spirit, technical expertise, and collaborative disposition needed to explore this world and beyond. Space Biosciences Star: Alyssa Villanueva Alyssa Villaneuva is an engineer at Blue [&#8230;]",
-      "url": "https://www.nasa.gov/general/nasa-ames-stars-of-the-month-november-2026/",
-      "source": "www.nasa.gov",
-      "published": "Thu, 12 Nov 2026 17:54:32 +0000",
-      "discovered_at": "2026-11-12T23:38:58.744206+00:00",
-      "score": 35.0,
-      "status": "scripted"
-    },
-    {
-      "id": "b7b656f357e7686a",
-      "title": "Heart in the Sky at NASA Kennedy",
-      "summary": "The U.S. Air Force Thunderbirds create a heart-shaped smoke trail during a flight maneuver near NASA’s Vehicle Assembly Building during the agency’s MAX POWER expo and air show on Sunday, Nov. 8, 2026, at NASA’s Kennedy Space Center in Florida. NASA’s MAX POWER is an aerospace festival celebrating the past, present, and future of flight [&#8230;]",
-      "url": "https://www.nasa.gov/image-article/heart-in-the-sky-at-nasa-kennedy/",
-      "source": "www.nasa.gov",
-      "published": "Thu, 12 Nov 2026 19:12:49 +0000",
-      "discovered_at": "2026-11-12T23:38:58.744039+00:00",
-      "score": 29.0,
-      "status": "scripted"
-    },
-    {
-      "id": "7d10245eef1dd503",
-      "title": "TIL that Pixar came up with the idea of putting production babies in movie credits when they were making Toy Story. Since then, it has also become commonplace in video game credits.",
-      "summary": "&#32; submitted by &#32; /u/bros402 [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xuorqc/til_that_pixar_came_up_with_the_idea_of_putting/",
-      "source": "www.reddit.com",
-      "published": "2026-11-12T21:08:09+00:00",
-      "discovered_at": "2026-11-12T23:38:58.081451+00:00",
-      "score": 27.5,
-      "status": "new"
-    },
-    {
-      "id": "2bfc324b90448d16",
-      "title": "TIL that Xavier Von Erck, founder of the group \"Perverted Justice\" behind the show \"To Catch a Predator\", once catfished a former member for months, even having online sex with him, to get him to leave his wife and publicly humiliate him by promising to meet up and live together",
-      "summary": "&#32; submitted by &#32; /u/CK_Mar [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xumrem/til_that_xavier_von_erck_founder_of_the_group/",
-      "source": "www.reddit.com",
-      "published": "2026-11-12T19:49:56+00:00",
-      "discovered_at": "2026-11-12T23:38:58.081590+00:00",
-      "score": 26.0,
-      "status": "new"
-    },
-    {
-      "id": "14beee6d4c49f2b2",
-      "title": "Plurai Simulation",
-      "summary": "A simulated world that makes your agent improve on every run Discussion | Link",
-      "url": "https://www.producthunt.com/products/plurai",
-      "source": "www.producthunt.com",
-      "published": "2026-11-05T11:33:30-08:00",
-      "discovered_at": "2026-11-12T23:38:57.382732+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "35386f3ce51adb8a",
-      "title": "TIL there is one German and two Italian World War II POWs buried at Arlington National Cemetery",
-      "summary": "&#32; submitted by &#32; /u/kramerica_intern [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xuhp6m/til_there_is_one_german_and_two_italian_world_war/",
-      "source": "www.reddit.com",
-      "published": "2026-11-12T16:43:56+00:00",
-      "discovered_at": "2026-11-12T23:38:58.082132+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "63acd89930fb83c3",
-      "title": "Skysoon",
-      "summary": "Beautiful weather timelines and countdowns to what's next. Discussion | Link",
-      "url": "https://www.producthunt.com/products/skysoon",
-      "source": "www.producthunt.com",
-      "published": "2026-11-11T12:59:20-08:00",
-      "discovered_at": "2026-11-12T23:38:57.383518+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "bd2252175cf32e37",
-      "title": "Omnigraph",
-      "summary": "Open source graph database for your AI agents Discussion | Link",
-      "url": "https://www.producthunt.com/products/omnigraph",
-      "source": "www.producthunt.com",
-      "published": "2026-10-30T07:36:05-07:00",
-      "discovered_at": "2026-11-12T23:38:57.381819+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "b04f6e806cacef41",
       "title": "Insight7 Voice AI Agents",
       "summary": "AI voice agents that call your customers for you Discussion | Link",
@@ -10997,6 +10865,138 @@
       "source": "www.producthunt.com",
       "published": "2026-12-03T12:42:00-08:00",
       "discovered_at": "2026-12-10T14:36:52.511428+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "ce2dbf72c46862ea",
+      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+      "summary": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029.&#160; The progress was highlighted during a technical review and working group meetings held Nov. 3-5 at NASA’s Langley Research Center [&#8230;]",
+      "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+      "source": "www.nasa.gov",
+      "published": "Thu, 10 Dec 2026 14:40:16 +0000",
+      "discovered_at": "2026-12-10T22:39:37.661135+00:00",
+      "score": 29.8,
+      "status": "new"
+    },
+    {
+      "id": "305f0271ae8a250a",
+      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will [&#8230;]",
+      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+      "source": "www.nasa.gov",
+      "published": "Thu, 10 Dec 2026 16:30:00 +0000",
+      "discovered_at": "2026-12-10T22:39:37.660767+00:00",
+      "score": 27.5,
+      "status": "new"
+    },
+    {
+      "id": "9909420c26403a60",
+      "title": "Replica Spacesuit at Embassy of Italy",
+      "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy&#8217;s role in supporting NASA&#8217;s Moon Base [&#8230;]",
+      "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+      "source": "www.nasa.gov",
+      "published": "Thu, 10 Dec 2026 16:12:40 +0000",
+      "discovered_at": "2026-12-10T22:39:37.661020+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "210a008a3e18475a",
+      "title": "Programmable Tooltip for Mac",
+      "summary": "Select text and instantly run any custom action you created Discussion | Link",
+      "url": "https://www.producthunt.com/products/programmable-tooltip-for-mac",
+      "source": "www.producthunt.com",
+      "published": "2026-12-09T18:41:47-08:00",
+      "discovered_at": "2026-12-10T22:39:37.209822+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "e7b08bc9bfa28da2",
+      "title": "Encore",
+      "summary": "Let your agent ship to production in your own cloud Discussion | Link",
+      "url": "https://www.producthunt.com/products/encore-3",
+      "source": "www.producthunt.com",
+      "published": "2026-12-09T08:35:46-08:00",
+      "discovered_at": "2026-12-10T22:39:37.209912+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "da1df1124f30e53c",
+      "title": "AI Race 2026",
+      "summary": "Relive AI evolving in 2026 & call the winner for 2027 Discussion | Link",
+      "url": "https://www.producthunt.com/products/arena-5",
+      "source": "www.producthunt.com",
+      "published": "2026-12-08T10:31:52-08:00",
+      "discovered_at": "2026-12-10T22:39:37.209249+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "d318933bd88955ad",
+      "title": "TakTakBeam",
+      "summary": "Send files with light, iPhone to Android Discussion | Link",
+      "url": "https://www.producthunt.com/products/taktakbeam",
+      "source": "www.producthunt.com",
+      "published": "2026-12-09T23:38:56-08:00",
+      "discovered_at": "2026-12-10T22:39:37.209469+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "6bbd895b0b7cd045",
+      "title": "MiniMax Code",
+      "summary": "Coding harness and desktop agent built for token efficiency Discussion | Link",
+      "url": "https://www.producthunt.com/products/minimax",
+      "source": "www.producthunt.com",
+      "published": "2026-12-09T01:31:03-08:00",
+      "discovered_at": "2026-12-10T22:39:37.209582+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "8f190e225e34ef32",
+      "title": "baton",
+      "summary": "Keep coding when one Claude subscription runs out Discussion | Link",
+      "url": "https://www.producthunt.com/products/baton-10",
+      "source": "www.producthunt.com",
+      "published": "2026-12-09T06:33:37-08:00",
+      "discovered_at": "2026-12-10T22:39:37.209655+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "27f62ae30bba0db5",
+      "title": "camelRun by camelAI",
+      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle. Discussion | Link",
+      "url": "https://www.producthunt.com/products/camelai",
+      "source": "www.producthunt.com",
+      "published": "2026-12-09T13:47:37-08:00",
+      "discovered_at": "2026-12-10T22:39:37.209731+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "a236f3fa104c9e13",
+      "title": "Paranormal Activity Monitor",
+      "summary": "Kill what your agent left running on your Mac. Discussion | Link",
+      "url": "https://www.producthunt.com/products/paranormal-activity-monitor",
+      "source": "www.producthunt.com",
+      "published": "2026-12-09T09:08:37-08:00",
+      "discovered_at": "2026-12-10T22:39:37.209992+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "5441a26d2b9bca53",
+      "title": "SendMQ",
+      "summary": "One API for background jobs and webhooks Discussion | Link",
+      "url": "https://www.producthunt.com/products/sendmq",
+      "source": "www.producthunt.com",
+      "published": "2026-12-09T08:10:05-08:00",
+      "discovered_at": "2026-12-10T22:39:37.210085+00:00",
       "score": 22.2,
       "status": "new"
     }
