@@ -4094,6 +4094,123 @@
       "created_at": "2026-12-09T11:42:55.047311+00:00",
       "status": "rendered",
       "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: A Colorful View from the International Space Station",
+      "narration": "Here's something worth discovering. A Colorful View from the International Space Station. The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the sp. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "A Colorful View from the International Space Station — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "A Colorful View from the International Space Station",
+          "visual_query": "A Colorful View from the International Space Station",
+          "duration": 8
+        },
+        {
+          "text": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photo",
+          "visual_query": "A Colorful View from the International Space Station visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "A Colorful View from the International Space Station"
+      ],
+      "sources": [
+        "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-0594b63a0098d91a",
+      "topic_id": "0594b63a0098d91a",
+      "created_at": "2026-12-10T14:36:53.353206+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: Texas A&M University Opens Space Institute Near NASA Johnson",
+      "narration": "Here's something worth discovering. Texas A&M University Opens Space Institute Near NASA Johnson. The future of space exploration is taking shape in Houston.&#160;&#160; The Texas A&#38;M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, gov. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "Texas A&M University Opens Space Institute Near NASA Johnson — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "Texas A&M University Opens Space Institute Near NASA Johnson",
+          "visual_query": "Texas A&M University Opens Space Institute Near NASA Johnson",
+          "duration": 8
+        },
+        {
+          "text": "The future of space exploration is taking shape in Houston.&#160;&#160; The Texas A&#38;M University Space Institute ope",
+          "visual_query": "Texas A&M University Opens Space Institute Near NASA Johnson visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "Texas A&M University Opens Space Institute Near NASA Johnson"
+      ],
+      "sources": [
+        "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-c36326031fef7d05",
+      "topic_id": "c36326031fef7d05",
+      "created_at": "2026-12-10T14:36:53.353237+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: APOD: 2026 November 13 – NGC 206 and the Star Clouds of Andromeda",
+      "narration": "Here's something worth discovering. APOD: 2026 November 13 – NGC 206 and the Star Clouds of Andromeda. APOD Science APOD APOD: 2026 November 13 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or phot. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "APOD: 2026 November 13 – NGC 206 and the Star Clouds of Andromeda — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "APOD: 2026 November 13 – NGC 206 and the Star Clouds of Andromeda",
+          "visual_query": "APOD: 2026 November 13 – NGC 206 and the Star Clouds of Andromeda",
+          "duration": 8
+        },
+        {
+          "text": "APOD Science APOD APOD: 2026 November 13 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education Abo",
+          "visual_query": "APOD: 2026 November 13 – NGC 206 and the Star Clouds of Andromeda visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "APOD: 2026 November 13 – NGC 206 and the Star Clouds of Andromeda"
+      ],
+      "sources": [
+        "https://science.nasa.gov/image-article/apod-2026-november-13-ngc-206-and-the-star-clouds-of-andromeda/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-b0bb831a16a0b9fd",
+      "topic_id": "b0bb831a16a0b9fd",
+      "created_at": "2026-12-10T14:36:53.353253+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
     }
   ]
 }
