@@ -1,149 +1,6 @@
 {
   "topics": [
     {
-      "id": "e2760cdb51e0f99d",
-      "title": "qorqbot",
-      "summary": "Proactive agent for business work Discussion | Link",
-      "url": "https://www.producthunt.com/products/qorqbot",
-      "source": "www.producthunt.com",
-      "published": "2026-10-18T13:15:41-07:00",
-      "discovered_at": "2026-11-13T19:40:36.377031+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "f4a3fca89ed781da",
-      "title": "Burnstate",
-      "summary": "Claude Code, Codex & Cursor limits, paced in your menu bar Discussion | Link",
-      "url": "https://www.producthunt.com/products/burnstate",
-      "source": "www.producthunt.com",
-      "published": "2026-11-10T01:15:58-08:00",
-      "discovered_at": "2026-11-13T19:40:36.377136+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "97521dc5aa383cd9",
-      "title": "Kairos",
-      "summary": "Personal analytics engine across health, finances, & social Discussion | Link",
-      "url": "https://www.producthunt.com/products/kairos-18",
-      "source": "www.producthunt.com",
-      "published": "2026-11-07T08:38:24-08:00",
-      "discovered_at": "2026-11-13T19:40:36.377238+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "28a1b273c91dcd39",
-      "title": "StockRip",
-      "summary": "Trading cards, literally digital cards with tokenized stocks Discussion | Link",
-      "url": "https://www.producthunt.com/products/stockrip",
-      "source": "www.producthunt.com",
-      "published": "2026-11-12T22:46:57-08:00",
-      "discovered_at": "2026-11-13T19:40:36.377342+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "8c3fb3fc4c180535",
-      "title": "TIL about Achromatopsia A Rare Condition That Makes People See the Entire World in Black and White.",
-      "summary": "&#32; submitted by &#32; /u/FearMyCock [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvpng4/til_about_achromatopsia_a_rare_condition_that/",
-      "source": "www.reddit.com",
-      "published": "2026-11-14T01:24:08+00:00",
-      "discovered_at": "2026-11-14T06:20:31.825000+00:00",
-      "score": 28.2,
-      "status": "new"
-    },
-    {
-      "id": "a260e5be1887c2b4",
-      "title": "TIL that Elvis Presley did 636 sold out shows in Las Vegas and never once performed his song “Viva Las Vegas”",
-      "summary": "&#32; submitted by &#32; /u/Seraphenigma [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvqs2h/til_that_elvis_presley_did_636_sold_out_shows_in/",
-      "source": "www.reddit.com",
-      "published": "2026-11-14T02:21:52+00:00",
-      "discovered_at": "2026-11-14T06:20:31.823783+00:00",
-      "score": 26.0,
-      "status": "new"
-    },
-    {
-      "id": "d13539a90600ddcb",
-      "title": "TIL that during the filming of Titanic, about 80 cast and crew members, including James Cameron, were hospitalized after eating clam chowder laced with PCP. The local ER descended into chaos as the drugged crew members raced wheelchairs down the hallways and formed impromptu conga lines.",
-      "summary": "&#32; submitted by &#32; /u/How-To-Project [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvsexb/til_that_during_the_filming_of_titanic_about_80/",
-      "source": "www.reddit.com",
-      "published": "2026-11-14T03:45:44+00:00",
-      "discovered_at": "2026-11-14T06:20:31.824047+00:00",
-      "score": 26.0,
-      "status": "new"
-    },
-    {
-      "id": "2505a0fbb015ac24",
-      "title": "TIL that in the 1920s, \"balloon jumping\" was a popular fad where people harnessed themselves to small helium balloons to leap hundreds of feet over fields and buildings, until a series of lethal accidents ended the trend.",
-      "summary": "&#32; submitted by &#32; /u/delano1998 [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvqpb6/til_that_in_the_1920s_balloon_jumping_was_a/",
-      "source": "www.reddit.com",
-      "published": "2026-11-14T02:17:59+00:00",
-      "discovered_at": "2026-11-14T06:20:31.823590+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "b7ecca59746bb734",
-      "title": "TIL Blowing out candles on a cake increases the amount of bacteria on the surface frosting by 1400%",
-      "summary": "&#32; submitted by &#32; /u/somepeoplewait [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvj2h3/til_blowing_out_candles_on_a_cake_increases_the/",
-      "source": "www.reddit.com",
-      "published": "2026-11-13T20:40:01+00:00",
-      "discovered_at": "2026-11-14T06:20:31.823963+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "4de2ee9cdd609c73",
-      "title": "TIL that the Titanic is slowly being eaten away by iron-consuming bacteria, losing an estimated 130-200 kg of iron every day. One researcher estimates that it could take several centuries for the entire wreck to disappear",
-      "summary": "&#32; submitted by &#32; /u/FuckASchwarzenegger [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvkoa2/til_that_the_titanic_is_slowly_being_eaten_away/",
-      "source": "www.reddit.com",
-      "published": "2026-11-13T21:43:16+00:00",
-      "discovered_at": "2026-11-14T06:20:31.823880+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "a000a4d469ee45e0",
-      "title": "TIL that the Monster Consumer Stock Has Been Outperforming Apple, Tesla, and Coca-Cola. Since 2004, shares have surged more than 111,000%, a stretch of gains so extreme that a modest $1,000 stake is now worth more than $1 million.",
-      "summary": "&#32; submitted by &#32; /u/CycIon3 [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvlo43/til_that_the_monster_consumer_stock_has_been/",
-      "source": "www.reddit.com",
-      "published": "2026-11-13T22:24:04+00:00",
-      "discovered_at": "2026-11-14T06:20:31.824863+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "d149f9e4468b2bbf",
-      "title": "Expo Simulators",
-      "summary": "Cloud simulators built for agents Discussion | Link",
-      "url": "https://www.producthunt.com/products/expo",
-      "source": "www.producthunt.com",
-      "published": "2026-11-12T10:34:18-08:00",
-      "discovered_at": "2026-11-14T06:20:31.350399+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "1f29b34888344bde",
-      "title": "Paxper",
-      "summary": "Create cloud infrastructure visually and review every change Discussion | Link",
-      "url": "https://www.producthunt.com/products/paxper",
-      "source": "www.producthunt.com",
-      "published": "2026-11-12T12:57:17-08:00",
-      "discovered_at": "2026-11-14T06:20:31.350575+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "d9dd98aefa1e7f00",
       "title": "Willo",
       "summary": "A companion you talk to while you play WoW Discussion | Link",
@@ -10789,7 +10646,7 @@
       "published": "Fri, 11 Dec 2026 17:02:03 +0000",
       "discovered_at": "2026-12-12T09:32:41.140673+00:00",
       "score": 36.5,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "121a7c2706c91a31",
@@ -10800,7 +10657,7 @@
       "published": "Fri, 11 Dec 2026 17:01:46 +0000",
       "discovered_at": "2026-12-12T09:32:41.140801+00:00",
       "score": 36.5,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "42c3cb5558cdd592",
@@ -10811,7 +10668,7 @@
       "published": "2026-12-06T11:31:19-08:00",
       "discovered_at": "2026-12-12T09:32:40.806885+00:00",
       "score": 32.8,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "c2afea5489a9af24",
@@ -10997,6 +10854,149 @@
       "source": "www.producthunt.com",
       "published": "2026-12-11T07:43:21-08:00",
       "discovered_at": "2026-12-12T09:32:40.806343+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "df82fff6fabd7ef8",
+      "title": "Wenya",
+      "summary": "Find a time that works for everyone, right in the chat Discussion | Link",
+      "url": "https://www.producthunt.com/products/wenya",
+      "source": "www.producthunt.com",
+      "published": "2026-12-04T10:36:53-08:00",
+      "discovered_at": "2026-12-12T14:55:56.298251+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "f66ee188daca9230",
+      "title": "Veinote",
+      "summary": "Write, record and co-write your songs in one place Discussion | Link",
+      "url": "https://www.producthunt.com/products/veinote",
+      "source": "www.producthunt.com",
+      "published": "2026-11-24T19:48:08-08:00",
+      "discovered_at": "2026-12-12T14:55:56.298474+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "3e559c87646747e7",
+      "title": "POKO",
+      "summary": "Your pet cat with superpowers Discussion | Link",
+      "url": "https://www.producthunt.com/products/poko",
+      "source": "www.producthunt.com",
+      "published": "2026-12-11T23:15:34-08:00",
+      "discovered_at": "2026-12-12T14:55:56.298541+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "3902099d81c9f11c",
+      "title": "horin",
+      "summary": "a minimalistic, fast, native calendar for macOS Discussion | Link",
+      "url": "https://www.producthunt.com/products/horin",
+      "source": "www.producthunt.com",
+      "published": "2026-12-05T16:49:58-08:00",
+      "discovered_at": "2026-12-12T14:55:56.298596+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "963611146accaba1",
+      "title": "SnapDraw 2.0",
+      "summary": "Pin a screenshot on top and paste its path into your agent Discussion | Link",
+      "url": "https://www.producthunt.com/products/snapdraw",
+      "source": "www.producthunt.com",
+      "published": "2026-12-05T06:59:08-08:00",
+      "discovered_at": "2026-12-12T14:55:56.298675+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "f73035281537997d",
+      "title": "KanaSensei",
+      "summary": "Learn hiragana, katakana and JLPT kanji Discussion | Link",
+      "url": "https://www.producthunt.com/products/kanasensei",
+      "source": "www.producthunt.com",
+      "published": "2026-12-03T04:34:51-08:00",
+      "discovered_at": "2026-12-12T14:55:56.298727+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "1dcd66b13e90c6ca",
+      "title": "Sonura 1.0",
+      "summary": "Audio and visual studio with a browser-based DAW Discussion | Link",
+      "url": "https://www.producthunt.com/products/sonura",
+      "source": "www.producthunt.com",
+      "published": "2026-11-26T02:32:22-08:00",
+      "discovered_at": "2026-12-12T14:55:56.298773+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "c4c9289ae23b8662",
+      "title": "BugSnap",
+      "summary": "Invisible 18 KB bug widget with auto privacy masking Discussion | Link",
+      "url": "https://www.producthunt.com/products/bugsnap-2",
+      "source": "www.producthunt.com",
+      "published": "2026-12-04T21:08:14-08:00",
+      "discovered_at": "2026-12-12T14:55:56.298820+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "a6667c3523d84de1",
+      "title": "Amazon Trainium3SR",
+      "summary": "AWS's two-chip inference system for faster token output Discussion | Link",
+      "url": "https://www.producthunt.com/products/amazon-trainium3sr",
+      "source": "www.producthunt.com",
+      "published": "2026-12-02T10:04:17-08:00",
+      "discovered_at": "2026-12-12T14:55:56.298906+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "3eea9da6ae4956fb",
+      "title": "ScreenRide for Tesla",
+      "summary": "Your Tesla's touchscreen as a Mac display and iPhone mirror Discussion | Link",
+      "url": "https://www.producthunt.com/products/screenride-for-tesla",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T17:59:27-08:00",
+      "discovered_at": "2026-12-12T14:55:56.298956+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "7fa4fa5702ace76d",
+      "title": "Pocket Clear",
+      "summary": "The 5-second expense tracker Discussion | Link",
+      "url": "https://www.producthunt.com/products/pocket-clear-2",
+      "source": "www.producthunt.com",
+      "published": "2026-12-08T10:38:47-08:00",
+      "discovered_at": "2026-12-12T14:55:56.299003+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "f4798118533f672a",
+      "title": "Falling Object with Air Resistance",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the&#160;atmosphere&#160;is subjected to two external&#160;forces.&#160;The first force is the gravitational force, expressed as the&#160;weight&#160;of the object, and the second force is the aerodynamic&#160;drag&#160;of the object. The&#160;weight equation&#160;defines the weight&#160;W&#160;to be equal to the mass&#160;m&#160;of the object times the gravitational [&#8230;]",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+      "source": "www.nasa.gov",
+      "published": "Fri, 11 Dec 2026 17:04:24 +0000",
+      "discovered_at": "2026-12-12T14:55:56.914925+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "1eb8e6d8b545888f",
+      "title": "Aircraft Motion – Newton’s first law",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion –&#160;Newton&#8217;s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three&#160;laws of motion&#160;in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the [&#8230;]",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+      "source": "www.nasa.gov",
+      "published": "Fri, 11 Dec 2026 17:03:30 +0000",
+      "discovered_at": "2026-12-12T14:55:56.915156+00:00",
       "score": 22.2,
       "status": "new"
     }

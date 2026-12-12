@@ -4328,6 +4328,123 @@
       "created_at": "2026-12-11T15:25:01.848552+00:00",
       "status": "rendered",
       "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: Airplane Parts and Function",
+      "narration": "Here's something worth discovering. Airplane Parts and Function. BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to&#160;move&#160;people and cargo from on. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "Airplane Parts and Function — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "Airplane Parts and Function",
+          "visual_query": "Airplane Parts and Function",
+          "duration": 8
+        },
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions",
+          "visual_query": "Airplane Parts and Function visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "Airplane Parts and Function"
+      ],
+      "sources": [
+        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-60f4cd034a20ea63",
+      "topic_id": "60f4cd034a20ea63",
+      "created_at": "2026-12-12T14:55:57.151558+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: Fuselage",
+      "narration": "Here's something worth discovering. Fuselage. BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes&#160;are transportation devices which are designed to&#160;move&#160;people and cargo from one place to another. Airplanes come in many&#160;different&#160;shap. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "Fuselage — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "Fuselage",
+          "visual_query": "Fuselage",
+          "duration": 8
+        },
+        {
+          "text": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes&#160;are transportation devices which are designed to&#160;m",
+          "visual_query": "Fuselage visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "Fuselage"
+      ],
+      "sources": [
+        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-121a7c2706c91a31",
+      "topic_id": "121a7c2706c91a31",
+      "created_at": "2026-12-12T14:55:57.151590+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: Floodlight",
+      "narration": "Here's something worth discovering. Floodlight. Free, on-device photo and video search Discussion | Link. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "Floodlight — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "Floodlight",
+          "visual_query": "Floodlight",
+          "duration": 8
+        },
+        {
+          "text": "Free, on-device photo and video search Discussion | Link",
+          "visual_query": "Floodlight visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "Floodlight"
+      ],
+      "sources": [
+        "https://www.producthunt.com/products/floodlight"
+      ],
+      "needs_human_review": true,
+      "id": "cd-42c3cb5558cdd592",
+      "topic_id": "42c3cb5558cdd592",
+      "created_at": "2026-12-12T14:55:57.151602+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
     }
   ]
 }
