@@ -1,127 +1,6 @@
 {
   "topics": [
     {
-      "id": "edf2637c56c67024",
-      "title": "HiringNow",
-      "summary": "AI job agent that finds & apply for jobs before anyone else. Discussion | Link",
-      "url": "https://www.producthunt.com/products/hiringnow",
-      "source": "www.producthunt.com",
-      "published": "2026-11-02T02:23:37-08:00",
-      "discovered_at": "2026-11-14T17:59:44.102983+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "dac980e263cf1e1d",
-      "title": "Horef Rings",
-      "summary": "Any metric on any Apple Watch face, plus a daily score Discussion | Link",
-      "url": "https://www.producthunt.com/products/horef-rings",
-      "source": "www.producthunt.com",
-      "published": "2026-11-07T12:20:27-08:00",
-      "discovered_at": "2026-11-14T17:59:44.103051+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "33942005d390ef5d",
-      "title": "inread.app",
-      "summary": "your newsletters, outside your inbox Discussion | Link",
-      "url": "https://www.producthunt.com/products/inread-app",
-      "source": "www.producthunt.com",
-      "published": "2026-11-12T08:48:30-08:00",
-      "discovered_at": "2026-11-14T17:59:44.103480+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "08358f75a86c685a",
-      "title": "Uber Parking",
-      "summary": "Find, compare and reserve parking inside the Uber app Discussion | Link",
-      "url": "https://www.producthunt.com/products/uber",
-      "source": "www.producthunt.com",
-      "published": "2026-11-09T09:07:16-08:00",
-      "discovered_at": "2026-11-14T17:59:44.103739+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "c343ca8e966a1548",
-      "title": "TIL that as recently as 1996, the US Government had the \"Board of Tea Appeals\" and the \"Board of Tea Experts\", whose entire job was to judge the quality of imported tea. If they didn't like it according to their standards, they could \"order destruction\" of the tea.",
-      "summary": "&#32; submitted by &#32; /u/PillowManExtreme [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvvk6u/til_that_as_recently_as_1996_the_us_government/",
-      "source": "www.reddit.com",
-      "published": "2026-11-14T06:40:34+00:00",
-      "discovered_at": "2026-11-14T17:59:44.754704+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "4519cb58e2ed1f81",
-      "title": "Drops",
-      "summary": "Discover new music through moments your friends love Discussion | Link",
-      "url": "https://www.producthunt.com/products/drops-4",
-      "source": "www.producthunt.com",
-      "published": "2026-11-09T14:54:34-08:00",
-      "discovered_at": "2026-11-14T17:59:44.102577+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "a3e1f64956f0ac32",
-      "title": "Kokonut UI",
-      "summary": "Open-source UI components for your AI agent Discussion | Link",
-      "url": "https://www.producthunt.com/products/kokonutui",
-      "source": "www.producthunt.com",
-      "published": "2026-11-01T02:27:54-08:00",
-      "discovered_at": "2026-11-14T17:59:44.102743+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "5dd4712ea7a89930",
-      "title": "Thunder",
-      "summary": "A blazing-fast, persistent, key-value AI workload database Discussion | Link",
-      "url": "https://www.producthunt.com/products/thunder-3",
-      "source": "www.producthunt.com",
-      "published": "2026-11-13T13:27:29-08:00",
-      "discovered_at": "2026-11-14T17:59:44.103116+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "7d8122cb1397f81a",
-      "title": "MAP & GO!",
-      "summary": "See your day on the map Discussion | Link",
-      "url": "https://www.producthunt.com/products/expert-chase-deleted-1107920",
-      "source": "www.producthunt.com",
-      "published": "2026-10-21T13:14:51-07:00",
-      "discovered_at": "2026-11-14T17:59:44.103178+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "bfbe0aae8c33e88c",
-      "title": "ScreenGo",
-      "summary": "screen recorder for Mac with auto zooms and virtual webcam Discussion | Link",
-      "url": "https://www.producthunt.com/products/screengo",
-      "source": "www.producthunt.com",
-      "published": "2026-11-09T07:57:03-08:00",
-      "discovered_at": "2026-11-14T17:59:44.103238+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "144546c49014092b",
-      "title": "Restoration Scope",
-      "summary": "Field data and monitoring software for reforestation Discussion | Link",
-      "url": "https://www.producthunt.com/products/restoration-scope",
-      "source": "www.producthunt.com",
-      "published": "2026-11-11T06:39:07-08:00",
-      "discovered_at": "2026-11-14T17:59:44.103300+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "ca4b2b626ee1b29a",
       "title": "Default Tamer",
       "summary": "Open every link in the right browser on macOS Discussion | Link",
@@ -10997,6 +10876,127 @@
       "source": "www.producthunt.com",
       "published": "2026-11-16T06:57:25-08:00",
       "discovered_at": "2026-12-13T13:37:41.291742+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "57bd13d2a2e47835",
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.&#160; Kazakhstan [&#8230;]",
+      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "source": "www.nasa.gov",
+      "published": "Sun, 13 Dec 2026 16:59:26 +0000",
+      "discovered_at": "2026-12-13T21:31:56.467620+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "f5b63a5deb211155",
+      "title": "DocsAlot Support Widget",
+      "summary": "AI support answers from your docs, right on your website Discussion | Link",
+      "url": "https://www.producthunt.com/products/docsalot-2",
+      "source": "www.producthunt.com",
+      "published": "2026-12-11T14:23:47-08:00",
+      "discovered_at": "2026-12-13T21:31:55.566378+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "469b2355d47a2567",
+      "title": "WorkTada",
+      "summary": "Your free work portfolio Discussion | Link",
+      "url": "https://www.producthunt.com/products/worktada",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T17:52:30-08:00",
+      "discovered_at": "2026-12-13T21:31:55.566698+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "8c9a983e8de4ebed",
+      "title": "Free AI Mastering",
+      "summary": "AI mastering that runs in your browser – no upload to master Discussion | Link",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "www.producthunt.com",
+      "published": "2026-12-11T22:51:14-08:00",
+      "discovered_at": "2026-12-13T21:31:55.566749+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "7d2d503c2c45201e",
+      "title": "CabinCRM",
+      "summary": "A simple CRM that lives on your Mac. Pay once Discussion | Link",
+      "url": "https://www.producthunt.com/products/cabincrm",
+      "source": "www.producthunt.com",
+      "published": "2026-12-12T01:01:27-08:00",
+      "discovered_at": "2026-12-13T21:31:55.566564+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "b1084e731f0c0bd9",
+      "title": "Collections",
+      "summary": "A private media library that makes zero network requests Discussion | Link",
+      "url": "https://www.producthunt.com/products/collections-2",
+      "source": "www.producthunt.com",
+      "published": "2026-11-17T17:47:16-08:00",
+      "discovered_at": "2026-12-13T21:31:55.566641+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "b8545806bece5bc9",
+      "title": "Quite Handy",
+      "summary": "For when you need a hand to talk about things on your screen Discussion | Link",
+      "url": "https://www.producthunt.com/products/quite-handy",
+      "source": "www.producthunt.com",
+      "published": "2026-12-04T00:20:17-08:00",
+      "discovered_at": "2026-12-13T21:31:55.566799+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "c31f1ecd97b74988",
+      "title": "Metroskop",
+      "summary": "X-ray the Prague metro in 3D, right in your browser Discussion | Link",
+      "url": "https://www.producthunt.com/products/metroskop",
+      "source": "www.producthunt.com",
+      "published": "2026-10-16T03:52:22-07:00",
+      "discovered_at": "2026-12-13T21:31:55.566848+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "093f33ebf56c383c",
+      "title": "Google MedGemma 2",
+      "summary": "Google's open health AI model that runs on a phone Discussion | Link",
+      "url": "https://www.producthunt.com/products/google",
+      "source": "www.producthunt.com",
+      "published": "2026-12-03T09:10:40-08:00",
+      "discovered_at": "2026-12-13T21:31:55.566889+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "c88c644bc3fd564a",
+      "title": "Treehouse",
+      "summary": "A shared folder for your team and your AI agents Discussion | Link",
+      "url": "https://www.producthunt.com/products/treehouse-2",
+      "source": "www.producthunt.com",
+      "published": "2026-11-27T13:12:58-08:00",
+      "discovered_at": "2026-12-13T21:31:55.566940+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "6af874d3af45276d",
+      "title": "Trash Day",
+      "summary": "Weekly trash pickup for your Mac Discussion | Link",
+      "url": "https://www.producthunt.com/products/trash-day-3",
+      "source": "www.producthunt.com",
+      "published": "2026-12-01T11:11:40-08:00",
+      "discovered_at": "2026-12-13T21:31:55.566981+00:00",
       "score": 22.2,
       "status": "new"
     }
