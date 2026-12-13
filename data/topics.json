@@ -1,226 +1,6 @@
 {
   "topics": [
     {
-      "id": "f299092844f9fcd3",
-      "title": "Gemini 4 Hydrogen",
-      "summary": "Fast agentic development for coders Discussion | Link",
-      "url": "https://www.producthunt.com/products/gemini-6",
-      "source": "www.producthunt.com",
-      "published": "2026-11-12T10:37:12-08:00",
-      "discovered_at": "2026-11-14T06:20:31.350743+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "30479c71fdaa8f01",
-      "title": "Pocket Studio for Supabase",
-      "summary": "Supabase dashboard & SQL editor for Android Discussion | Link",
-      "url": "https://www.producthunt.com/products/pocket-studio-for-supabase",
-      "source": "www.producthunt.com",
-      "published": "2026-11-12T17:38:33-08:00",
-      "discovered_at": "2026-11-14T06:20:31.350842+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "00f8145fa8080070",
-      "title": "Claude Meetings",
-      "summary": "Add Claude to your call and get work started as you talk Discussion | Link",
-      "url": "https://www.producthunt.com/products/claude",
-      "source": "www.producthunt.com",
-      "published": "2026-11-12T18:24:55-08:00",
-      "discovered_at": "2026-11-14T06:20:31.350928+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "8721649a203f9398",
-      "title": "de:volt",
-      "summary": "A breadboard simulator with real physics, in your browser Discussion | Link",
-      "url": "https://www.producthunt.com/products/de-volt",
-      "source": "www.producthunt.com",
-      "published": "2026-11-12T22:46:58-08:00",
-      "discovered_at": "2026-11-14T06:20:31.350993+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "066da22d41ca1017",
-      "title": "TIL the fruit thrown to Sylvester Stallone during Rocky's famous running montage was completely unscripted—a real street vendor in Philadelphia's Italian Market spontaneously tossed it to him while the crew was filming guerrilla-style.",
-      "summary": "&#32; submitted by &#32; /u/Powerful_Kangaroo_80 [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvq5mt/til_the_fruit_thrown_to_sylvester_stallone_during/",
-      "source": "www.reddit.com",
-      "published": "2026-11-14T01:50:10+00:00",
-      "discovered_at": "2026-11-14T06:20:31.824135+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "5ee25fdfdab9ad84",
-      "title": "TIL the Black Sabbath song War Pigs was originally titled Walpurgis and the lyrics were so evil that the record company forced them to change the song.",
-      "summary": "&#32; submitted by &#32; /u/zigthis [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvr9hd/til_the_black_sabbath_song_war_pigs_was/",
-      "source": "www.reddit.com",
-      "published": "2026-11-14T02:45:56+00:00",
-      "discovered_at": "2026-11-14T06:20:31.824254+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "80adfb1bedaeac99",
-      "title": "TIL that the ancient Chinese philosopher Confucius was willing to teach anyone who was eager to learn, asking for nothing more than a simple bundle of dried meat/jerky in exchange.",
-      "summary": "&#32; submitted by &#32; /u/12jimmy9712 [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvu6me/til_that_the_ancient_chinese_philosopher/",
-      "source": "www.reddit.com",
-      "published": "2026-11-14T05:22:00+00:00",
-      "discovered_at": "2026-11-14T06:20:31.824365+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "563ae905e9c7724d",
-      "title": "TIL that Grover Cleveland was the only US President to get married in the White House, and the only President to have a baby born there as well",
-      "summary": "&#32; submitted by &#32; /u/MrMojoFomo [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvdd2k/til_that_grover_cleveland_was_the_only_us/",
-      "source": "www.reddit.com",
-      "published": "2026-11-13T17:04:42+00:00",
-      "discovered_at": "2026-11-14T06:20:31.824446+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "ff72311e4a466525",
-      "title": "TIL owning a pet rabbit is illegal in Queensland, Australia, where rabbits have been a destructive invasive species since being introduced in the 19th century.",
-      "summary": "&#32; submitted by &#32; /u/Recent_Flounder6011 [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvrm0a/til_owning_a_pet_rabbit_is_illegal_in_queensland/",
-      "source": "www.reddit.com",
-      "published": "2026-11-14T03:03:37+00:00",
-      "discovered_at": "2026-11-14T06:20:31.824517+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "44d32bcb802dc873",
-      "title": "TIL that The Lone Ranger (2013) starring Johnny Depp was one of the biggest box office failures of all time and lost an estimated $221-263 million when adjusted for inflation",
-      "summary": "&#32; submitted by &#32; /u/Late_Assistance1992 [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xv5fyx/til_that_the_lone_ranger_2013_starring_johnny/",
-      "source": "www.reddit.com",
-      "published": "2026-11-13T11:28:37+00:00",
-      "discovered_at": "2026-11-14T06:20:31.824601+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "ba17f0fba24e9109",
-      "title": "TIL about Kalawao County, Hawaii. It is the smallest county in the US, and the second least populous, with 82 residents. Historically a leper quarantine colony, it will cease to exist once the last patient resident dies, and be absorbed into the larger Maui county.",
-      "summary": "&#32; submitted by &#32; /u/NevGuy [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvitjj/til_about_kalawao_county_hawaii_it_is_the/",
-      "source": "www.reddit.com",
-      "published": "2026-11-13T20:30:26+00:00",
-      "discovered_at": "2026-11-14T06:43:58.575687+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "d22adf6026c27daf",
-      "title": "TIL about Peng Shuilin, who lost half his body in an truck accident, actually survived and is doing pretty well",
-      "summary": "&#32; submitted by &#32; /u/BlackSpinedPlinketto [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xviv5b/til_about_peng_shuilin_who_lost_half_his_body_in/",
-      "source": "www.reddit.com",
-      "published": "2026-11-13T20:32:09+00:00",
-      "discovered_at": "2026-11-14T06:43:58.575873+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "c0a9ec49e4a38cb0",
-      "title": "TIL that Chicago's nickname; The Windy City was not named after the heavy breezes that come from Lake Michigan but rather as a term to mock politicians who were \"hot air.\"",
-      "summary": "&#32; submitted by &#32; /u/JediKnightaa [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvszkq/til_that_chicagos_nickname_the_windy_city_was_not/",
-      "source": "www.reddit.com",
-      "published": "2026-11-14T04:16:51+00:00",
-      "discovered_at": "2026-11-14T06:43:58.575936+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "d7b0c3cec074f746",
-      "title": "TIL the most expensive car ever sold was a 1955 Mercedes-Benz 300 SLR Uhlenhaut Coupe; it sold for an astounding $142,000,000 USD on May 5, 2022 in Stuttgart, Germany.",
-      "summary": "&#32; submitted by &#32; /u/hypermiler2205 [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvm6oi/til_the_most_expensive_car_ever_sold_was_a_1955/",
-      "source": "www.reddit.com",
-      "published": "2026-11-13T22:45:56+00:00",
-      "discovered_at": "2026-11-14T06:43:58.576001+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "5e844dffc0cd5d95",
-      "title": "TIL the album Chinese Democracy took fifteen years to make, cost $15 million, involved ten producers, and features nine guitarists.",
-      "summary": "&#32; submitted by &#32; /u/zigthis [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvse5i/til_the_album_chinese_democracy_took_fifteen/",
-      "source": "www.reddit.com",
-      "published": "2026-11-14T03:44:37+00:00",
-      "discovered_at": "2026-11-14T06:43:58.576065+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "f34be2174cc2ba67",
-      "title": "TIL that only 699 NFL players all time (since 1920) were born outside the USA.",
-      "summary": "&#32; submitted by &#32; /u/josephsleftbigtoe [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xvcypw/til_that_only_699_nfl_players_all_time_since_1920/",
-      "source": "www.reddit.com",
-      "published": "2026-11-13T16:50:14+00:00",
-      "discovered_at": "2026-11-14T06:43:58.576110+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "feac067c9f168ffa",
-      "title": "TIL the Tavistock Country Bus in England has a route that runs from April to October, on the fifth Saturday of the month. If there is no fifth Saturday, the bus does not run that month.",
-      "summary": "&#32; submitted by &#32; /u/TMWNN [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xv5nmg/til_the_tavistock_country_bus_in_england_has_a/",
-      "source": "www.reddit.com",
-      "published": "2026-11-13T11:40:38+00:00",
-      "discovered_at": "2026-11-14T06:43:58.576154+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "e1380c944385ce24",
-      "title": "Dynamic Edge",
-      "summary": "The Dynamic Island for Windows Discussion | Link",
-      "url": "https://www.producthunt.com/products/dynamic-edge",
-      "source": "www.producthunt.com",
-      "published": "2026-11-11T03:40:48-08:00",
-      "discovered_at": "2026-11-14T17:59:44.102830+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "614bc870db1cb1f0",
-      "title": "Gemini Robotics 2.5",
-      "summary": "Gemini Robotics 2.5: Google’s most capable robot model Discussion | Link",
-      "url": "https://www.producthunt.com/products/gemini-robotics-2-5",
-      "source": "www.producthunt.com",
-      "published": "2026-11-12T12:18:13-08:00",
-      "discovered_at": "2026-11-14T17:59:44.102907+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "98603bcf6c1ecb1d",
-      "title": "AnyoneHiring.today",
-      "summary": "A world map of jobs. “Anywhere” is now a plan. Discussion | Link",
-      "url": "https://www.producthunt.com/products/anyonehiring-today",
-      "source": "www.producthunt.com",
-      "published": "2026-11-11T01:26:21-08:00",
-      "discovered_at": "2026-11-14T17:59:44.104087+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
       "id": "edf2637c56c67024",
       "title": "HiringNow",
       "summary": "AI job agent that finds & apply for jobs before anyone else. Discussion | Link",
@@ -1197,7 +977,7 @@
       "published": "2026-11-16T18:13:05+00:00",
       "discovered_at": "2026-11-16T22:00:10.661398+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "8e805a0ea386982f",
@@ -1208,7 +988,7 @@
       "published": "2026-11-16T10:55:01+00:00",
       "discovered_at": "2026-11-16T22:00:10.662954+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "91f2389f9c94b110",
@@ -10997,6 +10777,226 @@
       "source": "www.producthunt.com",
       "published": "2026-11-16T23:43:04-08:00",
       "discovered_at": "2026-12-13T04:24:15.738533+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "f0c6cdfad6982303",
+      "title": "Sitepeel",
+      "summary": "Copy any website's design, fonts, colors and assets Discussion | Link",
+      "url": "https://www.producthunt.com/products/sitepeel",
+      "source": "www.producthunt.com",
+      "published": "2026-09-26T03:18:52-07:00",
+      "discovered_at": "2026-12-13T13:37:41.291703+00:00",
+      "score": 29.8,
+      "status": "scripted"
+    },
+    {
+      "id": "21f7f6f04a5a9ce1",
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "source": "science.nasa.gov",
+      "published": "Sun, 13 Dec 2026 05:05:00 +0000",
+      "discovered_at": "2026-12-13T13:37:42.001064+00:00",
+      "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "bdcad7f424fa9270",
+      "title": "LockView",
+      "summary": "Watch videos, browse the web and share apps on a locked Mac Discussion | Link",
+      "url": "https://www.producthunt.com/products/lockview",
+      "source": "www.producthunt.com",
+      "published": "2026-12-10T18:05:37-08:00",
+      "discovered_at": "2026-12-13T13:37:41.291780+00:00",
+      "score": 27.5,
+      "status": "new"
+    },
+    {
+      "id": "f6af79effd8cf517",
+      "title": "ArtifactKit",
+      "summary": "One home for the artifacts you make with any AI agent Discussion | Link",
+      "url": "https://www.producthunt.com/products/artifactkit",
+      "source": "www.producthunt.com",
+      "published": "2026-12-04T03:51:13-08:00",
+      "discovered_at": "2026-12-13T13:37:41.291902+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "118cbd0d56e2da24",
+      "title": "Aucert",
+      "summary": "AI experts that test your mobile app on every build Discussion | Link",
+      "url": "https://www.producthunt.com/products/aucert",
+      "source": "www.producthunt.com",
+      "published": "2026-12-11T09:21:37-08:00",
+      "discovered_at": "2026-12-13T13:37:41.291375+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "c27f77ec08dc4d37",
+      "title": "Termphin",
+      "summary": "SSH sessions that survive anything, on every device Discussion | Link",
+      "url": "https://www.producthunt.com/products/termphin",
+      "source": "www.producthunt.com",
+      "published": "2026-11-30T12:30:25-08:00",
+      "discovered_at": "2026-12-13T13:37:41.291459+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "a5625027e855ab0d",
+      "title": "Agent+ by Tarrasmart",
+      "summary": "Every missed chat in one inbox, plus tools to sell Discussion | Link",
+      "url": "https://www.producthunt.com/products/agent-by-tarrasmart",
+      "source": "www.producthunt.com",
+      "published": "2026-12-06T03:18:55-08:00",
+      "discovered_at": "2026-12-13T13:37:41.291861+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "afdbc830abdec223",
+      "title": "ScrubiMail",
+      "summary": "Validate emails, before you send them Discussion | Link",
+      "url": "https://www.producthunt.com/products/scrubimail",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T05:33:04-08:00",
+      "discovered_at": "2026-12-13T13:37:41.290959+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "10e7496a5eecfbf8",
+      "title": "SoftSync",
+      "summary": "The all-in-one AI CRM for growth Discussion | Link",
+      "url": "https://www.producthunt.com/products/softsync",
+      "source": "www.producthunt.com",
+      "published": "2026-11-08T13:40:23-08:00",
+      "discovered_at": "2026-12-13T13:37:41.291083+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "c839ab43df5257ce",
+      "title": "BrewPing",
+      "summary": "Control coding agents from your phone over your LAN Discussion | Link",
+      "url": "https://www.producthunt.com/products/brewping",
+      "source": "www.producthunt.com",
+      "published": "2026-12-06T22:07:32-08:00",
+      "discovered_at": "2026-12-13T13:37:41.291145+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "17ce06e904376212",
+      "title": "Joynubi",
+      "summary": "A macOS-style dock and desktop for Windows Discussion | Link",
+      "url": "https://www.producthunt.com/products/joynubi",
+      "source": "www.producthunt.com",
+      "published": "2026-11-17T07:29:52-08:00",
+      "discovered_at": "2026-12-13T13:37:41.291196+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "eddcb5c7867bbc34",
+      "title": "Gemini Transcribe 1 & Live 1",
+      "summary": "Google's speech-to-text for live calls and long recordings Discussion | Link",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "source": "www.producthunt.com",
+      "published": "2026-12-10T09:12:43-08:00",
+      "discovered_at": "2026-12-13T13:37:41.291244+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "a7d799676e5e5e92",
+      "title": "Matter Mail",
+      "summary": "Swipe through new mail and keep ongoing emails together Discussion | Link",
+      "url": "https://www.producthunt.com/products/matter-mail",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T14:59:33-08:00",
+      "discovered_at": "2026-12-13T13:37:41.291290+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "6019ab2b3267404f",
+      "title": "PATCH SHELF",
+      "summary": "Synthesizer Patch Sheets, MIDI & SysEx Recall Discussion | Link",
+      "url": "https://www.producthunt.com/products/patch-shelf",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T21:10:59-08:00",
+      "discovered_at": "2026-12-13T13:37:41.291333+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "b5da8369648a67be",
+      "title": "VORP",
+      "summary": "Send files to friends directly, ready before you click Discussion | Link",
+      "url": "https://www.producthunt.com/products/vorp",
+      "source": "www.producthunt.com",
+      "published": "2026-12-03T21:09:52-08:00",
+      "discovered_at": "2026-12-13T13:37:41.291418+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "afa823d98420fcdf",
+      "title": "yPrompt",
+      "summary": "Read your script right next to the camera Discussion | Link",
+      "url": "https://www.producthunt.com/products/yprompt",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T11:38:17-08:00",
+      "discovered_at": "2026-12-13T13:37:41.291500+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "cef851d45d5b7253",
+      "title": "LocalBrief",
+      "summary": "100% offline AI meeting recorder & studio for iPhone & Mac Discussion | Link",
+      "url": "https://www.producthunt.com/products/localbrief",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T18:13:44-08:00",
+      "discovered_at": "2026-12-13T13:37:41.291569+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "fb02b6c8d64bb348",
+      "title": "SideGlass",
+      "summary": "Quick access at the edge of your Mac Discussion | Link",
+      "url": "https://www.producthunt.com/products/sideglass-2",
+      "source": "www.producthunt.com",
+      "published": "2026-11-16T03:07:55-08:00",
+      "discovered_at": "2026-12-13T13:37:41.291617+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "4109ee4f3b545d0c",
+      "title": "Rigvane",
+      "summary": "Your PC's vitals in one small transparent Windows widget Discussion | Link",
+      "url": "https://www.producthunt.com/products/rigvane",
+      "source": "www.producthunt.com",
+      "published": "2026-12-07T06:51:06-08:00",
+      "discovered_at": "2026-12-13T13:37:41.291659+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "b42d5b1992a0040d",
+      "title": "kotodayori",
+      "summary": "Type-safe webhook routing for every runtime Discussion | Link",
+      "url": "https://www.producthunt.com/products/kotodayori",
+      "source": "www.producthunt.com",
+      "published": "2026-11-16T06:57:25-08:00",
+      "discovered_at": "2026-12-13T13:37:41.291742+00:00",
       "score": 22.2,
       "status": "new"
     }
