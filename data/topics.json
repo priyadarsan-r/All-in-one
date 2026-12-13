@@ -1,17 +1,6 @@
 {
   "topics": [
     {
-      "id": "d9dd98aefa1e7f00",
-      "title": "Willo",
-      "summary": "A companion you talk to while you play WoW Discussion | Link",
-      "url": "https://www.producthunt.com/products/willo-2",
-      "source": "www.producthunt.com",
-      "published": "2026-11-09T23:13:47-08:00",
-      "discovered_at": "2026-11-14T06:20:31.350660+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "f299092844f9fcd3",
       "title": "Gemini 4 Hydrogen",
       "summary": "Fast agentic development for coders Discussion | Link",
@@ -10997,6 +10986,17 @@
       "source": "www.nasa.gov",
       "published": "Fri, 11 Dec 2026 17:03:30 +0000",
       "discovered_at": "2026-12-12T14:55:56.915156+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "5172909a321ba43e",
+      "title": "ScreenFit",
+      "summary": "Make your shared screen readable in every meeting Discussion | Link",
+      "url": "https://www.producthunt.com/products/screenfit",
+      "source": "www.producthunt.com",
+      "published": "2026-11-16T23:43:04-08:00",
+      "discovered_at": "2026-12-13T04:24:15.738533+00:00",
       "score": 22.2,
       "status": "new"
     }
