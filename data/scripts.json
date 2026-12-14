@@ -4562,6 +4562,123 @@
       "created_at": "2026-12-13T13:37:42.211736+00:00",
       "status": "rendered",
       "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: Contractor to Civil Servant: NASA Welcomes Jim Mirandy",
+      "narration": "Here's something worth discovering. Contractor to Civil Servant: NASA Welcomes Jim Mirandy. The rumble of a rocket engine might be considered a soundtrack for Jim Mirandy’s life. Mirandy has grown up with NASA as a constant presence, and his path to becoming a civil servant at NASA’s Stennis Space Center near B. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "Contractor to Civil Servant: NASA Welcomes Jim Mirandy — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "Contractor to Civil Servant: NASA Welcomes Jim Mirandy",
+          "visual_query": "Contractor to Civil Servant: NASA Welcomes Jim Mirandy",
+          "duration": 8
+        },
+        {
+          "text": "The rumble of a rocket engine might be considered a soundtrack for Jim Mirandy’s life. Mirandy has grown up with NASA as",
+          "visual_query": "Contractor to Civil Servant: NASA Welcomes Jim Mirandy visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "Contractor to Civil Servant: NASA Welcomes Jim Mirandy"
+      ],
+      "sources": [
+        "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-jim-mirandy/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-91f2389f9c94b110",
+      "topic_id": "91f2389f9c94b110",
+      "created_at": "2026-12-14T14:32:42.652779+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: APOD: 2026 November 16 – NGC 7129: Star Formation with Jets from Webb",
+      "narration": "Here's something worth discovering. APOD: 2026 November 16 – NGC 7129: Star Formation with Jets from Webb. APOD Science APOD APOD: 2026 November 16 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or phot. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "APOD: 2026 November 16 – NGC 7129: Star Formation with Jets from Webb — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "APOD: 2026 November 16 – NGC 7129: Star Formation with Jets from Webb",
+          "visual_query": "APOD: 2026 November 16 – NGC 7129: Star Formation with Jets from Webb",
+          "duration": 8
+        },
+        {
+          "text": "APOD Science APOD APOD: 2026 November 16 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education Abo",
+          "visual_query": "APOD: 2026 November 16 – NGC 7129: Star Formation with Jets from Webb visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "APOD: 2026 November 16 – NGC 7129: Star Formation with Jets from Webb"
+      ],
+      "sources": [
+        "https://science.nasa.gov/image-article/apod-2026-november-16-ngc-7129-star-formation-with-jets-from-webb/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-d80a78ffbf222b61",
+      "topic_id": "d80a78ffbf222b61",
+      "created_at": "2026-12-14T14:32:42.652817+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: Retriever",
+      "narration": "Here's something worth discovering. Retriever. Search your phone's photos, documents and videos privately Discussion | Link. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "Retriever — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "Retriever",
+          "visual_query": "Retriever",
+          "duration": 8
+        },
+        {
+          "text": "Search your phone's photos, documents and videos privately Discussion | Link",
+          "visual_query": "Retriever visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "Retriever"
+      ],
+      "sources": [
+        "https://www.producthunt.com/products/retriever-4"
+      ],
+      "needs_human_review": true,
+      "id": "cd-2f032da1878fae65",
+      "topic_id": "2f032da1878fae65",
+      "created_at": "2026-12-14T14:32:42.652835+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
     }
   ]
 }
