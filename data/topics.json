@@ -1,204 +1,6 @@
 {
   "topics": [
     {
-      "id": "0dd590c2af83fe43",
-      "title": "Privacyboard",
-      "summary": "Privacy compliance on autopilot Discussion | Link",
-      "url": "https://www.producthunt.com/products/privacyboard",
-      "source": "www.producthunt.com",
-      "published": "2026-11-14T02:31:24-08:00",
-      "discovered_at": "2026-11-15T18:50:13.638538+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "d3fcce9670ad77d7",
-      "title": "Remindly",
-      "summary": "Notes that remind you, on iPhone, iPad, Mac and web Discussion | Link",
-      "url": "https://www.producthunt.com/products/remindly-6",
-      "source": "www.producthunt.com",
-      "published": "2026-11-13T15:19:19-08:00",
-      "discovered_at": "2026-11-15T18:50:13.638578+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "43a40a56aed6b0e8",
-      "title": "Perit Marketplace",
-      "summary": "Sell your data and RL tasks to frontier AI labs Discussion | Link",
-      "url": "https://www.producthunt.com/products/perit-marketplace",
-      "source": "www.producthunt.com",
-      "published": "2026-11-14T21:04:05-08:00",
-      "discovered_at": "2026-11-15T18:50:13.638618+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "7f14fa811849d3c2",
-      "title": "Polylane for Security",
-      "summary": "Catch exploitable vulnerabilities before they ship Discussion | Link",
-      "url": "https://www.producthunt.com/products/polylane",
-      "source": "www.producthunt.com",
-      "published": "2026-11-11T10:55:28-08:00",
-      "discovered_at": "2026-11-15T18:50:13.638657+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "8d510352532b1232",
-      "title": "ByteAsk Cloud Agents",
-      "summary": "Find the fix in big codebases. Ship it from Slack. Discussion | Link",
-      "url": "https://www.producthunt.com/products/byteask-cloud-agents",
-      "source": "www.producthunt.com",
-      "published": "2026-11-13T22:54:44-08:00",
-      "discovered_at": "2026-11-15T18:50:13.638697+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "e440899f9c842e91",
-      "title": "GotEmail",
-      "summary": "Fast, native and smart email for Mac and iPhone Discussion | Link",
-      "url": "https://www.producthunt.com/products/gotemail",
-      "source": "www.producthunt.com",
-      "published": "2026-11-14T09:42:45-08:00",
-      "discovered_at": "2026-11-15T18:50:13.638735+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "a1477eedbe078942",
-      "title": "HuntMonitor",
-      "summary": "Watch today's hunt live: points, speed, rank moves Discussion | Link",
-      "url": "https://www.producthunt.com/products/huntmonitor",
-      "source": "www.producthunt.com",
-      "published": "2026-11-14T09:36:18-08:00",
-      "discovered_at": "2026-11-15T18:50:13.638772+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "d2d2a9c415eecf26",
-      "title": "Agentic Canvas",
-      "summary": "Free Agentic Design Canvas - A visual way to work with AI Discussion | Link",
-      "url": "https://www.producthunt.com/products/agentgrid-io",
-      "source": "www.producthunt.com",
-      "published": "2026-11-14T22:22:09-08:00",
-      "discovered_at": "2026-11-16T06:27:14.891163+00:00",
-      "score": 29.8,
-      "status": "scripted"
-    },
-    {
-      "id": "490120666a4bc721",
-      "title": "TIL about Avoidant/restrictive food intake disorder, or ARFID, an eating disorder which causes sufferers to majorly limit the amount of food they eat. Unlike other eating disorders, it isn't caused by body image issues, but by issues with the sensory details of foods, such as their texture or taste.",
-      "summary": "&#32; submitted by &#32; /u/Sebastianlim [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xx80vd/til_about_avoidantrestrictive_food_intake/",
-      "source": "www.reddit.com",
-      "published": "2026-11-15T21:59:45+00:00",
-      "discovered_at": "2026-11-16T06:27:15.500044+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "7e18b75f8b769d0a",
-      "title": "TIL of the Big Four, which are four species of highly venomous snakes (Russell's viper, common krait, Indian cobra, and Indian saw-scaled viper) responsible for causing the most snake bite medical cases in India. Each year, around 46,000 to 60,000 people die from their bites.",
-      "summary": "&#32; submitted by &#32; /u/Idontknowofname [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xxb05f/til_of_the_big_four_which_are_four_species_of/",
-      "source": "www.reddit.com",
-      "published": "2026-11-16T00:11:12+00:00",
-      "discovered_at": "2026-11-16T06:27:15.500175+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "4ee0cab69649d2d9",
-      "title": "TIL in the aftermath of the failed Bay of Pigs invasion, the US and Cuba agreed to settle for $53 million(about $591 million today) of baby food and medicine in exchange for prisoners.",
-      "summary": "&#32; submitted by &#32; /u/Recent_Flounder6011 [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xx436m/til_in_the_aftermath_of_the_failed_bay_of_pigs/",
-      "source": "www.reddit.com",
-      "published": "2026-11-15T19:17:41+00:00",
-      "discovered_at": "2026-11-16T06:27:15.500392+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "d361fe995ee1aa27",
-      "title": "TIL that out of all known captive orcas in the world (56), almost half are held captive in China alone (27)",
-      "summary": "&#32; submitted by &#32; /u/AssCrackBandit20 [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xxgt91/til_that_out_of_all_known_captive_orcas_in_the/",
-      "source": "www.reddit.com",
-      "published": "2026-11-16T05:05:24+00:00",
-      "discovered_at": "2026-11-16T06:27:15.500707+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "246817479e087be1",
-      "title": "TIL that in the 1850s a French merchant named Joseph Limantour presented forged documents that granted him 20,000 acres encompassing almost all of San Fransisco. After three years of deliberation, his claim was approved by the government. His fraud as later exposed in court, and he fled to Mexico.",
-      "summary": "&#32; submitted by &#32; /u/laughable-rogue [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xxhgry/til_that_in_the_1850s_a_french_merchant_named/",
-      "source": "www.reddit.com",
-      "published": "2026-11-16T05:42:07+00:00",
-      "discovered_at": "2026-11-16T06:27:15.500968+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "67e07bda09273e47",
-      "title": "TIL before the invention of anesthesia, hospitals put operating rooms in towers so other patients wouldn’t hear screaming & try to flee.",
-      "summary": "&#32; submitted by &#32; /u/echolaliaboon [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xxglmk/til_before_the_invention_of_anesthesia_hospitals/",
-      "source": "www.reddit.com",
-      "published": "2026-11-16T04:54:17+00:00",
-      "discovered_at": "2026-11-16T06:27:15.499108+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "12174bbb9bea95c2",
-      "title": "TIL that unborn sand tiger sharks develop teeth and eyes early to hunt and eat their own siblings in the womb. Females have two uteri, and the first pup to hatch in each one kills and consumes all the others until only two survive to be born",
-      "summary": "&#32; submitted by &#32; /u/thisisfugue [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xxesla/til_that_unborn_sand_tiger_sharks_develop_teeth/",
-      "source": "www.reddit.com",
-      "published": "2026-11-16T03:17:09+00:00",
-      "discovered_at": "2026-11-16T06:27:15.499331+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "30e4df5266021aa3",
-      "title": "TIL that Henry Flagler transformed a tiny Florida settlement known as Fort Dallas into the city of Miami almost overnight in 1896. When residents offered to name the new city after him, he declined the honor and asked that it be called Miami instead.",
-      "summary": "&#32; submitted by &#32; /u/nelty78 [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xxa2oz/til_that_henry_flagler_transformed_a_tiny_florida/",
-      "source": "www.reddit.com",
-      "published": "2026-11-15T23:30:01+00:00",
-      "discovered_at": "2026-11-16T06:27:15.499479+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "f3dc6dc097cd1cc7",
-      "title": "TIL the Ferrari 250 GTO is worth more than its weight in gold after selling for over 50M US dollars.",
-      "summary": "&#32; submitted by &#32; /u/ALLGOOD1234o [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xxeexb/til_the_ferrari_250_gto_is_worth_more_than_its/",
-      "source": "www.reddit.com",
-      "published": "2026-11-16T02:58:03+00:00",
-      "discovered_at": "2026-11-16T06:27:15.499605+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "5c3d9ae1fe5a0217",
-      "title": "TIL that all tequila is actually mezcal. Mezcal is a distilled spirit made from any type of agave plant. Tequila can only be made from blue agave in Jalisco. Under the NOM-070 Mezcal standard, the Jalisco state is excluded from geographic origin so no tequila can be legally called mezcal.",
-      "summary": "&#32; submitted by &#32; /u/Gnomeslikeprofit [link] &#32; [comments]",
-      "url": "https://www.reddit.com/r/todayilearned/comments/1xx3o8w/til_that_all_tequila_is_actually_mezcal_mezcal_is/",
-      "source": "www.reddit.com",
-      "published": "2026-11-15T19:01:08+00:00",
-      "discovered_at": "2026-11-16T06:27:15.499731+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "1fea907fd5f139eb",
       "title": "TIL I learned that Antarctica has a full-time professional fire department and as of 2025 maintains 55 staff.",
       "summary": "&#32; submitted by &#32; /u/South_Gas626 [link] &#32; [comments]",
@@ -790,7 +592,7 @@
       "published": "Tue, 17 Nov 2026 05:05:00 +0000",
       "discovered_at": "2026-11-17T08:08:37.045877+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "2055c26ffcd46103",
@@ -10789,7 +10591,7 @@
       "published": "Mon, 14 Dec 2026 21:57:22 +0000",
       "discovered_at": "2026-12-15T13:54:41.057093+00:00",
       "score": 30.5,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "187094470292b459",
@@ -10997,6 +10799,204 @@
       "source": "www.producthunt.com",
       "published": "2026-11-24T05:27:09-08:00",
       "discovered_at": "2026-12-15T13:54:40.668764+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "8b95bab50d887349",
+      "title": "Great Egret at NASA Kennedy",
+      "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 [&#8230;]",
+      "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+      "source": "www.nasa.gov",
+      "published": "Tue, 15 Dec 2026 16:32:13 +0000",
+      "discovered_at": "2026-12-15T19:40:45.098066+00:00",
+      "score": 31.2,
+      "status": "scripted"
+    },
+    {
+      "id": "51e921da208ce645",
+      "title": "Tabbit",
+      "summary": "Free AI autocomplete for every app on your Mac Discussion | Link",
+      "url": "https://www.producthunt.com/products/tabbit-3",
+      "source": "www.producthunt.com",
+      "published": "2026-12-14T12:17:34-08:00",
+      "discovered_at": "2026-12-15T19:40:44.320196+00:00",
+      "score": 26.8,
+      "status": "new"
+    },
+    {
+      "id": "53a60113ee0e65a6",
+      "title": "Claude Widgets",
+      "summary": "Ask Claude for a custom Home Screen widget on your phone Discussion | Link",
+      "url": "https://www.producthunt.com/products/claude",
+      "source": "www.producthunt.com",
+      "published": "2026-12-14T17:25:40-08:00",
+      "discovered_at": "2026-12-15T19:40:44.319585+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "eff24d994810262f",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "summary": "Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module&#8217;s forward port for upcoming spacecraft operations. Port relocation coverage will stream live beginning at 6 a.m. EST through a variety of platforms. Learn where to watch online: https://www.nasa.gov/live NASA [&#8230;]",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "source": "www.nasa.gov",
+      "published": "Tue, 15 Dec 2026 18:21:41 +0000",
+      "discovered_at": "2026-12-15T19:40:45.097863+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "4a0a66edee7405c0",
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]",
+      "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+      "source": "science.nasa.gov",
+      "published": "Tue, 15 Dec 2026 14:49:30 +0000",
+      "discovered_at": "2026-12-15T19:40:45.098175+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "7e673e2bf07f61c7",
+      "title": "TurnShift",
+      "summary": "Google Calendar, for teams Discussion | Link",
+      "url": "https://www.producthunt.com/products/turnshift",
+      "source": "www.producthunt.com",
+      "published": "2026-12-10T03:23:10-08:00",
+      "discovered_at": "2026-12-15T19:40:44.319763+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "27387665248f431f",
+      "title": "Duplo",
+      "summary": "The financial operating system for African businesses Discussion | Link",
+      "url": "https://www.producthunt.com/products/duplo-2",
+      "source": "www.producthunt.com",
+      "published": "2026-12-09T06:03:15-08:00",
+      "discovered_at": "2026-12-15T19:40:44.319857+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "7da785dac7cb3e6f",
+      "title": "Krisp Voice Isolation API",
+      "summary": "Voice Isolation API for Voice AI Agents Discussion | Link",
+      "url": "https://www.producthunt.com/products/krisp",
+      "source": "www.producthunt.com",
+      "published": "2026-12-14T10:34:07-08:00",
+      "discovered_at": "2026-12-15T19:40:44.319940+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "008dc9b3ded7825e",
+      "title": "Cloudflare Clef 2",
+      "summary": "A more accurate decision model, now on Workers AI Discussion | Link",
+      "url": "https://www.producthunt.com/products/cloudflare",
+      "source": "www.producthunt.com",
+      "published": "2026-12-14T12:03:40-08:00",
+      "discovered_at": "2026-12-15T19:40:44.320012+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "d048a987925600c3",
+      "title": "Recallnor",
+      "summary": "Keep your Claude Code sessions beyond 30 days Discussion | Link",
+      "url": "https://www.producthunt.com/products/recallnor",
+      "source": "www.producthunt.com",
+      "published": "2026-12-04T05:05:11-08:00",
+      "discovered_at": "2026-12-15T19:40:44.320083+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "67db430692099bff",
+      "title": "Klex Bots",
+      "summary": "Open Source AI Teammates for your Business Discussion | Link",
+      "url": "https://www.producthunt.com/products/klex-bots",
+      "source": "www.producthunt.com",
+      "published": "2026-12-09T06:47:12-08:00",
+      "discovered_at": "2026-12-15T19:40:44.320273+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "3386e5a94a658234",
+      "title": "Nuv1",
+      "summary": "A DIY pocket AI companion with a temperament of its own Discussion | Link",
+      "url": "https://www.producthunt.com/products/nuv1",
+      "source": "www.producthunt.com",
+      "published": "2026-12-14T23:53:37-08:00",
+      "discovered_at": "2026-12-15T19:40:44.320346+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "65ccaa8b73c12433",
+      "title": "Aglit AI",
+      "summary": "Control AI agents and desktops with your team Discussion | Link",
+      "url": "https://www.producthunt.com/products/aglit-ai",
+      "source": "www.producthunt.com",
+      "published": "2026-12-12T11:27:10-08:00",
+      "discovered_at": "2026-12-15T19:40:44.320409+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "b57e4367443a601d",
+      "title": "GoSearch GoAI Proactive Intelligence",
+      "summary": "Your proactive AI assistant built for the enterprise Discussion | Link",
+      "url": "https://www.producthunt.com/products/gosearch",
+      "source": "www.producthunt.com",
+      "published": "2026-12-14T12:07:35-08:00",
+      "discovered_at": "2026-12-15T19:40:44.320471+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "2d779130d6c46689",
+      "title": "HeatmapSEO",
+      "summary": "Open source Google Maps rank heatmaps for local SEO Discussion | Link",
+      "url": "https://www.producthunt.com/products/heatmapseo",
+      "source": "www.producthunt.com",
+      "published": "2026-12-14T13:18:14-08:00",
+      "discovered_at": "2026-12-15T19:40:44.320531+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "1eda62b163e40799",
+      "title": "Supercedric",
+      "summary": "Live AI agent for qualifying leads, onboard & activate users Discussion | Link",
+      "url": "https://www.producthunt.com/products/supercedric",
+      "source": "www.producthunt.com",
+      "published": "2026-11-25T14:53:33-08:00",
+      "discovered_at": "2026-12-15T19:40:44.320605+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "fd26d17c53856d9b",
+      "title": "Hubble Reveals the Darker Side of Star Formation",
+      "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+      "source": "science.nasa.gov",
+      "published": "Tue, 15 Dec 2026 13:25:33 +0000",
+      "discovered_at": "2026-12-15T19:40:45.098262+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "601d82da48d749d2",
+      "title": "Many Shades of Lake Magadi",
+      "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "source": "science.nasa.gov",
+      "published": "Tue, 15 Dec 2026 05:01:00 +0000",
+      "discovered_at": "2026-12-15T19:40:45.098354+00:00",
       "score": 22.2,
       "status": "new"
     }
