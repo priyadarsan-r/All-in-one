@@ -4913,6 +4913,123 @@
       "created_at": "2026-12-16T11:48:38.175147+00:00",
       "status": "rendered",
       "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+      "narration": "Here's something worth discovering. NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!. Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosm. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel! — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+          "visual_query": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+          "duration": 8
+        },
+        {
+          "text": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s ",
+          "visual_query": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel! visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!"
+      ],
+      "sources": [
+        "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-92a6599cd98933a8",
+      "topic_id": "92a6599cd98933a8",
+      "created_at": "2026-12-17T06:09:24.221305+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "narration": "Here's something worth discovering. Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt. Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic g. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+          "visual_query": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+          "duration": 8
+        },
+        {
+          "text": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting ",
+          "visual_query": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt"
+      ],
+      "sources": [
+        "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-530b7c1b2f6dd891",
+      "topic_id": "530b7c1b2f6dd891",
+      "created_at": "2026-12-17T06:09:24.221339+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+      "narration": "Here's something worth discovering. EIC: BioSCape – Tracking Biodiversity Using NASA Satellites. Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa fo. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+          "visual_query": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+          "duration": 8
+        },
+        {
+          "text": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features ",
+          "visual_query": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites"
+      ],
+      "sources": [
+        "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-06d671042c4f86ca",
+      "topic_id": "06d671042c4f86ca",
+      "created_at": "2026-12-17T06:09:24.221356+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
     }
   ]
 }

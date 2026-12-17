@@ -10877,7 +10877,7 @@
       "published": "Wed, 16 Dec 2026 16:00:54 +0000",
       "discovered_at": "2026-12-16T21:03:10.362520+00:00",
       "score": 31.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "06d671042c4f86ca",
@@ -10888,7 +10888,7 @@
       "published": "Wed, 16 Dec 2026 18:53:01 +0000",
       "discovered_at": "2026-12-16T21:03:10.362293+00:00",
       "score": 29.0,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "0a8e64ed2bba15a7",
@@ -10965,7 +10965,7 @@
       "published": "Wed, 16 Dec 2026 21:08:26 +0000",
       "discovered_at": "2026-12-17T05:50:19.377246+00:00",
       "score": 35.0,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "a48e4aeb5451b78c",
