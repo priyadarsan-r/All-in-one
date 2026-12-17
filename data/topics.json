@@ -1,116 +1,6 @@
 {
   "topics": [
     {
-      "id": "49b738de582c4c36",
-      "title": "Agents API by Recall.ai",
-      "summary": "Send your agent to meetings Discussion | Link",
-      "url": "https://www.producthunt.com/products/recall-ai",
-      "source": "www.producthunt.com",
-      "published": "2026-11-16T16:38:25-08:00",
-      "discovered_at": "2026-11-17T08:08:36.068773+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "7c95b5f5ac883d81",
-      "title": "Link.bio",
-      "summary": "Paste your link, we build your page. Your AI runs it. Discussion | Link",
-      "url": "https://www.producthunt.com/products/link-bio",
-      "source": "www.producthunt.com",
-      "published": "2026-11-09T11:37:56-08:00",
-      "discovered_at": "2026-11-17T08:08:36.068940+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "0f36e73fdab70688",
-      "title": "ROOTKey Platform",
-      "summary": "See what changed in your data. Restore what you can prove. Discussion | Link",
-      "url": "https://www.producthunt.com/products/rootkey-platform",
-      "source": "www.producthunt.com",
-      "published": "2026-11-04T07:10:13-08:00",
-      "discovered_at": "2026-11-17T08:08:36.069094+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "34365c4d7b021262",
-      "title": "Creatify Max",
-      "summary": "Your ad teammate, from strategy to creation to launch Discussion | Link",
-      "url": "https://www.producthunt.com/products/creatify",
-      "source": "www.producthunt.com",
-      "published": "2026-11-09T10:35:24-08:00",
-      "discovered_at": "2026-11-17T08:08:36.069231+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "bdea0740707293c4",
-      "title": "Lampa Camera",
-      "summary": "iPhone camera with natural processing and an analog feel Discussion | Link",
-      "url": "https://www.producthunt.com/products/lampa-camera",
-      "source": "www.producthunt.com",
-      "published": "2026-11-16T10:33:44-08:00",
-      "discovered_at": "2026-11-17T08:08:36.069356+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "03b46b3beec02b5e",
-      "title": "Pinecall",
-      "summary": "The open-source platform for voice AI agents Discussion | Link",
-      "url": "https://www.producthunt.com/products/pinecall",
-      "source": "www.producthunt.com",
-      "published": "2026-11-16T02:54:15-08:00",
-      "discovered_at": "2026-11-17T08:08:36.069417+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "7bd99d77cb2738a9",
-      "title": "GlissTouch",
-      "summary": "Custom Trackpad Gestures for Mac Discussion | Link",
-      "url": "https://www.producthunt.com/products/glisstouch",
-      "source": "www.producthunt.com",
-      "published": "2026-11-16T01:43:23-08:00",
-      "discovered_at": "2026-11-17T08:08:36.069477+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "d9041968d14c95bc",
-      "title": "OnlineCompiler.io",
-      "summary": "Run and grade code in 46 languages, by API or embed Discussion | Link",
-      "url": "https://www.producthunt.com/products/onlinecompiler-io",
-      "source": "www.producthunt.com",
-      "published": "2026-11-09T21:37:19-08:00",
-      "discovered_at": "2026-11-17T08:08:36.069536+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "ae11da60887b4c00",
-      "title": "BPS Digital AVATAR Challenge",
-      "summary": "The NASA Space Biology Program within the Biological and Physical Sciences (BPS) Division investigates how living systems respond across the full spectrum of biological organization to advance understanding of how living systems respond to the unique stressors of space exploration—including microgravity, ionizing radiation, low magnetic fields, and elevated CO₂. As NASA prepares for long-duration deep [&#8230;]",
-      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/bps-digital-avatar-challenge/",
-      "source": "www.nasa.gov",
-      "published": "Tue, 17 Nov 2026 20:39:38 +0000",
-      "discovered_at": "2026-11-17T20:54:09.141683+00:00",
-      "score": 32.0,
-      "status": "scripted"
-    },
-    {
-      "id": "19d2c58bb39e9d2a",
-      "title": "NASA Invites Media, Public to View Roman Telescope’s First Images",
-      "summary": "NASA will release the first images from its Nancy Grace Roman Space Telescope during a live stream from the American Geophysical Union (AGU) Annual Meeting in San Francisco at 3:30 p.m. EST (12:30 p.m. PST) Monday, Dec. 7. The images will showcase the unique scientific capabilities of Roman, which will soon capture deep, panoramic, never-before-seen [&#8230;]",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/",
-      "source": "www.nasa.gov",
-      "published": "Tue, 17 Nov 2026 17:00:29 +0000",
-      "discovered_at": "2026-11-17T20:54:09.142477+00:00",
-      "score": 29.0,
-      "status": "scripted"
-    },
-    {
       "id": "e9e6af820dd137c4",
       "title": "NICER Status Updates",
       "summary": "November 17, 2026 NASA’s NICER Telescope Ends Science Operations After studying the universe for six and a half years beyond its initial mission, NASA&#8217;s NICER (Neutron star Interior Composition Explorer) telescope on the International Space Station has ended science operations.&#160; The mission and space station teams are now focused on plans to finalize NICER’s 8-year [&#8230;]",
@@ -10997,6 +10887,116 @@
       "source": "www.producthunt.com",
       "published": "2026-12-13T07:14:41-08:00",
       "discovered_at": "2026-12-17T13:00:14.093240+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "90e8ecebf8ed446b",
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. [&#8230;]",
+      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "source": "www.nasa.gov",
+      "published": "Thu, 17 Dec 2026 16:52:46 +0000",
+      "discovered_at": "2026-12-17T22:03:09.005050+00:00",
+      "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "7943b481ed5127d1",
+      "title": "Northern Coalsack Nebula",
+      "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation&#160;Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of [&#8230;]",
+      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+      "source": "www.nasa.gov",
+      "published": "Thu, 17 Dec 2026 17:13:58 +0000",
+      "discovered_at": "2026-12-17T22:03:09.004826+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "68b51684fd622fc8",
+      "title": "Aina Ring",
+      "summary": "AI ring that knows what you need. Control apps, agents, Mac. Discussion | Link",
+      "url": "https://www.producthunt.com/products/dune-4",
+      "source": "www.producthunt.com",
+      "published": "2026-12-15T23:36:15-08:00",
+      "discovered_at": "2026-12-17T22:03:08.526566+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "9cd5d84eed939d9b",
+      "title": "Gemini Live 1 & Gemini Live Duplex 1",
+      "summary": "Real-time AI that sees, listens and speaks simultaneously Discussion | Link",
+      "url": "https://www.producthunt.com/products/google",
+      "source": "www.producthunt.com",
+      "published": "2026-12-16T23:15:33-08:00",
+      "discovered_at": "2026-12-17T22:03:08.525835+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "628abbff5cd67120",
+      "title": "Mailspring 2.0",
+      "summary": "An email client you can reshape with a sentence Discussion | Link",
+      "url": "https://www.producthunt.com/products/mailspring",
+      "source": "www.producthunt.com",
+      "published": "2026-12-16T08:40:35-08:00",
+      "discovered_at": "2026-12-17T22:03:08.526021+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "d3a0ff0a31fc3261",
+      "title": "SideChime",
+      "summary": "Find your next customers in social conversations Discussion | Link",
+      "url": "https://www.producthunt.com/products/sidechime",
+      "source": "www.producthunt.com",
+      "published": "2026-12-15T22:34:33-08:00",
+      "discovered_at": "2026-12-17T22:03:08.526105+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "3d66d8078c7976ab",
+      "title": "Asa: Calendar",
+      "summary": "A calm calendar for iCloud, Google and Outlook Discussion | Link",
+      "url": "https://www.producthunt.com/products/asa-calendar",
+      "source": "www.producthunt.com",
+      "published": "2026-12-16T02:11:37-08:00",
+      "discovered_at": "2026-12-17T22:03:08.526197+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "aae97350c57af897",
+      "title": "InferCloud",
+      "summary": "Provisioning and connecting local AI inference Discussion | Link",
+      "url": "https://www.producthunt.com/products/infercloud",
+      "source": "www.producthunt.com",
+      "published": "2026-12-16T09:16:09-08:00",
+      "discovered_at": "2026-12-17T22:03:08.526274+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "ecbd5c3300547a29",
+      "title": "Plumbline",
+      "summary": "See what an MCP server really does before you connect it Discussion | Link",
+      "url": "https://www.producthunt.com/products/plumbline",
+      "source": "www.producthunt.com",
+      "published": "2026-12-09T21:29:49-08:00",
+      "discovered_at": "2026-12-17T22:03:08.526356+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "81f03eceae73f19a",
+      "title": "Gemini Decision 2",
+      "summary": "Faster multimodal decisions, tied #1 on AA Decision Index Discussion | Link",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "source": "www.producthunt.com",
+      "published": "2026-12-16T04:45:34-08:00",
+      "discovered_at": "2026-12-17T22:03:08.526450+00:00",
       "score": 22.2,
       "status": "new"
     }
