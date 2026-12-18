@@ -1,50 +1,6 @@
 {
   "topics": [
     {
-      "id": "e9e6af820dd137c4",
-      "title": "NICER Status Updates",
-      "summary": "November 17, 2026 NASA’s NICER Telescope Ends Science Operations After studying the universe for six and a half years beyond its initial mission, NASA&#8217;s NICER (Neutron star Interior Composition Explorer) telescope on the International Space Station has ended science operations.&#160; The mission and space station teams are now focused on plans to finalize NICER’s 8-year [&#8230;]",
-      "url": "https://www.nasa.gov/missions/station/nicer-status-updates/",
-      "source": "www.nasa.gov",
-      "published": "Tue, 17 Nov 2026 18:18:16 +0000",
-      "discovered_at": "2026-11-17T20:54:09.142183+00:00",
-      "score": 28.2,
-      "status": "scripted"
-    },
-    {
-      "id": "d43fc46b30cafde3",
-      "title": "Glass Page",
-      "summary": "A place for people to review an agent's work Discussion | Link",
-      "url": "https://www.producthunt.com/products/glass-page",
-      "source": "www.producthunt.com",
-      "published": "2026-11-10T08:01:46-08:00",
-      "discovered_at": "2026-11-17T20:54:08.330580+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "bd8915d0ab236b49",
-      "title": "Versine",
-      "summary": "Let your AI send and receive money. We're Venmo for agents. Discussion | Link",
-      "url": "https://www.producthunt.com/products/versine",
-      "source": "www.producthunt.com",
-      "published": "2026-11-04T18:07:47-08:00",
-      "discovered_at": "2026-11-17T20:54:08.330948+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "11fc1247149ba314",
-      "title": "NASA to Cover 35th SpaceX Resupply Mission Space Station Departure",
-      "summary": "NASA and its international partners are set to receive scientific research samples and hardware as a SpaceX Dragon spacecraft departs the International Space Station no earlier than Wednesday, Nov. 18, for its return to Earth. Pending weather conditions, the Dragon spacecraft will undock from the Harmony module’s space-facing port at 11:05 a.m. EST, following a [&#8230;]",
-      "url": "https://www.nasa.gov/news-release/nasa-to-cover-35th-spacex-resupply-mission-space-station-departure/",
-      "source": "www.nasa.gov",
-      "published": "Tue, 17 Nov 2026 19:16:22 +0000",
-      "discovered_at": "2026-11-17T20:54:09.142079+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
       "id": "711eef16159e09a9",
       "title": "Space Selfie",
       "summary": "NASA astronaut Anil Menon took this selfie during a spacewalk on Oct. 29, 2026. He and CSA (Canadian Space Agency) astronaut Joshua Kutryk installed a new roll-out solar array on the International Space Station. Get daily updates from the space station. Image credit: NASA/Anil Menon",
@@ -10997,6 +10953,50 @@
       "source": "www.producthunt.com",
       "published": "2026-12-16T04:45:34-08:00",
       "discovered_at": "2026-12-17T22:03:08.526450+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "eec287adfc31ed48",
+      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+      "source": "science.nasa.gov",
+      "published": "Thu, 17 Dec 2026 22:05:52 +0000",
+      "discovered_at": "2026-12-18T05:20:09.174367+00:00",
+      "score": 30.5,
+      "status": "new"
+    },
+    {
+      "id": "d4bc210fe92d624c",
+      "title": "Free AI pentest for Replit, Claude Code",
+      "summary": "1-Prompt Security + Fixes for Replit (and other vibe tools) Discussion | Link",
+      "url": "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps",
+      "source": "www.producthunt.com",
+      "published": "2026-12-10T09:02:46-08:00",
+      "discovered_at": "2026-12-18T05:20:08.363998+00:00",
+      "score": 26.8,
+      "status": "new"
+    },
+    {
+      "id": "1274d20b74bacabf",
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, [&#8230;]",
+      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+      "source": "www.nasa.gov",
+      "published": "Thu, 17 Dec 2026 23:11:51 +0000",
+      "discovered_at": "2026-12-18T05:20:09.174130+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "128020fb004ddf46",
+      "title": "Madiroom Studio",
+      "summary": "AI multitrack MIDI studio for DAWs, Synth V & Suno Cover Discussion | Link",
+      "url": "https://www.producthunt.com/products/madiroom-studio",
+      "source": "www.producthunt.com",
+      "published": "2026-12-10T19:48:42-08:00",
+      "discovered_at": "2026-12-18T05:20:08.364307+00:00",
       "score": 22.2,
       "status": "new"
     }
