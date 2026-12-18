@@ -5030,6 +5030,123 @@
       "created_at": "2026-12-17T06:09:24.221356+00:00",
       "status": "rendered",
       "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "narration": "Here's something worth discovering. Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles. Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyss. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+          "visual_query": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+          "duration": 8
+        },
+        {
+          "text": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 202",
+          "visual_query": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles"
+      ],
+      "sources": [
+        "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-eec287adfc31ed48",
+      "topic_id": "eec287adfc31ed48",
+      "created_at": "2026-12-18T05:38:54.096287+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: OSIRIS-APEX Sees Earth from a Distance",
+      "narration": "Here's something worth discovering. OSIRIS-APEX Sees Earth from a Distance. NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025,&#160;as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 ki. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "OSIRIS-APEX Sees Earth from a Distance — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "OSIRIS-APEX Sees Earth from a Distance",
+          "visual_query": "OSIRIS-APEX Sees Earth from a Distance",
+          "duration": 8
+        },
+        {
+          "text": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025,&#160;as it passed about 2,100 miles above the planet’s surface. In co",
+          "visual_query": "OSIRIS-APEX Sees Earth from a Distance visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "OSIRIS-APEX Sees Earth from a Distance"
+      ],
+      "sources": [
+        "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-0a8e64ed2bba15a7",
+      "topic_id": "0a8e64ed2bba15a7",
+      "created_at": "2026-12-18T05:38:54.096314+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: APOD: 2026 November 18 – A Medium-Sized Solar Flare",
+      "narration": "Here's something worth discovering. APOD: 2026 November 18 – A Medium-Sized Solar Flare. APOD Science APOD APOD: 2026 November 18 – A… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photog. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "APOD: 2026 November 18 – A Medium-Sized Solar Flare — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "APOD: 2026 November 18 – A Medium-Sized Solar Flare",
+          "visual_query": "APOD: 2026 November 18 – A Medium-Sized Solar Flare",
+          "duration": 8
+        },
+        {
+          "text": "APOD Science APOD APOD: 2026 November 18 – A… Today’s APOD Archive Submissions Index Search Calendar RSS Education About",
+          "visual_query": "APOD: 2026 November 18 – A Medium-Sized Solar Flare visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "APOD: 2026 November 18 – A Medium-Sized Solar Flare"
+      ],
+      "sources": [
+        "https://science.nasa.gov/image-article/apod-2026-november-18-an-m-class-solar-flare/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-0b0cd195335f9b77",
+      "topic_id": "0b0cd195335f9b77",
+      "created_at": "2026-12-18T05:38:54.096326+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
     }
   ]
 }
