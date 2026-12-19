@@ -5147,6 +5147,123 @@
       "created_at": "2026-12-18T05:38:54.096326+00:00",
       "status": "rendered",
       "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: A Gold View of the Blue Planet",
+      "narration": "Here's something worth discovering. A Gold View of the Blue Planet. After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "A Gold View of the Blue Planet — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "A Gold View of the Blue Planet",
+          "visual_query": "A Gold View of the Blue Planet",
+          "duration": 8
+        },
+        {
+          "text": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+          "visual_query": "A Gold View of the Blue Planet visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "A Gold View of the Blue Planet"
+      ],
+      "sources": [
+        "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-fcb2b6505fd3bea2",
+      "topic_id": "fcb2b6505fd3bea2",
+      "created_at": "2026-12-19T05:28:35.096529+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "narration": "Here's something worth discovering. NASA-Supported Mission to Test Cryogenic Propellant Technologies. An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.&#160; Known as the Liquid Oxygen Flight Demonstration (LOXSAT), t. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "NASA-Supported Mission to Test Cryogenic Propellant Technologies — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+          "visual_query": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+          "duration": 8
+        },
+        {
+          "text": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies ",
+          "visual_query": "NASA-Supported Mission to Test Cryogenic Propellant Technologies visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "NASA-Supported Mission to Test Cryogenic Propellant Technologies"
+      ],
+      "sources": [
+        "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-7fbe171f9a6825dc",
+      "topic_id": "7fbe171f9a6825dc",
+      "created_at": "2026-12-19T05:28:35.096567+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "narration": "Here's something worth discovering. NASA’s Dragonfly Gears Up to Probe Titan, Element by Element. Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest ins. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+          "visual_query": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+          "duration": 8
+        },
+        {
+          "text": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where",
+          "visual_query": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element"
+      ],
+      "sources": [
+        "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-8773f965f6a4bdd4",
+      "topic_id": "8773f965f6a4bdd4",
+      "created_at": "2026-12-19T05:28:35.096593+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
     }
   ]
 }

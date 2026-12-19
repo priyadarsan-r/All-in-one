@@ -1,50 +1,6 @@
 {
   "topics": [
     {
-      "id": "85596d1b8212124c",
-      "title": "KaDeep AI",
-      "summary": "Agentic QA, localization & accessibility: know when to ship Discussion | Link",
-      "url": "https://www.producthunt.com/products/kadeep-ai",
-      "source": "www.producthunt.com",
-      "published": "2026-11-17T00:00:01-08:00",
-      "discovered_at": "2026-11-19T07:24:16.014216+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "99a719fb672d6c51",
-      "title": "Dippr",
-      "summary": "A data platform served to your agents, with one prompt Discussion | Link",
-      "url": "https://www.producthunt.com/products/dippr",
-      "source": "www.producthunt.com",
-      "published": "2026-11-14T23:59:41-08:00",
-      "discovered_at": "2026-11-19T07:24:16.014297+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "361b4f6420ffaefa",
-      "title": "Introzy",
-      "summary": "Track referrals from intro to commission Discussion | Link",
-      "url": "https://www.producthunt.com/products/introzy",
-      "source": "www.producthunt.com",
-      "published": "2026-11-17T11:39:36-08:00",
-      "discovered_at": "2026-11-19T07:24:16.014364+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "6b2647dd679bd520",
-      "title": "Challenge: Public Input on Life and the World in 2075",
-      "summary": "NASA’s Transformational Tools and Technologies (TTT) is gathering public perspectives on life today and how the world may change by 2075. This challenge asks for conceptual ideas about life in 2075 across four challenge topics. Ideas should explore how future aviation or aerospace systems could: Ideas should be conceptual rather than technical. Award: $20,000 in [&#8230;]",
-      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/challenge-public-input-on-life-and-the-world-in-2075/",
-      "source": "www.nasa.gov",
-      "published": "Thu, 19 Nov 2026 19:34:20 +0000",
-      "discovered_at": "2026-11-19T20:35:47.044410+00:00",
-      "score": 37.2,
-      "status": "scripted"
-    },
-    {
       "id": "122e97190c958efa",
       "title": "CodeDesign v3",
       "summary": "Run your website and business apps from ChatGPT or Claude Discussion | Link",
@@ -10415,7 +10371,7 @@
       "published": "Fri, 18 Dec 2026 05:01:00 +0000",
       "discovered_at": "2026-12-18T12:42:51.306804+00:00",
       "score": 30.5,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "7b92d7bd44598eef",
@@ -10635,7 +10591,7 @@
       "published": "Fri, 18 Dec 2026 20:21:49 +0000",
       "discovered_at": "2026-12-18T21:58:00.355189+00:00",
       "score": 30.5,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "8773f965f6a4bdd4",
@@ -10646,7 +10602,7 @@
       "published": "Fri, 18 Dec 2026 16:56:28 +0000",
       "discovered_at": "2026-12-18T21:58:00.355659+00:00",
       "score": 30.5,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "6454443b5108ea5c",
@@ -10997,6 +10953,50 @@
       "source": "www.nasa.gov",
       "published": "Fri, 18 Dec 2026 15:27:54 +0000",
       "discovered_at": "2026-12-19T05:10:07.274053+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "f00ac75548761067",
+      "title": "Space World ’96",
+      "summary": "Immersive re-creation of the Nintendo Space World 1996 expo Discussion | Link",
+      "url": "https://www.producthunt.com/products/space-world-96",
+      "source": "www.producthunt.com",
+      "published": "2026-12-15T03:49:29-08:00",
+      "discovered_at": "2026-12-19T05:28:33.891415+00:00",
+      "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "c9f619a853543319",
+      "title": "stepinside",
+      "summary": "Turn a real estate listing into a walkable 3D home tour Discussion | Link",
+      "url": "https://www.producthunt.com/products/stepinside",
+      "source": "www.producthunt.com",
+      "published": "2026-12-17T11:22:40-08:00",
+      "discovered_at": "2026-12-19T05:28:33.891534+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "01998f5664b10e57",
+      "title": "Dex Orchestration",
+      "summary": "Ship analytics to production, at the speed of agents Discussion | Link",
+      "url": "https://www.producthunt.com/products/dex-by-exmergo",
+      "source": "www.producthunt.com",
+      "published": "2026-12-03T12:30:20-08:00",
+      "discovered_at": "2026-12-19T05:28:33.891128+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "03d425c5eadee272",
+      "title": "Open Racer Sim",
+      "summary": "A racing sim in your browser Discussion | Link",
+      "url": "https://www.producthunt.com/products/open-racer-sim",
+      "source": "www.producthunt.com",
+      "published": "2026-12-17T02:58:22-08:00",
+      "discovered_at": "2026-12-19T05:28:33.891741+00:00",
       "score": 22.2,
       "status": "new"
     }
