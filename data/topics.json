@@ -1,17 +1,6 @@
 {
   "topics": [
     {
-      "id": "a657ef1676c2580d",
-      "title": "El Niño Rains Paint the Atacama",
-      "summary": "Winter precipitation helped wake dormant seeds in northern Chile, carpeting the desert with what may be the region’s most extensive flowering of the satellite era.",
-      "url": "https://science.nasa.gov/earth/earth-observatory/el-nino-rains-paint-the-atacama/",
-      "source": "science.nasa.gov",
-      "published": "Thu, 19 Nov 2026 05:00:00 +0000",
-      "discovered_at": "2026-11-20T07:13:03.934519+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "256a648a72a9ea14",
       "title": "NASA’s Curiosity Mars Rover Collects Samples",
       "summary": "This Nov. 16 collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026. Each hole represents a sample collected from rocks on the Martian surface; Curiosity’s drill, located on the end of its robotic arm, drops pulverized rock samples into instruments in its belly that analyze their composition. Learn more [&#8230;]",
@@ -10997,6 +10986,17 @@
       "source": "www.producthunt.com",
       "published": "2026-12-17T12:33:13-08:00",
       "discovered_at": "2026-12-20T12:12:23.769146+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "f4d2585971b4c6cf",
+      "title": "EmbeddingGemma for Biomedicine",
+      "summary": "Google's open biomedical embeddings, from 270M parameters Discussion | Link",
+      "url": "https://www.producthunt.com/products/google",
+      "source": "www.producthunt.com",
+      "published": "2026-12-17T09:01:54-08:00",
+      "discovered_at": "2026-12-21T05:38:13.405693+00:00",
       "score": 22.2,
       "status": "new"
     }
