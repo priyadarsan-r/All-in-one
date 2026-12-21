@@ -229,7 +229,7 @@
       "published": "Sat, 21 Nov 2026 05:05:00 +0000",
       "discovered_at": "2026-11-21T07:05:07.119205+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "d8ca535fa3c7c579",
@@ -735,7 +735,7 @@
       "published": "Sun, 22 Nov 2026 05:05:00 +0000",
       "discovered_at": "2026-11-22T06:45:54.481504+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "dd9b467bb69d5f3d",
@@ -9975,7 +9975,7 @@
       "published": "2026-12-17T14:35:20-08:00",
       "discovered_at": "2026-12-18T12:42:50.308709+00:00",
       "score": 29.0,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "707c6110ecd9518b",

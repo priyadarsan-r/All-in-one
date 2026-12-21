@@ -5381,6 +5381,123 @@
       "created_at": "2026-12-20T05:19:51.644401+00:00",
       "status": "rendered",
       "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: Cubicles",
+      "narration": "Here's something worth discovering. Cubicles. A world for builders to showcase, explore, and connect Discussion | Link. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "Cubicles — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "Cubicles",
+          "visual_query": "Cubicles",
+          "duration": 8
+        },
+        {
+          "text": "A world for builders to showcase, explore, and connect Discussion | Link",
+          "visual_query": "Cubicles visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "Cubicles"
+      ],
+      "sources": [
+        "https://www.producthunt.com/products/cubicles-lol"
+      ],
+      "needs_human_review": true,
+      "id": "cd-7b92d7bd44598eef",
+      "topic_id": "7b92d7bd44598eef",
+      "created_at": "2026-12-21T05:54:45.376063+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: APOD: 2026 November 21 – Voyager’s Neptune",
+      "narration": "Here's something worth discovering. APOD: 2026 November 21 – Voyager’s Neptune. APOD Science APOD APOD: 2026 November 21 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "APOD: 2026 November 21 – Voyager’s Neptune — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "APOD: 2026 November 21 – Voyager’s Neptune",
+          "visual_query": "APOD: 2026 November 21 – Voyager’s Neptune",
+          "duration": 8
+        },
+        {
+          "text": "APOD Science APOD APOD: 2026 November 21 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About D",
+          "visual_query": "APOD: 2026 November 21 – Voyager’s Neptune visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "APOD: 2026 November 21 – Voyager’s Neptune"
+      ],
+      "sources": [
+        "https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-061d4de80a2a6674",
+      "topic_id": "061d4de80a2a6674",
+      "created_at": "2026-12-21T05:54:45.376097+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: APOD: 2026 November 22 – Swirls and Colors on Jupiter from Juno",
+      "narration": "Here's something worth discovering. APOD: 2026 November 22 – Swirls and Colors on Jupiter from Juno. APOD Science APOD APOD: 2026 November 22 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "APOD: 2026 November 22 – Swirls and Colors on Jupiter from Juno — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "APOD: 2026 November 22 – Swirls and Colors on Jupiter from Juno",
+          "visual_query": "APOD: 2026 November 22 – Swirls and Colors on Jupiter from Juno",
+          "duration": 8
+        },
+        {
+          "text": "APOD Science APOD APOD: 2026 November 22 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About D",
+          "visual_query": "APOD: 2026 November 22 – Swirls and Colors on Jupiter from Juno visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "APOD: 2026 November 22 – Swirls and Colors on Jupiter from Juno"
+      ],
+      "sources": [
+        "https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-5d537e273495eae5",
+      "topic_id": "5d537e273495eae5",
+      "created_at": "2026-12-21T05:54:45.376109+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
     }
   ]
 }
