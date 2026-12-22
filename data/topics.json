@@ -1,28 +1,6 @@
 {
   "topics": [
     {
-      "id": "3d19a8fc5b73a2d5",
-      "title": "Tamekoshi",
-      "summary": "A Tamagotchi-style AI companion that does real work Discussion | Link",
-      "url": "https://www.producthunt.com/products/tamekoshi",
-      "source": "www.producthunt.com",
-      "published": "2026-11-19T03:38:06-08:00",
-      "discovered_at": "2026-11-21T07:05:06.376124+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "8b7f38f2649548bf",
-      "title": "Direct by Instagram",
-      "summary": "Instagram DMs, without the feed or Instagram account Discussion | Link",
-      "url": "https://www.producthunt.com/products/instagram",
-      "source": "www.producthunt.com",
-      "published": "2026-11-18T21:57:27-08:00",
-      "discovered_at": "2026-11-21T07:05:06.376186+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "9f36263435d7687a",
       "title": "Interview Coach",
       "summary": "Practice job interviews out loud Discussion | Link",
@@ -10877,7 +10855,7 @@
       "published": "Mon, 21 Dec 2026 21:27:20 +0000",
       "discovered_at": "2026-12-22T00:33:25.769518+00:00",
       "score": 33.5,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "b392e578ab77705e",
@@ -10888,7 +10866,7 @@
       "published": "Mon, 21 Dec 2026 16:36:57 +0000",
       "discovered_at": "2026-12-22T00:33:25.769849+00:00",
       "score": 31.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "619be6567aa0a0e2",
@@ -10899,7 +10877,7 @@
       "published": "Mon, 21 Dec 2026 20:28:21 +0000",
       "discovered_at": "2026-12-22T00:33:25.769650+00:00",
       "score": 29.0,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "ebac2778def1e5ba",
@@ -10997,6 +10975,28 @@
       "source": "science.nasa.gov",
       "published": "Mon, 21 Dec 2026 15:00:28 +0000",
       "discovered_at": "2026-12-22T00:33:25.769903+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "75cf7622e73872c9",
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+      "source": "science.nasa.gov",
+      "published": "Tue, 22 Dec 2026 05:05:00 +0000",
+      "discovered_at": "2026-12-22T06:51:44.051975+00:00",
+      "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "096259aab8091492",
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "source": "science.nasa.gov",
+      "published": "Mon, 21 Dec 2026 23:43:48 +0000",
+      "discovered_at": "2026-12-22T06:51:44.052164+00:00",
       "score": 22.2,
       "status": "new"
     }

@@ -5498,6 +5498,123 @@
       "created_at": "2026-12-21T05:54:45.376109+00:00",
       "status": "rendered",
       "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "narration": "Here's something worth discovering. NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers. Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompani. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+          "visual_query": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+          "duration": 8
+        },
+        {
+          "text": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronau",
+          "visual_query": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers"
+      ],
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-75fcce60da850497",
+      "topic_id": "75fcce60da850497",
+      "created_at": "2026-12-22T06:51:44.280066+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+      "narration": "Here's something worth discovering. NASA Odyssey’s Final Images of Mars Show Cratered Landscape. For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+          "visual_query": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+          "duration": 8
+        },
+        {
+          "text": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface",
+          "visual_query": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "NASA Odyssey’s Final Images of Mars Show Cratered Landscape"
+      ],
+      "sources": [
+        "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-b392e578ab77705e",
+      "topic_id": "b392e578ab77705e",
+      "created_at": "2026-12-22T06:51:44.280096+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "narration": "Here's something worth discovering. NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel. LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+          "visual_query": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+          "duration": 8
+        },
+        {
+          "text": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for",
+          "visual_query": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel"
+      ],
+      "sources": [
+        "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-619be6567aa0a0e2",
+      "topic_id": "619be6567aa0a0e2",
+      "created_at": "2026-12-22T06:51:44.280107+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
     }
   ]
 }
