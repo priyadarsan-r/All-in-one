@@ -1,138 +1,6 @@
 {
   "topics": [
     {
-      "id": "061d4de80a2a6674",
-      "title": "APOD: 2026 November 21 – Voyager’s Neptune",
-      "summary": "APOD Science APOD APOD: 2026 November 21 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Voyager&#8217;s Neptune Explanation: [&#8230;]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/",
-      "source": "science.nasa.gov",
-      "published": "Sat, 21 Nov 2026 05:05:00 +0000",
-      "discovered_at": "2026-11-21T07:05:07.119205+00:00",
-      "score": 28.2,
-      "status": "scripted"
-    },
-    {
-      "id": "d8ca535fa3c7c579",
-      "title": "ThreadLore",
-      "summary": "Turn fabric photos into editable loom drafts Discussion | Link",
-      "url": "https://www.producthunt.com/products/threadlore",
-      "source": "www.producthunt.com",
-      "published": "2026-11-19T18:03:00-08:00",
-      "discovered_at": "2026-11-21T07:05:06.375830+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "87b297a60ab5c88d",
-      "title": "New NASA Seed Funding Primes Small Businesses for Innovation",
-      "summary": "Awards to small businesses around the country are addressing some of NASA’s most crucial technology needs for exploration of the Moon and Mars while fueling the U.S. space economy. NASA’s Small Business Innovation Research/Small Business Technology Transfer (SBIR/STTR) program recently selected 302 innovative projects, for a total investment of up to $171 million in seed [&#8230;]",
-      "url": "https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation/",
-      "source": "www.nasa.gov",
-      "published": "Fri, 20 Nov 2026 20:46:14 +0000",
-      "discovered_at": "2026-11-21T07:05:07.119530+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "9cabc5f493aa8f6f",
-      "title": "Andromon",
-      "summary": "Your Android phone, on your computer. Free. Discussion | Link",
-      "url": "https://www.producthunt.com/products/andromon",
-      "source": "www.producthunt.com",
-      "published": "2026-11-19T04:20:09-08:00",
-      "discovered_at": "2026-11-21T07:05:06.376386+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "d6ed25a52c3a3e01",
-      "title": "Curiosity Spots Drifting Twilight Clouds",
-      "summary": "Description NASA’s Curiosity Mars rover captured these drifting clouds on Oct. 31, 2026, the 5,061st Martian day, or sol, of the mission. The rover uses its navigation cameras to capture post-sunset clouds, called twilight clouds, which appear for only a short time each fall over Gale Crater, which it has been exploring for more than […]",
-      "url": "https://science.nasa.gov/photojournal/curiosity-spots-drifting-twilight-clouds/",
-      "source": "science.nasa.gov",
-      "published": "Fri, 20 Nov 2026 22:27:05 +0000",
-      "discovered_at": "2026-11-21T07:05:07.119424+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "e0892d0c416593d7",
-      "title": "Groundwork",
-      "summary": "Claude Code plans that re-runs never overwrite Discussion | Link",
-      "url": "https://www.producthunt.com/products/groundwork-6",
-      "source": "www.producthunt.com",
-      "published": "2026-11-18T09:21:39-08:00",
-      "discovered_at": "2026-11-21T07:05:06.375343+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "fcc0aaf69190ef32",
-      "title": "Saparo",
-      "summary": "Muse for shopping with deals stacks Discussion | Link",
-      "url": "https://www.producthunt.com/products/saparo",
-      "source": "www.producthunt.com",
-      "published": "2026-11-19T00:29:12-08:00",
-      "discovered_at": "2026-11-21T07:05:06.375575+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "427442715730537c",
-      "title": "Baby's Day In",
-      "summary": "Turn two phones into a baby monitor Discussion | Link",
-      "url": "https://www.producthunt.com/products/baby-s-day-in",
-      "source": "www.producthunt.com",
-      "published": "2026-11-19T00:50:55-08:00",
-      "discovered_at": "2026-11-21T07:05:06.375661+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "6af17b531a8fb99b",
-      "title": "Rox",
-      "summary": "Your AI companion for living with chronic illness Discussion | Link",
-      "url": "https://www.producthunt.com/products/rox-2",
-      "source": "www.producthunt.com",
-      "published": "2026-11-19T04:00:00-08:00",
-      "discovered_at": "2026-11-21T07:05:06.375753+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "13599296734b23cb",
-      "title": "Fack’d",
-      "summary": "Fact checks right on YouTube as it plays, with sources Discussion | Link",
-      "url": "https://www.producthunt.com/products/fack-d",
-      "source": "www.producthunt.com",
-      "published": "2026-11-19T18:06:25-08:00",
-      "discovered_at": "2026-11-21T07:05:06.375915+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "b05c7a08faedc0bd",
-      "title": "Compass OS",
-      "summary": "Your career, ready before you need it Discussion | Link",
-      "url": "https://www.producthunt.com/products/compassos-dev",
-      "source": "www.producthunt.com",
-      "published": "2026-10-28T22:46:11-07:00",
-      "discovered_at": "2026-11-21T07:05:06.375985+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "16cde9a1f7a88515",
-      "title": "tensorViz",
-      "summary": "Let your coding agent see inside your PyTorch model Discussion | Link",
-      "url": "https://www.producthunt.com/products/tensorviz",
-      "source": "www.producthunt.com",
-      "published": "2026-11-12T13:35:14-08:00",
-      "discovered_at": "2026-11-21T07:05:06.376051+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "3d19a8fc5b73a2d5",
       "title": "Tamekoshi",
       "summary": "A Tamagotchi-style AI companion that does real work Discussion | Link",
@@ -10997,6 +10865,138 @@
       "source": "www.producthunt.com",
       "published": "2026-12-15T06:00:11-08:00",
       "discovered_at": "2026-12-21T15:15:37.603913+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "75fcce60da850497",
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut [&#8230;]",
+      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+      "source": "www.nasa.gov",
+      "published": "Mon, 21 Dec 2026 21:27:20 +0000",
+      "discovered_at": "2026-12-22T00:33:25.769518+00:00",
+      "score": 33.5,
+      "status": "new"
+    },
+    {
+      "id": "b392e578ab77705e",
+      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+      "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of [&#8230;]",
+      "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+      "source": "www.nasa.gov",
+      "published": "Mon, 21 Dec 2026 16:36:57 +0000",
+      "discovered_at": "2026-12-22T00:33:25.769849+00:00",
+      "score": 31.2,
+      "status": "new"
+    },
+    {
+      "id": "619be6567aa0a0e2",
+      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+      "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+      "source": "science.nasa.gov",
+      "published": "Mon, 21 Dec 2026 20:28:21 +0000",
+      "discovered_at": "2026-12-22T00:33:25.769650+00:00",
+      "score": 29.0,
+      "status": "new"
+    },
+    {
+      "id": "ebac2778def1e5ba",
+      "title": "NASA Looks Ahead to Moon Base Mission Control",
+      "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+      "source": "www.nasa.gov",
+      "published": "Mon, 21 Dec 2026 21:05:16 +0000",
+      "discovered_at": "2026-12-22T00:33:25.769592+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "f3172fa191bc8d34",
+      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+      "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
+      "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+      "source": "science.nasa.gov",
+      "published": "Mon, 21 Dec 2026 20:25:40 +0000",
+      "discovered_at": "2026-12-22T00:33:25.769723+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "75ea8c742e6ad68a",
+      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s [&#8230;]",
+      "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+      "source": "www.nasa.gov",
+      "published": "Mon, 21 Dec 2026 19:56:24 +0000",
+      "discovered_at": "2026-12-22T00:33:25.769789+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "213886558558b5c1",
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface [&#8230;]",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+      "source": "www.nasa.gov",
+      "published": "Mon, 21 Dec 2026 22:06:50 +0000",
+      "discovered_at": "2026-12-22T00:33:25.769327+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "9b99e565ef26a9f5",
+      "title": "Tembo Bots",
+      "summary": "Hire AI teammates that own whole jobs, like QA or on-call Discussion | Link",
+      "url": "https://www.producthunt.com/products/tembo-bots",
+      "source": "www.producthunt.com",
+      "published": "2026-12-15T10:10:22-08:00",
+      "discovered_at": "2026-12-22T00:33:24.756592+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "f557fba5a378ab09",
+      "title": "WhatsUp",
+      "summary": "Find the AI agent making your Mac run hot Discussion | Link",
+      "url": "https://www.producthunt.com/products/whatsup",
+      "source": "www.producthunt.com",
+      "published": "2026-12-20T12:03:32-08:00",
+      "discovered_at": "2026-12-22T00:33:24.756841+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "1d288462ed4a5ea2",
+      "title": "Gemini Helium",
+      "summary": "Faster AI for everyday tasks and parallel agents Discussion | Link",
+      "url": "https://www.producthunt.com/products/google",
+      "source": "www.producthunt.com",
+      "published": "2026-12-18T08:08:47-08:00",
+      "discovered_at": "2026-12-22T00:33:24.756905+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "7ed7eda015ee434f",
+      "title": "Suno Spin",
+      "summary": "Slide on any ingredient of your song to reshape it live Discussion | Link",
+      "url": "https://www.producthunt.com/products/suno",
+      "source": "www.producthunt.com",
+      "published": "2026-12-20T19:57:32-08:00",
+      "discovered_at": "2026-12-22T00:33:24.756961+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "414fb53f22e41746",
+      "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+      "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+      "source": "science.nasa.gov",
+      "published": "Mon, 21 Dec 2026 15:00:28 +0000",
+      "discovered_at": "2026-12-22T00:33:25.769903+00:00",
       "score": 22.2,
       "status": "new"
     }
