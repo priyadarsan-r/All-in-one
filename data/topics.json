@@ -1,72 +1,6 @@
 {
   "topics": [
     {
-      "id": "6cc8c1e4914da948",
-      "title": "Leapdeck",
-      "summary": "Leap to any Mac Space from a key or your iPhone Discussion | Link",
-      "url": "https://www.producthunt.com/products/leapdeck",
-      "source": "www.producthunt.com",
-      "published": "2026-11-16T05:09:26-08:00",
-      "discovered_at": "2026-11-22T19:37:59.686011+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "b3ac1e97dc1514b9",
-      "title": "TeaserKit",
-      "summary": "your coding agent directs your launch video Discussion | Link",
-      "url": "https://www.producthunt.com/products/teaserkit",
-      "source": "www.producthunt.com",
-      "published": "2026-11-19T07:08:42-08:00",
-      "discovered_at": "2026-11-22T19:37:59.686145+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "6b7ea40e30aa8b9b",
-      "title": "MeshLive",
-      "summary": "Offline video calls and livestreams over Bluetooth mesh Discussion | Link",
-      "url": "https://www.producthunt.com/products/meshlive",
-      "source": "www.producthunt.com",
-      "published": "2026-11-17T05:49:46-08:00",
-      "discovered_at": "2026-11-22T19:37:59.686263+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "ecef669626e1efe4",
-      "title": "65 Years of Human Spaceflight at NASA Johnson",
-      "summary": "For 65 years, NASA’s Johnson Space Center in Houston has helped shape human spaceflight, from the Gemini missions that demonstrated rendezvous and docking techniques needed for Apollo to the research conducted aboard the International Space Station, which has supported a continuous human presence for more than 26 years. Today, Johnson teams are preparing crews and [&#8230;]",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/65-years-of-human-spaceflight-at-nasa-johnson/",
-      "source": "www.nasa.gov",
-      "published": "Sun, 22 Nov 2026 19:13:25 +0000",
-      "discovered_at": "2026-11-22T19:37:59.910161+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "b375d04d24243b76",
-      "title": "Mockreel",
-      "summary": "your screen recording, but in a 3D phone. free, no signup Discussion | Link",
-      "url": "https://www.producthunt.com/products/mockreel",
-      "source": "www.producthunt.com",
-      "published": "2026-11-19T18:04:14-08:00",
-      "discovered_at": "2026-11-22T19:37:59.686443+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "c8777810a1952e21",
-      "title": "Zapyso",
-      "summary": "Free meeting notes and dictation that stay on your Mac Discussion | Link",
-      "url": "https://www.producthunt.com/products/zapyso",
-      "source": "www.producthunt.com",
-      "published": "2026-11-17T01:59:16-08:00",
-      "discovered_at": "2026-11-22T19:37:59.686772+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
       "id": "d8c25d65817d3fdd",
       "title": "Creavit Studio 4.0",
       "summary": "Screen recording, iPhone camera and cinematic demos for Mac Discussion | Link",
@@ -10997,6 +10931,72 @@
       "source": "www.producthunt.com",
       "published": "2026-12-21T04:58:41-08:00",
       "discovered_at": "2026-12-22T23:04:31.846579+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "6a40ce004350e412",
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+      "source": "science.nasa.gov",
+      "published": "Wed, 23 Dec 2026 05:05:00 +0000",
+      "discovered_at": "2026-12-23T05:58:44.664022+00:00",
+      "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "c594938e6e9359c6",
+      "title": "Higgsfield Anime Studio",
+      "summary": "Turn scripts and manga into original anime series Discussion | Link",
+      "url": "https://www.producthunt.com/products/higgsfield",
+      "source": "www.producthunt.com",
+      "published": "2026-12-21T10:31:03-08:00",
+      "discovered_at": "2026-12-23T05:58:43.925064+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "5d40893a5cefc622",
+      "title": "Gainflow",
+      "summary": "Any web page, as data for your AI agent. Discussion | Link",
+      "url": "https://www.producthunt.com/products/gainflow-2",
+      "source": "www.producthunt.com",
+      "published": "2026-12-10T12:30:29-08:00",
+      "discovered_at": "2026-12-23T05:58:43.925337+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "4a87e285876f7530",
+      "title": "Abralo",
+      "summary": "Build a collaborative organization of AI agents Discussion | Link",
+      "url": "https://www.producthunt.com/products/abralo",
+      "source": "www.producthunt.com",
+      "published": "2026-12-15T07:46:25-08:00",
+      "discovered_at": "2026-12-23T05:58:43.925425+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "2aad5059245ddaf9",
+      "title": "STACK",
+      "summary": "A email, phone number, cloud computer and wallet for your AI Discussion | Link",
+      "url": "https://www.producthunt.com/products/stack-10",
+      "source": "www.producthunt.com",
+      "published": "2026-12-14T01:27:49-08:00",
+      "discovered_at": "2026-12-23T05:58:43.925573+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "977543fbbcb39edd",
+      "title": "PitchPop",
+      "summary": "Real-time vocal pitch monitor & 98 guided singing lessons Discussion | Link",
+      "url": "https://www.producthunt.com/products/pitchpop",
+      "source": "www.producthunt.com",
+      "published": "2026-12-21T00:09:23-08:00",
+      "discovered_at": "2026-12-23T05:58:43.925673+00:00",
       "score": 22.2,
       "status": "new"
     }
