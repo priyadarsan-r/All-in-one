@@ -1,28 +1,6 @@
 {
   "topics": [
     {
-      "id": "d8c25d65817d3fdd",
-      "title": "Creavit Studio 4.0",
-      "summary": "Screen recording, iPhone camera and cinematic demos for Mac Discussion | Link",
-      "url": "https://www.producthunt.com/products/creavit-studio",
-      "source": "www.producthunt.com",
-      "published": "2026-11-20T13:11:32-08:00",
-      "discovered_at": "2026-11-22T19:37:59.685622+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "b85d6c146834d830",
-      "title": "Webless Agents",
-      "summary": "Agents you want to put in front of customers Discussion | Link",
-      "url": "https://www.producthunt.com/products/webless",
-      "source": "www.producthunt.com",
-      "published": "2026-11-06T18:49:47-08:00",
-      "discovered_at": "2026-11-22T19:37:59.685794+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "8043a38ddae0efe7",
       "title": "DeNotch",
       "summary": "Hide the MacBook notch and tame your menu bar Discussion | Link",
@@ -152,7 +130,7 @@
       "published": "Mon, 23 Nov 2026 05:05:00 +0000",
       "discovered_at": "2026-11-23T07:35:51.835371+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "73a76f020c6f368d",
@@ -460,7 +438,7 @@
       "published": "Tue, 24 Nov 2026 05:05:00 +0000",
       "discovered_at": "2026-11-24T09:52:45.173116+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "b7341c1a60657dfd",
@@ -790,7 +768,7 @@
       "published": "Tue, 24 Nov 2026 21:14:36 +0000",
       "discovered_at": "2026-11-24T22:25:22.713671+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "031c9738669e164e",
@@ -10997,6 +10975,28 @@
       "source": "www.producthunt.com",
       "published": "2026-12-21T00:09:23-08:00",
       "discovered_at": "2026-12-23T05:58:43.925673+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "7f702e8374018bbe",
+      "title": "Google Antigravity Mobile",
+      "summary": "Build, monitor and control AI agents from your phone Discussion | Link",
+      "url": "https://www.producthunt.com/products/google-antigravity",
+      "source": "www.producthunt.com",
+      "published": "2026-12-21T11:08:42-08:00",
+      "discovered_at": "2026-12-23T06:16:27.257659+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "8349039a4b3e711f",
+      "title": "Straphanger",
+      "summary": "The Daily NYC Subway Game Discussion | Link",
+      "url": "https://www.producthunt.com/products/straphanger",
+      "source": "www.producthunt.com",
+      "published": "2026-12-17T16:24:04-08:00",
+      "discovered_at": "2026-12-23T06:16:27.257885+00:00",
       "score": 22.2,
       "status": "new"
     }
