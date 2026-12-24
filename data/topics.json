@@ -1,50 +1,6 @@
 {
   "topics": [
     {
-      "id": "4602e87c372f63b0",
-      "title": "Chat with Work",
-      "summary": "AI bots in Europe. They work. You decide. Discussion | Link",
-      "url": "https://www.producthunt.com/products/chat-with-work",
-      "source": "www.producthunt.com",
-      "published": "2026-11-21T01:06:12-08:00",
-      "discovered_at": "2026-11-23T23:52:47.000171+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "1fcc7f53dcd6ddf2",
-      "title": "naturefunding.org",
-      "summary": "Grants for nature projects, checked against funder pages Discussion | Link",
-      "url": "https://www.producthunt.com/products/naturefunding-org",
-      "source": "www.producthunt.com",
-      "published": "2026-11-18T19:48:42-08:00",
-      "discovered_at": "2026-11-23T23:52:47.000276+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "bccbe6f1966ef310",
-      "title": "Omi Work",
-      "summary": "Omi can build anything. Now it finds your next 100 customers Discussion | Link",
-      "url": "https://www.producthunt.com/products/omi-work",
-      "source": "www.producthunt.com",
-      "published": "2026-11-22T00:35:25-08:00",
-      "discovered_at": "2026-11-23T23:52:47.000383+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "6fae960ffbf7f0d2",
-      "title": "Tesla Self-Driving V15",
-      "summary": "Upgrading every part of the end-to-end driving network Discussion | Link",
-      "url": "https://www.producthunt.com/products/tesla",
-      "source": "www.producthunt.com",
-      "published": "2026-11-21T18:23:40-08:00",
-      "discovered_at": "2026-11-23T23:52:47.000489+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "94c3c26d505620d8",
       "title": "Journalistic Tech",
       "summary": "Async interviews that get you published on HackerNoon Discussion | Link",
@@ -10997,6 +10953,50 @@
       "source": "www.nasa.gov",
       "published": "Wed, 23 Dec 2026 16:02:41 +0000",
       "discovered_at": "2026-12-23T22:55:05.942395+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "252683059d84bed4",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "source": "science.nasa.gov",
+      "published": "Wed, 23 Dec 2026 22:42:08 +0000",
+      "discovered_at": "2026-12-24T06:01:26.382902+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "3c9d4bf0a1b720c9",
+      "title": "Perplexity Search API",
+      "summary": "Fast web search for AI agents, rebuilt on 100B+ documents Discussion | Link",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
+      "source": "www.producthunt.com",
+      "published": "2026-12-22T04:40:21-08:00",
+      "discovered_at": "2026-12-24T06:01:25.598804+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "75408d2e6ee3b6e2",
+      "title": "GentleMail",
+      "summary": "Open-source email platform on your Cloudflare account Discussion | Link",
+      "url": "https://www.producthunt.com/products/gentlemail",
+      "source": "www.producthunt.com",
+      "published": "2026-12-08T09:59:57-08:00",
+      "discovered_at": "2026-12-24T06:01:25.598949+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "a8422f62348fa856",
+      "title": "TraceX",
+      "summary": "Record a bug, get the root cause and the fix Discussion | Link",
+      "url": "https://www.producthunt.com/products/tracex",
+      "source": "www.producthunt.com",
+      "published": "2026-12-20T01:21:54-08:00",
+      "discovered_at": "2026-12-24T06:01:25.599115+00:00",
       "score": 22.2,
       "status": "new"
     }
