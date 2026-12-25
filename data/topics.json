@@ -1,28 +1,6 @@
 {
   "topics": [
     {
-      "id": "05e74d2703cc2385",
-      "title": "Webb Reveals New Details in Supernova Remnant",
-      "summary": "NASA’s James Webb Space Telescope reveals the hot dust that makes up Cassiopeia A (Cas A) in this high-resolution, mid-infrared image released on Nov. 23, 2026. Remnants like these are the clouds of gas and dust that remain following the explosion of a massive star and will eventually seed a new generation of stars and [&#8230;]",
-      "url": "https://www.nasa.gov/image-article/webb-reveals-new-details-in-supernova-remnant/",
-      "source": "www.nasa.gov",
-      "published": "Tue, 24 Nov 2026 16:51:27 +0000",
-      "discovered_at": "2026-11-24T22:25:22.714470+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "ff9ab50586836036",
-      "title": "NASA Hubble’s New View of NGC 4394 Raises the Bar",
-      "summary": "The brilliant galaxy NGC 4394 with its distinct galactic bar takes center stage in this Hubble Space Telescope image",
-      "url": "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/",
-      "source": "science.nasa.gov",
-      "published": "Tue, 24 Nov 2026 13:58:28 +0000",
-      "discovered_at": "2026-11-24T22:25:22.714789+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
       "id": "d1b522bfd24bebe0",
       "title": "AGU Hyperwall Schedule",
       "summary": "American Geophysical Union (AGU) 2026 Join NASA in the Exhibit Hall (Booth #525) for Hyperwall Storytelling by NASA experts. Full Hyperwall Agenda below. TUESDAY, NOVEMBER 17 10:30 AMHigh Resolution Hydrology Simulations and Agentic Super Intelligence Interfaces for Mapping Water Availability and ExtremesSujay Kumar11:00 AMScale-Resolving CFD Methods for Predicting Aircraft “Edge of the Flight Envelope” PerformanceJared […]",
@@ -10997,6 +10975,28 @@
       "source": "www.producthunt.com",
       "published": "2026-12-22T21:49:32-08:00",
       "discovered_at": "2026-12-25T13:44:06.145385+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "af9c9f583b5529eb",
+      "title": "Pushary for Partners",
+      "summary": "Bring users back when your AI agent needs their OK Discussion | Link",
+      "url": "https://www.producthunt.com/products/pushary",
+      "source": "www.producthunt.com",
+      "published": "2026-12-14T06:08:15-08:00",
+      "discovered_at": "2026-12-25T22:52:51.643266+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "4a2cee1e6655bd73",
+      "title": "HeyMint",
+      "summary": "Open-source voice assistant that lives in your Mac's notch Discussion | Link",
+      "url": "https://www.producthunt.com/products/hey-mint",
+      "source": "www.producthunt.com",
+      "published": "2026-12-24T13:16:34-08:00",
+      "discovered_at": "2026-12-25T22:52:51.643481+00:00",
       "score": 22.2,
       "status": "new"
     }
