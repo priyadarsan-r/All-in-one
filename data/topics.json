@@ -1,17 +1,6 @@
 {
   "topics": [
     {
-      "id": "f69135a663d2d13c",
-      "title": "Claude Ship",
-      "summary": "Ship code as fast as you can write it Discussion | Link",
-      "url": "https://www.producthunt.com/products/claude-code",
-      "source": "www.producthunt.com",
-      "published": "2026-11-23T13:00:36-08:00",
-      "discovered_at": "2026-11-24T09:52:44.205043+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "98b198cd6f86e652",
       "title": "Ohhai",
       "summary": "Type messy, send clean: an AI keyboard for iPhone Discussion | Link",
@@ -592,7 +581,7 @@
       "published": "Wed, 25 Nov 2026 14:56:54 +0000",
       "discovered_at": "2026-11-25T21:40:27.790553+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "7577205c92912ee0",
@@ -658,7 +647,7 @@
       "published": "Thu, 26 Nov 2026 05:05:00 +0000",
       "discovered_at": "2026-11-26T08:14:58.255094+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "7bc86e7158e80da2",
@@ -988,7 +977,7 @@
       "published": "Fri, 27 Nov 2026 05:05:00 +0000",
       "discovered_at": "2026-11-27T08:29:14.393560+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "f376800e44dd1b4e",
@@ -10998,6 +10987,17 @@
       "published": "Thu, 24 Dec 2026 10:00:00 +0000",
       "discovered_at": "2026-12-24T13:51:01.964059+00:00",
       "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "1cfe0f377eea4e59",
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "source": "science.nasa.gov",
+      "published": "Fri, 25 Dec 2026 05:05:00 +0000",
+      "discovered_at": "2026-12-25T06:28:51.851042+00:00",
+      "score": 28.2,
       "status": "new"
     }
   ]
