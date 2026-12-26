@@ -1,105 +1,6 @@
 {
   "topics": [
     {
-      "id": "0ffcd91bb8e5fc11",
-      "title": "Amateur Astronomer? Be a Kilonova Catcher!",
-      "summary": "Neutron stars are the ultra-dense, city-sized leftovers of dead stars. When they collide, they can release a brief flash of light called a kilonova. These immensely powerful events forge much of the universe’s gold, platinum and other heavy elements. Since a kilonova fades within days, astronomers have to find it fast, and no single observatory […]",
-      "url": "https://science.nasa.gov/get-involved/citizen-science/amateur-astronomer-be-a-kilonova-catcher/",
-      "source": "science.nasa.gov",
-      "published": "Tue, 24 Nov 2026 19:19:52 +0000",
-      "discovered_at": "2026-11-24T22:25:22.714025+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "1c47439ff45f3a92",
-      "title": "APOD: 2026 November 25 – SPHEREx Seeing Through Dust",
-      "summary": "APOD Science APOD APOD: 2026 November 25 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this [&#8230;]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-25-spherex-seeing-through-dust/",
-      "source": "science.nasa.gov",
-      "published": "Wed, 25 Nov 2026 05:05:00 +0000",
-      "discovered_at": "2026-11-25T08:30:56.057227+00:00",
-      "score": 28.2,
-      "status": "scripted"
-    },
-    {
-      "id": "2d31c8502a906222",
-      "title": "eluna",
-      "summary": "Period tracker for couples that explains WHY, not just WHEN Discussion | Link",
-      "url": "https://www.producthunt.com/products/eluna",
-      "source": "www.producthunt.com",
-      "published": "2026-11-22T07:35:37-08:00",
-      "discovered_at": "2026-11-25T08:30:55.688550+00:00",
-      "score": 26.0,
-      "status": "new"
-    },
-    {
-      "id": "d60c88f00ecab356",
-      "title": "MAGI-2",
-      "summary": "Sand AI's 480B model for cinematic video generation Discussion | Link",
-      "url": "https://www.producthunt.com/products/magi-1",
-      "source": "www.producthunt.com",
-      "published": "2026-11-24T21:35:39-08:00",
-      "discovered_at": "2026-11-25T08:30:55.687366+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "fb9921b5e5c0796b",
-      "title": "PartGenie 2.0",
-      "summary": "The AI workspace for hardware engineering Discussion | Link",
-      "url": "https://www.producthunt.com/products/partgenie",
-      "source": "www.producthunt.com",
-      "published": "2026-11-12T23:27:08-08:00",
-      "discovered_at": "2026-11-25T08:30:55.688016+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "8d9a90eb6695b807",
-      "title": "MemoryWorks",
-      "summary": "Company memory for people and AI agents Discussion | Link",
-      "url": "https://www.producthunt.com/products/memoryworks",
-      "source": "www.producthunt.com",
-      "published": "2026-11-24T12:30:45-08:00",
-      "discovered_at": "2026-11-25T08:30:55.688649+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "0fdd8420a8898741",
-      "title": "VibeCode.surf",
-      "summary": "AI code editor where agents build, run and test your app Discussion | Link",
-      "url": "https://www.producthunt.com/products/vibecode-surf",
-      "source": "www.producthunt.com",
-      "published": "2026-11-21T04:32:45-08:00",
-      "discovered_at": "2026-11-25T08:30:55.686170+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "754dbba69e1e919d",
-      "title": "Falcon by Vybe",
-      "summary": "Falcon analyzes your competitors for free, then gets to work Discussion | Link",
-      "url": "https://www.producthunt.com/products/vybe-4",
-      "source": "www.producthunt.com",
-      "published": "2026-11-24T15:52:06-08:00",
-      "discovered_at": "2026-11-25T08:30:55.687698+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "9137106a28ce84ad",
-      "title": "3way.Social MCP",
-      "summary": "Ask your AI to find link partners. You approve the deals. Discussion | Link",
-      "url": "https://www.producthunt.com/products/3way-social",
-      "source": "www.producthunt.com",
-      "published": "2026-11-23T10:57:44-08:00",
-      "discovered_at": "2026-11-25T08:30:55.688343+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
       "id": "556a7f16e83d1555",
       "title": "Georgia’s Pecan Belt",
       "summary": "Since an early-1900s planting boom, orchards along the Flint River in southwest Georgia have become a center of U.S. pecan production.",
@@ -10998,6 +10899,105 @@
       "published": "Sat, 26 Dec 2026 05:05:00 +0000",
       "discovered_at": "2026-12-26T06:15:05.475239+00:00",
       "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "745b3bf6adfa1df5",
+      "title": "Figma for ChatGPT",
+      "summary": "Design, spec and hand off to code without leaving ChatGPT Discussion | Link",
+      "url": "https://www.producthunt.com/products/figma",
+      "source": "www.producthunt.com",
+      "published": "2026-12-15T09:55:40-08:00",
+      "discovered_at": "2026-12-26T12:59:47.719483+00:00",
+      "score": 27.5,
+      "status": "new"
+    },
+    {
+      "id": "73cb964ba349a8e5",
+      "title": "Google Flow Agent",
+      "summary": "Make a 60-second video with voice and music in one chat Discussion | Link",
+      "url": "https://www.producthunt.com/products/google-flow",
+      "source": "www.producthunt.com",
+      "published": "2026-12-25T04:39:59-08:00",
+      "discovered_at": "2026-12-26T12:59:47.718915+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "1fc85d8d3ba51076",
+      "title": "Loglane",
+      "summary": "Free Open Source observability for you and your agents Discussion | Link",
+      "url": "https://www.producthunt.com/products/polylane",
+      "source": "www.producthunt.com",
+      "published": "2026-12-23T08:50:35-08:00",
+      "discovered_at": "2026-12-26T12:59:47.718692+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "34acf9562f19114c",
+      "title": "GPT-6.2 Cyber",
+      "summary": "OpenAI's security model for exploits, patches and binaries Discussion | Link",
+      "url": "https://www.producthunt.com/products/openai",
+      "source": "www.producthunt.com",
+      "published": "2026-12-21T12:51:09-08:00",
+      "discovered_at": "2026-12-26T12:59:47.719040+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "b339bc9c9e17a8c3",
+      "title": "Vercel Racing Club",
+      "summary": "Race against drivers trained by leading AI models Discussion | Link",
+      "url": "https://www.producthunt.com/products/vercel",
+      "source": "www.producthunt.com",
+      "published": "2026-12-23T11:42:12-08:00",
+      "discovered_at": "2026-12-26T12:59:47.719156+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "a5efcf30bcb4bf26",
+      "title": "SolidCraft",
+      "summary": "Open-source 3D CAD for you and your coding agent Discussion | Link",
+      "url": "https://www.producthunt.com/products/solidcraft",
+      "source": "www.producthunt.com",
+      "published": "2026-12-24T20:18:39-08:00",
+      "discovered_at": "2026-12-26T12:59:47.719267+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "280e17a167914606",
+      "title": "Second Brain for AI 4.2",
+      "summary": "One open-source memory for Claude, ChatGPT and Cursor Discussion | Link",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "source": "www.producthunt.com",
+      "published": "2026-12-22T20:26:12-08:00",
+      "discovered_at": "2026-12-26T12:59:47.719376+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "647123e04f174856",
+      "title": "Google Stitch Skills",
+      "summary": "Give AI coding agents the power of Google Stitch Discussion | Link",
+      "url": "https://www.producthunt.com/products/stitch-by-google",
+      "source": "www.producthunt.com",
+      "published": "2026-12-25T11:48:52-08:00",
+      "discovered_at": "2026-12-26T12:59:47.719608+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "2a0239004ed5032d",
+      "title": "ThinkRail",
+      "summary": "the agentic IDE that gets better every time you use it Discussion | Link",
+      "url": "https://www.producthunt.com/products/thinkrail",
+      "source": "www.producthunt.com",
+      "published": "2026-10-26T03:28:19-07:00",
+      "discovered_at": "2026-12-26T12:59:47.719718+00:00",
+      "score": 22.2,
       "status": "new"
     }
   ]
