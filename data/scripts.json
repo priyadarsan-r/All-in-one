@@ -5966,6 +5966,123 @@
       "created_at": "2026-12-25T06:28:52.180603+00:00",
       "status": "rendered",
       "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
+      "narration": "Here's something worth discovering. APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph. APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
+          "visual_query": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
+          "duration": 8
+        },
+        {
+          "text": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About D",
+          "visual_query": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph"
+      ],
+      "sources": [
+        "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-d070a8783c610615",
+      "topic_id": "d070a8783c610615",
+      "created_at": "2026-12-26T06:15:05.782187+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+      "narration": "Here's something worth discovering. APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud. APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+          "visual_query": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+          "duration": 8
+        },
+        {
+          "text": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About D",
+          "visual_query": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud"
+      ],
+      "sources": [
+        "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-60f4d31e83afe249",
+      "topic_id": "60f4d31e83afe249",
+      "created_at": "2026-12-26T06:15:05.782228+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: APOD: 2026 November 30 – Supermoon Before Star Cluster",
+      "narration": "Here's something worth discovering. APOD: 2026 November 30 – Supermoon Before Star Cluster. APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "APOD: 2026 November 30 – Supermoon Before Star Cluster — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+          "visual_query": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+          "duration": 8
+        },
+        {
+          "text": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About D",
+          "visual_query": "APOD: 2026 November 30 – Supermoon Before Star Cluster visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "APOD: 2026 November 30 – Supermoon Before Star Cluster"
+      ],
+      "sources": [
+        "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-ab530ce4dad21467",
+      "topic_id": "ab530ce4dad21467",
+      "created_at": "2026-12-26T06:15:05.782262+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
     }
   ]
 }

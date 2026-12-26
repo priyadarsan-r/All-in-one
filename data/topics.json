@@ -1,17 +1,6 @@
 {
   "topics": [
     {
-      "id": "d1b522bfd24bebe0",
-      "title": "AGU Hyperwall Schedule",
-      "summary": "American Geophysical Union (AGU) 2026 Join NASA in the Exhibit Hall (Booth #525) for Hyperwall Storytelling by NASA experts. Full Hyperwall Agenda below. TUESDAY, NOVEMBER 17 10:30 AMHigh Resolution Hydrology Simulations and Agentic Super Intelligence Interfaces for Mapping Water Availability and ExtremesSujay Kumar11:00 AMScale-Resolving CFD Methods for Predicting Aircraft “Edge of the Flight Envelope” PerformanceJared […]",
-      "url": "https://science.nasa.gov/earth/agu-hyperwall-schedule/",
-      "source": "science.nasa.gov",
-      "published": "Tue, 24 Nov 2026 18:55:42 +0000",
-      "discovered_at": "2026-11-24T22:25:22.714300+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
       "id": "0ffcd91bb8e5fc11",
       "title": "Amateur Astronomer? Be a Kilonova Catcher!",
       "summary": "Neutron stars are the ultra-dense, city-sized leftovers of dead stars. When they collide, they can release a brief flash of light called a kilonova. These immensely powerful events forge much of the universe’s gold, platinum and other heavy elements. Since a kilonova fades within days, astronomers have to find it fast, and no single observatory […]",
@@ -1010,7 +999,7 @@
       "published": "Sat, 28 Nov 2026 05:05:00 +0000",
       "discovered_at": "2026-11-28T07:46:48.611134+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "a42823a29b5d96ee",
@@ -1241,7 +1230,7 @@
       "published": "Sun, 29 Nov 2026 05:05:00 +0000",
       "discovered_at": "2026-11-29T07:25:12.154174+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "4ea0336648a9edc9",
@@ -1494,7 +1483,7 @@
       "published": "Mon, 30 Nov 2026 05:05:00 +0000",
       "discovered_at": "2026-11-30T08:19:03.537434+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "f4d2a03cf998dee9",
@@ -10998,6 +10987,17 @@
       "published": "2026-12-24T13:16:34-08:00",
       "discovered_at": "2026-12-25T22:52:51.643481+00:00",
       "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "e498ba6c80496432",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "source": "science.nasa.gov",
+      "published": "Sat, 26 Dec 2026 05:05:00 +0000",
+      "discovered_at": "2026-12-26T06:15:05.475239+00:00",
+      "score": 28.2,
       "status": "new"
     }
   ]
