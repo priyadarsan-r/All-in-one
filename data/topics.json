@@ -1,17 +1,6 @@
 {
   "topics": [
     {
-      "id": "41aa2a68cd08cead",
-      "title": "Koed",
-      "summary": "Supercharged Agents! Discussion | Link",
-      "url": "https://www.producthunt.com/products/koed",
-      "source": "www.producthunt.com",
-      "published": "2026-11-24T01:30:45-08:00",
-      "discovered_at": "2026-11-25T08:51:23.951739+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "8550e4d4b48dbc14",
       "title": "Sen Việt (VieLotus-IM)",
       "summary": "Smart Bilingual input method for macOS, Windows, and Linux. Discussion | Link",
@@ -10998,6 +10987,17 @@
       "published": "2026-12-26T10:28:51-08:00",
       "discovered_at": "2026-12-27T13:14:23.119733+00:00",
       "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "e246a85dacebd160",
+      "title": "ElevenLabs Voice Design v4",
+      "summary": "Create realistic AI voices from a simple text description Discussion | Link",
+      "url": "https://www.producthunt.com/products/elevenlabs",
+      "source": "www.producthunt.com",
+      "published": "2026-12-26T00:17:42-08:00",
+      "discovered_at": "2026-12-27T22:15:39.124435+00:00",
+      "score": 27.5,
       "status": "new"
     }
   ]
