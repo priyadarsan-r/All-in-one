@@ -1,17 +1,6 @@
 {
   "topics": [
     {
-      "id": "556a7f16e83d1555",
-      "title": "Georgia’s Pecan Belt",
-      "summary": "Since an early-1900s planting boom, orchards along the Flint River in southwest Georgia have become a center of U.S. pecan production.",
-      "url": "https://science.nasa.gov/earth/earth-observatory/georgias-pecan-belt/",
-      "source": "science.nasa.gov",
-      "published": "Wed, 25 Nov 2026 05:00:00 +0000",
-      "discovered_at": "2026-11-25T08:30:56.057492+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
       "id": "8f4987c55d70d3d1",
       "title": "Tendeck",
       "summary": "Run all your Claude Code and Codex agents on one Mac board Discussion | Link",
@@ -1681,7 +1670,7 @@
       "published": "Mon, 30 Nov 2026 16:16:57 +0000",
       "discovered_at": "2026-12-01T02:00:22.313987+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "129c8fa0d0dfa6db",
@@ -1692,7 +1681,7 @@
       "published": "Tue, 01 Dec 2026 05:05:00 +0000",
       "discovered_at": "2026-12-01T16:21:48.981908+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "d43b641d064411b7",
@@ -2132,7 +2121,7 @@
       "published": "Wed, 02 Dec 2026 20:22:56 +0000",
       "discovered_at": "2026-12-02T21:44:47.366702+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "3e2a4cb3ddaa7f21",
@@ -10998,6 +10987,17 @@
       "published": "2026-10-26T03:28:19-07:00",
       "discovered_at": "2026-12-26T12:59:47.719718+00:00",
       "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "3bde72b199f7389e",
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "source": "science.nasa.gov",
+      "published": "Sun, 27 Dec 2026 05:05:00 +0000",
+      "discovered_at": "2026-12-27T06:01:29.146283+00:00",
+      "score": 28.2,
       "status": "new"
     }
   ]
