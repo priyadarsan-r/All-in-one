@@ -1,138 +1,6 @@
 {
   "topics": [
     {
-      "id": "8f4987c55d70d3d1",
-      "title": "Tendeck",
-      "summary": "Run all your Claude Code and Codex agents on one Mac board Discussion | Link",
-      "url": "https://www.producthunt.com/products/tendeck",
-      "source": "www.producthunt.com",
-      "published": "2026-11-14T16:00:45-08:00",
-      "discovered_at": "2026-11-25T08:30:55.686427+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "db81dc35dc1b4628",
-      "title": "Tray",
-      "summary": "macOS file manager in a screen corner Discussion | Link",
-      "url": "https://www.producthunt.com/products/tray-2",
-      "source": "www.producthunt.com",
-      "published": "2026-11-20T23:55:52-08:00",
-      "discovered_at": "2026-11-25T08:30:55.686563+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "dc624e7a7bf980c0",
-      "title": "Airbot",
-      "summary": "The AI chief of staff that texts you first Discussion | Link",
-      "url": "https://www.producthunt.com/products/airbots",
-      "source": "www.producthunt.com",
-      "published": "2026-11-19T08:45:54-08:00",
-      "discovered_at": "2026-11-25T08:30:55.686680+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "2ba0e8d17803e574",
-      "title": "Blink",
-      "summary": "Describe any trade and watch Blink build it Discussion | Link",
-      "url": "https://www.producthunt.com/products/blink-35",
-      "source": "www.producthunt.com",
-      "published": "2026-11-24T17:17:35-08:00",
-      "discovered_at": "2026-11-25T08:30:55.686793+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "3e4133f469bcd899",
-      "title": "Qube",
-      "summary": "An AI agent for anyone with the model of your choice Discussion | Link",
-      "url": "https://www.producthunt.com/products/qube-6",
-      "source": "www.producthunt.com",
-      "published": "2026-11-24T09:55:06-08:00",
-      "discovered_at": "2026-11-25T08:30:55.686906+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "1b4a0c88cde9901d",
-      "title": "file.spot",
-      "summary": "File transfer for creative professionals Discussion | Link",
-      "url": "https://www.producthunt.com/products/file-spot",
-      "source": "www.producthunt.com",
-      "published": "2026-11-24T06:25:48-08:00",
-      "discovered_at": "2026-11-25T08:30:55.687020+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "b85a6c41fbe42642",
-      "title": "Fompi",
-      "summary": "Personal security & privacy companion that calls out risks Discussion | Link",
-      "url": "https://www.producthunt.com/products/fompi",
-      "source": "www.producthunt.com",
-      "published": "2026-11-24T09:54:28-08:00",
-      "discovered_at": "2026-11-25T08:30:55.687129+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "49c56e9351d6988c",
-      "title": "Homa IR Test",
-      "summary": "heath is main things Discussion | Link",
-      "url": "https://www.producthunt.com/products/homa-ir-test",
-      "source": "www.producthunt.com",
-      "published": "2026-11-24T23:30:32-08:00",
-      "discovered_at": "2026-11-25T08:30:55.687236+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "02a1f2ff0efec4cd",
-      "title": "SteerLatch",
-      "summary": "Connect MCP-compatible AIs to your computer Discussion | Link",
-      "url": "https://www.producthunt.com/products/steerlatch",
-      "source": "www.producthunt.com",
-      "published": "2026-11-14T13:12:05-08:00",
-      "discovered_at": "2026-11-25T08:30:55.687475+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "19ed68ea9aa328a2",
-      "title": "RelayRunner",
-      "summary": "Open source router for GitHub Actions runners Discussion | Link",
-      "url": "https://www.producthunt.com/products/relayrunner",
-      "source": "www.producthunt.com",
-      "published": "2026-11-19T08:42:50-08:00",
-      "discovered_at": "2026-11-25T08:30:55.687588+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "e425ae0de2cd28f6",
-      "title": "MyClaw 3.0",
-      "summary": "Build an always-on AI team with shared memory Discussion | Link",
-      "url": "https://www.producthunt.com/products/myclaw-3-0",
-      "source": "www.producthunt.com",
-      "published": "2026-11-24T07:39:09-08:00",
-      "discovered_at": "2026-11-25T08:30:55.687803+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "b6e0dd5a2637bc94",
-      "title": "GibHub",
-      "summary": "Retrieve and compare Git versions Discussion | Link",
-      "url": "https://www.producthunt.com/products/gibhub-git-file-history",
-      "source": "www.producthunt.com",
-      "published": "2026-11-24T20:38:27-08:00",
-      "discovered_at": "2026-11-25T08:51:23.951482+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "41aa2a68cd08cead",
       "title": "Koed",
       "summary": "Supercharged Agents! Discussion | Link",
@@ -10998,6 +10866,138 @@
       "published": "Sun, 27 Dec 2026 05:05:00 +0000",
       "discovered_at": "2026-12-27T06:01:29.146283+00:00",
       "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "e9a276f071284b7b",
+      "title": "ElevenLabs Voice Design v4",
+      "summary": "Create realistic AI voices from a simple text description Discussion | Link",
+      "url": "https://www.producthunt.com/products/elevenlabs-academy",
+      "source": "www.producthunt.com",
+      "published": "2026-12-26T00:17:42-08:00",
+      "discovered_at": "2026-12-27T13:14:23.119543+00:00",
+      "score": 27.5,
+      "status": "new"
+    },
+    {
+      "id": "7e5fc516a6020915",
+      "title": "Product Hunt Wrapped 2026",
+      "summary": "Your year as a maker on Product Hunt, as a story Discussion | Link",
+      "url": "https://www.producthunt.com/products/product-hunt-wrapped-2025",
+      "source": "www.producthunt.com",
+      "published": "2026-12-04T02:05:39-08:00",
+      "discovered_at": "2026-12-27T13:14:23.119786+00:00",
+      "score": 26.8,
+      "status": "new"
+    },
+    {
+      "id": "643c24f2334acfe8",
+      "title": "Canva Dream Lab",
+      "summary": "Canva's rebuilt AI studio for image, video and audio Discussion | Link",
+      "url": "https://www.producthunt.com/products/canva",
+      "source": "www.producthunt.com",
+      "published": "2026-12-15T06:40:36-08:00",
+      "discovered_at": "2026-12-27T13:14:23.119244+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "0111f8279b841568",
+      "title": "KineForge Walker",
+      "summary": "Watch a small robot learn to walk, live in your browser Discussion | Link",
+      "url": "https://www.producthunt.com/products/kineforge-walker",
+      "source": "www.producthunt.com",
+      "published": "2026-12-26T00:33:41-08:00",
+      "discovered_at": "2026-12-27T13:14:23.119641+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "f62d395d16ecbf51",
+      "title": "Reverse API Engineer",
+      "summary": "Turn websites into typed API clients Discussion | Link",
+      "url": "https://www.producthunt.com/products/reverse-api-engineer",
+      "source": "www.producthunt.com",
+      "published": "2026-12-26T00:41:59-08:00",
+      "discovered_at": "2026-12-27T13:14:23.119419+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "e068d40c7bc6a2eb",
+      "title": "T3 Code v0.1.18",
+      "summary": "Run all your coding agents from one open source app Discussion | Link",
+      "url": "https://www.producthunt.com/products/t3-code",
+      "source": "www.producthunt.com",
+      "published": "2026-12-26T00:41:55-08:00",
+      "discovered_at": "2026-12-27T13:14:23.119593+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "86ccb02b58034053",
+      "title": "Blood Browser",
+      "summary": "A 26 MB headless browser written from scratch in Blood Discussion | Link",
+      "url": "https://www.producthunt.com/products/blood-browser",
+      "source": "www.producthunt.com",
+      "published": "2026-12-26T20:13:34-08:00",
+      "discovered_at": "2026-12-27T13:14:23.119093+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "b5f04aee6a323d9c",
+      "title": "Tower of HN",
+      "summary": "Walk into Hacker News and hear the comments out loud Discussion | Link",
+      "url": "https://www.producthunt.com/products/tower-of-hn",
+      "source": "www.producthunt.com",
+      "published": "2026-12-26T21:57:05-08:00",
+      "discovered_at": "2026-12-27T13:14:23.119312+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "b90ffcd979597ebb",
+      "title": "Traversal: Remote Desktop",
+      "summary": "Remote Desktop for Mac on iPhone Discussion | Link",
+      "url": "https://www.producthunt.com/products/traversal-remote-desktop",
+      "source": "www.producthunt.com",
+      "published": "2026-12-26T08:39:03-08:00",
+      "discovered_at": "2026-12-27T13:14:23.119367+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "83a3bc4cdfb898ea",
+      "title": "Hy4.1-flash",
+      "summary": "Tencent's cost-efficient 220B model, 1M context, with vision Discussion | Link",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b",
+      "source": "www.producthunt.com",
+      "published": "2026-12-23T21:17:01-08:00",
+      "discovered_at": "2026-12-27T13:14:23.119487+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "48606fa293981231",
+      "title": "whatthefuck.in",
+      "summary": "Everyday things, cut in half. A new chart every day. Discussion | Link",
+      "url": "https://www.producthunt.com/products/whatthefuck-in",
+      "source": "www.producthunt.com",
+      "published": "2026-12-26T08:46:28-08:00",
+      "discovered_at": "2026-12-27T13:14:23.119688+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "2ecbbcb5d7c2bad8",
+      "title": "Learning Loop Lab",
+      "summary": "AI with moving diagrams Discussion | Link",
+      "url": "https://www.producthunt.com/products/learning-loop-lab",
+      "source": "www.producthunt.com",
+      "published": "2026-12-26T10:28:51-08:00",
+      "discovered_at": "2026-12-27T13:14:23.119733+00:00",
+      "score": 22.2,
       "status": "new"
     }
   ]
