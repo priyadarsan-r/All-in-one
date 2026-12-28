@@ -1,28 +1,6 @@
 {
   "topics": [
     {
-      "id": "8550e4d4b48dbc14",
-      "title": "Sen Việt (VieLotus-IM)",
-      "summary": "Smart Bilingual input method for macOS, Windows, and Linux. Discussion | Link",
-      "url": "https://www.producthunt.com/products/sen-vi-t-vielotus-im",
-      "source": "www.producthunt.com",
-      "published": "2026-11-24T17:44:41-08:00",
-      "discovered_at": "2026-11-25T08:51:23.951951+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "5d9fbff370494290",
-      "title": "Continual-ARC",
-      "summary": "OpenClaw doesn't learn from experience. Does your agent? Discussion | Link",
-      "url": "https://www.producthunt.com/products/unify-5",
-      "source": "www.producthunt.com",
-      "published": "2026-11-10T15:48:03-08:00",
-      "discovered_at": "2026-11-25T08:51:23.952096+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "7adfd87020383f42",
       "title": "Hai",
       "summary": "Your AI assistant that actually makes the phone call Discussion | Link",
@@ -10998,6 +10976,28 @@
       "published": "2026-12-26T00:17:42-08:00",
       "discovered_at": "2026-12-27T22:15:39.124435+00:00",
       "score": 27.5,
+      "status": "new"
+    },
+    {
+      "id": "1c033789a31fcb1c",
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+      "source": "science.nasa.gov",
+      "published": "Mon, 28 Dec 2026 05:05:00 +0000",
+      "discovered_at": "2026-12-28T06:27:37.929955+00:00",
+      "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "ad26b059f08aa355",
+      "title": "Counting Down to 2027: Four",
+      "summary": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+      "source": "science.nasa.gov",
+      "published": "Mon, 28 Dec 2026 05:01:00 +0000",
+      "discovered_at": "2026-12-28T06:27:37.930140+00:00",
+      "score": 22.2,
       "status": "new"
     }
   ]
