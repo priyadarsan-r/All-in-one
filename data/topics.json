@@ -1,116 +1,6 @@
 {
   "topics": [
     {
-      "id": "3d8fe68f33029c6a",
-      "title": "Transept AI",
-      "summary": "Translate your book in your own voice and prove authorship Discussion | Link",
-      "url": "https://www.producthunt.com/products/transept-ai",
-      "source": "www.producthunt.com",
-      "published": "2026-11-25T08:34:15-08:00",
-      "discovered_at": "2026-11-26T08:37:13.116455+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "b9f9c9126b6cd82a",
-      "title": "DeskFleet",
-      "summary": "Run coding agents together across your team’s machines Discussion | Link",
-      "url": "https://www.producthunt.com/products/deskfleet",
-      "source": "www.producthunt.com",
-      "published": "2026-11-25T09:17:28-08:00",
-      "discovered_at": "2026-11-26T08:37:13.116571+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "2f207223aaa10f5e",
-      "title": "FocusHaze",
-      "summary": "Dim every window except the one you're working in Discussion | Link",
-      "url": "https://www.producthunt.com/products/focushaze",
-      "source": "www.producthunt.com",
-      "published": "2026-11-25T02:52:17-08:00",
-      "discovered_at": "2026-11-26T08:37:13.116718+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "276408553ddb3131",
-      "title": "OpenChat",
-      "summary": "Open-source live chat in your own Cloudflare account Discussion | Link",
-      "url": "https://www.producthunt.com/products/openchat-5",
-      "source": "www.producthunt.com",
-      "published": "2026-11-25T09:54:19-08:00",
-      "discovered_at": "2026-11-26T08:37:13.116785+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "6e7649e5917cee86",
-      "title": "Remora",
-      "summary": "The long-term memory layer for AI agents Discussion | Link",
-      "url": "https://www.producthunt.com/products/remora-6",
-      "source": "www.producthunt.com",
-      "published": "2026-11-25T10:28:50-08:00",
-      "discovered_at": "2026-11-26T08:37:13.116857+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "5e2dbe9977abc1f5",
-      "title": "Claude-Mem Cloud Sync",
-      "summary": "Switch devices. Keep your AI agents' memory. Discussion | Link",
-      "url": "https://www.producthunt.com/products/claude-mem",
-      "source": "www.producthunt.com",
-      "published": "2026-11-25T23:58:18-08:00",
-      "discovered_at": "2026-11-26T21:29:57.371631+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "864bdb96af65b813",
-      "title": "ServNook",
-      "summary": "XAMPP stopped at PHP 8.2. ServNook runs PHP 8.5 on Windows Discussion | Link",
-      "url": "https://www.producthunt.com/products/webhut",
-      "source": "www.producthunt.com",
-      "published": "2026-10-23T03:52:49-07:00",
-      "discovered_at": "2026-11-26T21:29:57.371384+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "b8a4214f42a4e2ba",
-      "title": "APOD: 2026 November 27 – The Moon Watchers",
-      "summary": "APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Moon Watchers [&#8230;]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-      "source": "science.nasa.gov",
-      "published": "Fri, 27 Nov 2026 05:05:00 +0000",
-      "discovered_at": "2026-11-27T08:29:14.393560+00:00",
-      "score": 28.2,
-      "status": "scripted"
-    },
-    {
-      "id": "f376800e44dd1b4e",
-      "title": "Wizstar R1",
-      "summary": "Seedance 2.0-level product videos at a lower cost Discussion | Link",
-      "url": "https://www.producthunt.com/products/wizstar",
-      "source": "www.producthunt.com",
-      "published": "2026-11-24T23:56:05-08:00",
-      "discovered_at": "2026-11-27T08:29:13.902710+00:00",
-      "score": 27.5,
-      "status": "new"
-    },
-    {
-      "id": "fa0940ab3ee6c98a",
-      "title": "Ploid",
-      "summary": "People search for AI agents, across 2B+ profiles Discussion | Link",
-      "url": "https://www.producthunt.com/products/ploid",
-      "source": "www.producthunt.com",
-      "published": "2026-11-26T13:06:26-08:00",
-      "discovered_at": "2026-11-27T08:29:13.902905+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
       "id": "756dca07a60f8e99",
       "title": "Espresso 27",
       "summary": "The web editor for people who love the Mac Discussion | Link",
@@ -10997,6 +10887,116 @@
       "source": "www.producthunt.com",
       "published": "2026-12-26T15:11:46-08:00",
       "discovered_at": "2026-12-29T19:56:31.841999+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "50906abfa80c7c5a",
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+      "source": "science.nasa.gov",
+      "published": "Wed, 30 Dec 2026 05:05:00 +0000",
+      "discovered_at": "2026-12-30T06:21:58.619851+00:00",
+      "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "da98a85b38ea6b07",
+      "title": "Step Code",
+      "summary": "StepFun’s coding agent for long-running tasks Discussion | Link",
+      "url": "https://www.producthunt.com/products/step-3-5-flash",
+      "source": "www.producthunt.com",
+      "published": "2026-12-28T19:06:07-08:00",
+      "discovered_at": "2026-12-30T06:21:58.138476+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "396107cc3c4b93b1",
+      "title": "Neuralis",
+      "summary": "Self-hosted AI operating system for your team and agents Discussion | Link",
+      "url": "https://www.producthunt.com/products/neuralis",
+      "source": "www.producthunt.com",
+      "published": "2026-11-17T06:25:32-08:00",
+      "discovered_at": "2026-12-30T06:21:58.138713+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "0df54dd02ef88446",
+      "title": "Mito Upload Your Existing Labs",
+      "summary": "Upload your last labs, get a cheaper retest plan Discussion | Link",
+      "url": "https://www.producthunt.com/products/mito-health",
+      "source": "www.producthunt.com",
+      "published": "2026-12-17T16:33:55-08:00",
+      "discovered_at": "2026-12-30T06:21:58.138791+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "00a084c078a4704e",
+      "title": "Perplexity Guardian 1 Decider",
+      "summary": "A fast security model that scores threats in one pass Discussion | Link",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
+      "source": "www.producthunt.com",
+      "published": "2026-12-16T11:43:11-08:00",
+      "discovered_at": "2026-12-30T06:21:58.138850+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "7b53571aeb62ef1c",
+      "title": "Invofox Field Provenance",
+      "summary": "See where every extracted value came from Discussion | Link",
+      "url": "https://www.producthunt.com/products/invofox",
+      "source": "www.producthunt.com",
+      "published": "2026-12-26T18:49:05-08:00",
+      "discovered_at": "2026-12-30T06:21:58.138897+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "b9bc90cb0be6cbc7",
+      "title": "Resaved",
+      "summary": "Every post you saved. One library on your Mac Discussion | Link",
+      "url": "https://www.producthunt.com/products/resaved",
+      "source": "www.producthunt.com",
+      "published": "2026-12-28T01:20:26-08:00",
+      "discovered_at": "2026-12-30T06:21:58.138960+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "7b6d1ec53965d863",
+      "title": "Geulsoe",
+      "summary": "A typewriter diary for 2027 that never leaves your PC Discussion | Link",
+      "url": "https://www.producthunt.com/products/geulsoe",
+      "source": "www.producthunt.com",
+      "published": "2026-12-28T11:46:49-08:00",
+      "discovered_at": "2026-12-30T06:21:58.139007+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "b00b161cc83b028c",
+      "title": "Counting Down to 2027: Two",
+      "summary": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+      "source": "science.nasa.gov",
+      "published": "Wed, 30 Dec 2026 05:00:00 +0000",
+      "discovered_at": "2026-12-30T06:21:58.620074+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "f18410d7a0b4f9a4",
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, [&#8230;]",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+      "source": "www.nasa.gov",
+      "published": "Tue, 29 Dec 2026 21:05:59 +0000",
+      "discovered_at": "2026-12-30T06:21:58.620158+00:00",
       "score": 22.2,
       "status": "new"
     }
