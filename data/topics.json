@@ -1,17 +1,6 @@
 {
   "topics": [
     {
-      "id": "756dca07a60f8e99",
-      "title": "Espresso 27",
-      "summary": "The web editor for people who love the Mac Discussion | Link",
-      "url": "https://www.producthunt.com/products/espresso-27",
-      "source": "www.producthunt.com",
-      "published": "2026-11-25T01:08:04-08:00",
-      "discovered_at": "2026-11-27T08:29:13.903033+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
       "id": "67123d5e04d0a441",
       "title": "Remove Silence",
       "summary": "Cut the silence from audio in your browser, free Discussion | Link",
@@ -2033,7 +2022,7 @@
       "published": "Fri, 04 Dec 2026 05:05:00 +0000",
       "discovered_at": "2026-12-04T07:55:11.636287+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "d43373bb6493fe2e",
@@ -2198,7 +2187,7 @@
       "published": "Fri, 04 Dec 2026 17:19:39 +0000",
       "discovered_at": "2026-12-04T20:48:36.715197+00:00",
       "score": 28.2,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "a2dd2d2601bde75e",
@@ -10679,7 +10668,7 @@
       "published": "2026-12-28T22:38:25-08:00",
       "discovered_at": "2026-12-29T19:56:31.842366+00:00",
       "score": 29.8,
-      "status": "new"
+      "status": "scripted"
     },
     {
       "id": "19af71a2378b698c",
@@ -10997,6 +10986,17 @@
       "source": "www.nasa.gov",
       "published": "Tue, 29 Dec 2026 21:05:59 +0000",
       "discovered_at": "2026-12-30T06:21:58.620158+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "7f31b33172b5bd7f",
+      "title": "Poolside Desktop Assistant",
+      "summary": "Run multiple coding agents on macOS Discussion | Link",
+      "url": "https://www.producthunt.com/products/poolside",
+      "source": "www.producthunt.com",
+      "published": "2026-12-22T03:52:46-08:00",
+      "discovered_at": "2026-12-30T06:51:06.128200+00:00",
       "score": 22.2,
       "status": "new"
     }
