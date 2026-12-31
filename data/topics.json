@@ -1,116 +1,6 @@
 {
   "topics": [
     {
-      "id": "d92d6f93af79c0ee",
-      "title": "Microsoft-Decision-1.1",
-      "summary": "Microsoft's decision model: calibrated, 2x faster, now GA Discussion | Link",
-      "url": "https://www.producthunt.com/products/microsoft-decision-1-1",
-      "source": "www.producthunt.com",
-      "published": "2026-11-17T10:45:46-08:00",
-      "discovered_at": "2026-11-28T08:04:29.716790+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "1ff379eeb94581c9",
-      "title": "Dex Telemetry",
-      "summary": "Open-source Datadog for analytics Discussion | Link",
-      "url": "https://www.producthunt.com/products/dex-by-exmergo",
-      "source": "www.producthunt.com",
-      "published": "2026-11-17T06:48:21-08:00",
-      "discovered_at": "2026-11-28T08:04:29.716924+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "35685c569542687e",
-      "title": "GrayPass",
-      "summary": "Verify who’s in control before agents make sensitive actions Discussion | Link",
-      "url": "https://www.producthunt.com/products/graypass",
-      "source": "www.producthunt.com",
-      "published": "2026-11-11T08:07:09-08:00",
-      "discovered_at": "2026-11-28T08:04:29.716992+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "524b4f07ee7ed71a",
-      "title": "Cognition SWE-2.1",
-      "summary": "A long-horizon coding model with a 10x faster Ultrafast mode Discussion | Link",
-      "url": "https://www.producthunt.com/products/cognition-swe-2-1",
-      "source": "www.producthunt.com",
-      "published": "2026-11-24T11:15:49-08:00",
-      "discovered_at": "2026-11-28T08:04:29.717192+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "2c1dc256b1841bd4",
-      "title": "overads.io",
-      "summary": "Marketing and GTM that run while you sleep Discussion | Link",
-      "url": "https://www.producthunt.com/products/overads-io",
-      "source": "www.producthunt.com",
-      "published": "2026-10-20T00:29:52-07:00",
-      "discovered_at": "2026-11-28T08:04:29.717253+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "1d754fc5ab86ef98",
-      "title": "ro",
-      "summary": "I won't bother you Discussion | Link",
-      "url": "https://www.producthunt.com/products/ro",
-      "source": "www.producthunt.com",
-      "published": "2026-11-22T09:21:43-08:00",
-      "discovered_at": "2026-11-28T08:04:29.717313+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "33c6e68ba55b1ccb",
-      "title": "Bento",
-      "summary": "Runnable lessons and interactive maps of GitHub repos Discussion | Link",
-      "url": "https://www.producthunt.com/products/bento-11",
-      "source": "www.producthunt.com",
-      "published": "2026-11-25T10:11:07-08:00",
-      "discovered_at": "2026-11-28T08:04:29.717370+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "601ecdec1d056dbb",
-      "title": "Stacktrace",
-      "summary": "Real-time steering and guardrails for AI agents Discussion | Link",
-      "url": "https://www.producthunt.com/products/stacktrace",
-      "source": "www.producthunt.com",
-      "published": "2026-11-27T14:38:05-08:00",
-      "discovered_at": "2026-11-28T08:04:29.717428+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "53af41abdca8b648",
-      "title": "OpenCrawl",
-      "summary": "Multiplayer for your coding agents Discussion | Link",
-      "url": "https://www.producthunt.com/products/opencrawl",
-      "source": "www.producthunt.com",
-      "published": "2026-11-27T14:38:08-08:00",
-      "discovered_at": "2026-11-28T08:04:29.717494+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "f9b82d561b55cea7",
-      "title": "Wender Desktop",
-      "summary": "A 100% free Paper alternative Discussion | Link",
-      "url": "https://www.producthunt.com/products/wender",
-      "source": "www.producthunt.com",
-      "published": "2026-11-27T09:15:03-08:00",
-      "discovered_at": "2026-11-28T20:00:44.110865+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
       "id": "2dabe7b5f78c0120",
       "title": "RankTheSearch",
       "summary": "Make the TikTok posts your buyers are already searching for Discussion | Link",
@@ -10997,6 +10887,116 @@
       "source": "www.nasa.gov",
       "published": "Wed, 30 Dec 2026 19:07:59 +0000",
       "discovered_at": "2026-12-31T06:18:00.356961+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "5adee81f2ec826be",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "source": "science.nasa.gov",
+      "published": "Thu, 31 Dec 2026 17:00:05 +0000",
+      "discovered_at": "2026-12-31T19:49:28.472610+00:00",
+      "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "6fde9b754f2b2e02",
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, [&#8230;]",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "source": "www.nasa.gov",
+      "published": "Thu, 31 Dec 2026 15:38:20 +0000",
+      "discovered_at": "2026-12-31T19:49:28.472865+00:00",
+      "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "81bb7e75feeed58b",
+      "title": "ActionMeshV2 by Meta",
+      "summary": "Turn a video into a moving 3D model Discussion | Link",
+      "url": "https://www.producthunt.com/products/meta",
+      "source": "www.producthunt.com",
+      "published": "2026-12-29T04:12:23-08:00",
+      "discovered_at": "2026-12-31T19:49:28.122911+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "ece645bfa0230daf",
+      "title": "Unsloth Creative Studio",
+      "summary": "Create images, video and audio with local AI Discussion | Link",
+      "url": "https://www.producthunt.com/products/unsloth",
+      "source": "www.producthunt.com",
+      "published": "2026-12-30T20:02:02-08:00",
+      "discovered_at": "2026-12-31T19:49:28.123416+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "af46772151ae053f",
+      "title": "Firecrawl People Search",
+      "summary": "Search 250M+ people directly in ChatGPT and Claude Discussion | Link",
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
+      "source": "www.producthunt.com",
+      "published": "2026-12-29T10:03:33-08:00",
+      "discovered_at": "2026-12-31T19:49:28.123536+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "0919d2abecdb0652",
+      "title": "Notion Custom Blocks",
+      "summary": "Build your own tools inside Notion by describing them Discussion | Link",
+      "url": "https://www.producthunt.com/products/notion",
+      "source": "www.producthunt.com",
+      "published": "2026-12-26T07:50:13-08:00",
+      "discovered_at": "2026-12-31T19:49:28.123295+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "081aff129fa307ee",
+      "title": "0security",
+      "summary": "Open source AI agents that find and fix security holes Discussion | Link",
+      "url": "https://www.producthunt.com/products/0security",
+      "source": "www.producthunt.com",
+      "published": "2026-12-30T09:01:50-08:00",
+      "discovered_at": "2026-12-31T19:49:28.123158+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "23dc0eb0950cc8fd",
+      "title": "Stem Fission by Meta",
+      "summary": "Split any song into vocals, drums, bass and the rest Discussion | Link",
+      "url": "https://www.producthunt.com/products/meta",
+      "source": "www.producthunt.com",
+      "published": "2026-12-30T04:14:35-08:00",
+      "discovered_at": "2026-12-31T19:49:28.123645+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "1b01f7994a8586dc",
+      "title": "Murror: Practice Care",
+      "summary": "Practice giving care, and feel it come back Discussion | Link",
+      "url": "https://www.producthunt.com/products/murror",
+      "source": "www.producthunt.com",
+      "published": "2026-02-25T23:18:32-08:00",
+      "discovered_at": "2026-12-31T19:49:28.123758+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "2cbe483fac02a253",
+      "title": "blood-dav",
+      "summary": "WebDAV in one binary. Written in Blood. Discussion | Link",
+      "url": "https://www.producthunt.com/products/blood-dav",
+      "source": "www.producthunt.com",
+      "published": "2026-12-30T05:38:47-08:00",
+      "discovered_at": "2026-12-31T19:49:28.123875+00:00",
       "score": 22.2,
       "status": "new"
     }
