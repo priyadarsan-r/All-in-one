@@ -1,72 +1,6 @@
 {
   "topics": [
     {
-      "id": "8077586743a1fe0b",
-      "title": "Tano",
-      "summary": "Korean vocabulary app that skips the words you know Discussion | Link",
-      "url": "https://www.producthunt.com/products/tano",
-      "source": "www.producthunt.com",
-      "published": "2026-11-22T10:47:43-08:00",
-      "discovered_at": "2026-11-28T08:04:29.716529+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "d81e947a35533d46",
-      "title": "Superrelay",
-      "summary": "One inbox for every app you ship, never priced per ticket Discussion | Link",
-      "url": "https://www.producthunt.com/products/superrelay",
-      "source": "www.producthunt.com",
-      "published": "2026-11-25T01:36:17-08:00",
-      "discovered_at": "2026-11-28T08:04:29.717062+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "31c39128dc245bf5",
-      "title": "Slopie",
-      "summary": "A free 3D map of every ski resort, in your browser Discussion | Link",
-      "url": "https://www.producthunt.com/products/slopie",
-      "source": "www.producthunt.com",
-      "published": "2026-11-16T18:25:31-08:00",
-      "discovered_at": "2026-11-28T08:04:29.717130+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "3cd871ed8e2100ae",
-      "title": "gutcheck",
-      "summary": "Check your gut against the internet, inside Claude Code Discussion | Link",
-      "url": "https://www.producthunt.com/products/gutcheck-2",
-      "source": "www.producthunt.com",
-      "published": "2026-11-24T01:46:30-08:00",
-      "discovered_at": "2026-11-28T08:04:29.716342+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "e339b3af55bf44f0",
-      "title": "DearDarling",
-      "summary": "A couples messenger with a mutual friend, Pip Discussion | Link",
-      "url": "https://www.producthunt.com/products/deardarling",
-      "source": "www.producthunt.com",
-      "published": "2026-11-07T21:39:19-08:00",
-      "discovered_at": "2026-11-28T08:04:29.716616+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "1d61f4b206f91f00",
-      "title": "airoom",
-      "summary": "An open-source control room for your Claude Code agents Discussion | Link",
-      "url": "https://www.producthunt.com/products/airoom",
-      "source": "www.producthunt.com",
-      "published": "2026-11-24T17:21:56-08:00",
-      "discovered_at": "2026-11-28T08:04:29.716716+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "d92d6f93af79c0ee",
       "title": "Microsoft-Decision-1.1",
       "summary": "Microsoft's decision model: calibrated, 2x faster, now GA Discussion | Link",
@@ -10997,6 +10931,72 @@
       "source": "www.producthunt.com",
       "published": "2026-12-28T01:30:53-08:00",
       "discovered_at": "2026-12-30T19:29:55.339333+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "07bb052fffe57d5a",
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. A Year [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "source": "science.nasa.gov",
+      "published": "Thu, 31 Dec 2026 05:05:00 +0000",
+      "discovered_at": "2026-12-31T06:18:00.356336+00:00",
+      "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "f098a96c389ff49b",
+      "title": "Snowy Chicago",
+      "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. [&#8230;]",
+      "url": "https://www.nasa.gov/image-article/snowy-chicago/",
+      "source": "www.nasa.gov",
+      "published": "Wed, 30 Dec 2026 16:33:12 +0000",
+      "discovered_at": "2026-12-31T06:18:00.357089+00:00",
+      "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "da5d1d43d4bc089a",
+      "title": "Counting Down to 2027: One",
+      "summary": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+      "source": "science.nasa.gov",
+      "published": "Thu, 31 Dec 2026 05:00:00 +0000",
+      "discovered_at": "2026-12-31T06:18:00.356543+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "c5afc4d8b530adc3",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting [&#8230;]",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "source": "www.nasa.gov",
+      "published": "Wed, 30 Dec 2026 19:21:39 +0000",
+      "discovered_at": "2026-12-31T06:18:00.356826+00:00",
+      "score": 25.2,
+      "status": "new"
+    },
+    {
+      "id": "f00205b41e1e1d71",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, [&#8230;]",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "source": "www.nasa.gov",
+      "published": "Wed, 30 Dec 2026 20:20:27 +0000",
+      "discovered_at": "2026-12-31T06:18:00.356682+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "a85bd2974283acca",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® [&#8230;]",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+      "source": "www.nasa.gov",
+      "published": "Wed, 30 Dec 2026 19:07:59 +0000",
+      "discovered_at": "2026-12-31T06:18:00.356961+00:00",
       "score": 22.2,
       "status": "new"
     }
