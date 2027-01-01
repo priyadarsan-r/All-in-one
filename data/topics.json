@@ -1,39 +1,6 @@
 {
   "topics": [
     {
-      "id": "2dabe7b5f78c0120",
-      "title": "RankTheSearch",
-      "summary": "Make the TikTok posts your buyers are already searching for Discussion | Link",
-      "url": "https://www.producthunt.com/products/rankthesearch",
-      "source": "www.producthunt.com",
-      "published": "2026-11-27T13:53:53-08:00",
-      "discovered_at": "2026-11-28T20:00:44.110292+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "73418ee1660e90f3",
-      "title": "NOVA",
-      "summary": "Development to deployment, and everything after. Discussion | Link",
-      "url": "https://www.producthunt.com/products/nova-26",
-      "source": "www.producthunt.com",
-      "published": "2026-11-27T05:04:35-08:00",
-      "discovered_at": "2026-11-28T20:00:44.110515+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
-      "id": "1f8cf38c24afe3ad",
-      "title": "Tallhorn",
-      "summary": "A native MongoDB® client where AI agents ask before writing Discussion | Link",
-      "url": "https://www.producthunt.com/products/tallhorn",
-      "source": "www.producthunt.com",
-      "published": "2026-11-22T05:31:17-08:00",
-      "discovered_at": "2026-11-28T20:00:44.110730+00:00",
-      "score": 22.2,
-      "status": "new"
-    },
-    {
       "id": "60f4d31e83afe249",
       "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
       "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark [&#8230;]",
@@ -10997,6 +10964,39 @@
       "source": "www.producthunt.com",
       "published": "2026-12-30T05:38:47-08:00",
       "discovered_at": "2026-12-31T19:49:28.123875+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "1f816da642c0682b",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts [&#8230;]",
+      "url": "https://www.nasa.gov/news-release/nasa/",
+      "source": "www.nasa.gov",
+      "published": "Fri, 01 Jan 2027 03:02:03 +0000",
+      "discovered_at": "2027-01-01T06:51:30.670426+00:00",
+      "score": 30.5,
+      "status": "new"
+    },
+    {
+      "id": "9e639e4d8bfc4f74",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated An [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "source": "science.nasa.gov",
+      "published": "Fri, 01 Jan 2027 05:05:00 +0000",
+      "discovered_at": "2027-01-01T06:51:30.670075+00:00",
+      "score": 28.2,
+      "status": "new"
+    },
+    {
+      "id": "0960709d0f1587c4",
+      "title": "2027 and Still Counting",
+      "summary": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "source": "science.nasa.gov",
+      "published": "Fri, 01 Jan 2027 05:00:00 +0000",
+      "discovered_at": "2027-01-01T06:51:30.670290+00:00",
       "score": 22.2,
       "status": "new"
     }
