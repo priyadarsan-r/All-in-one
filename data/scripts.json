@@ -6668,6 +6668,123 @@
       "created_at": "2026-12-31T06:52:04.189597+00:00",
       "status": "rendered",
       "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "narration": "Here's something worth discovering. NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act. On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation adva. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+          "visual_query": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+          "duration": 8
+        },
+        {
+          "text": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislativ",
+          "visual_query": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act"
+      ],
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-1f816da642c0682b",
+      "topic_id": "1f816da642c0682b",
+      "created_at": "2027-01-01T07:17:09.884090+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: Suncly for Agent Tool Assurance",
+      "narration": "Here's something worth discovering. Suncly for Agent Tool Assurance. Verify how your MCP tools actually behave Discussion | Link. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "Suncly for Agent Tool Assurance — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "Suncly for Agent Tool Assurance",
+          "visual_query": "Suncly for Agent Tool Assurance",
+          "duration": 8
+        },
+        {
+          "text": "Verify how your MCP tools actually behave Discussion | Link",
+          "visual_query": "Suncly for Agent Tool Assurance visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "Suncly for Agent Tool Assurance"
+      ],
+      "sources": [
+        "https://www.producthunt.com/products/suncly"
+      ],
+      "needs_human_review": true,
+      "id": "cd-f6f425bdcb26b321",
+      "topic_id": "f6f425bdcb26b321",
+      "created_at": "2027-01-01T07:17:09.884122+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+      "narration": "Here's something worth discovering. APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets. APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or phot. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+          "visual_query": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+          "duration": 8
+        },
+        {
+          "text": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education Abo",
+          "visual_query": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets"
+      ],
+      "sources": [
+        "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-ae9d73561fe5a0e0",
+      "topic_id": "ae9d73561fe5a0e0",
+      "created_at": "2027-01-01T07:17:09.884136+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
     }
   ]
 }
