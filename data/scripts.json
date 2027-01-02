@@ -6785,6 +6785,123 @@
       "created_at": "2027-01-01T07:17:09.884136+00:00",
       "status": "rendered",
       "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: APOD: 2027 January 2 – Galaxies in Space",
+      "narration": "Here's something worth discovering. APOD: 2027 January 2 – Galaxies in Space. APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph . The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "APOD: 2027 January 2 – Galaxies in Space — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "APOD: 2027 January 2 – Galaxies in Space",
+          "visual_query": "APOD: 2027 January 2 – Galaxies in Space",
+          "duration": 8
+        },
+        {
+          "text": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Disc",
+          "visual_query": "APOD: 2027 January 2 – Galaxies in Space visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "APOD: 2027 January 2 – Galaxies in Space"
+      ],
+      "sources": [
+        "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-9385114712169599",
+      "topic_id": "9385114712169599",
+      "created_at": "2027-01-02T06:48:21.751663+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: Invenio",
+      "narration": "Here's something worth discovering. Invenio. Offline AI search for videos, photos & faces on Mac Discussion | Link. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "Invenio — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "Invenio",
+          "visual_query": "Invenio",
+          "duration": 8
+        },
+        {
+          "text": "Offline AI search for videos, photos & faces on Mac Discussion | Link",
+          "visual_query": "Invenio visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "Invenio"
+      ],
+      "sources": [
+        "https://www.producthunt.com/products/invenio"
+      ],
+      "needs_human_review": true,
+      "id": "cd-425665711e43e8a9",
+      "topic_id": "425665711e43e8a9",
+      "created_at": "2027-01-02T06:48:21.751694+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
+    },
+    {
+      "hook": "You probably haven't seen this: NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+      "narration": "Here's something worth discovering. NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life. In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study. The details are worth exploring, and the original source is linked for you to check. Follow CurioDaily for more discoveries.",
+      "caption": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life — a CurioDaily discovery. Check the original source.",
+      "hashtags": [
+        "#CurioDaily",
+        "#DidYouKnow",
+        "#Discovery"
+      ],
+      "scenes": [
+        {
+          "text": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+          "visual_query": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+          "duration": 8
+        },
+        {
+          "text": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of inter",
+          "visual_query": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life visual",
+          "duration": 10
+        },
+        {
+          "text": "Explore the original source",
+          "visual_query": "cinematic abstract background",
+          "duration": 8
+        }
+      ],
+      "claims_to_verify": [
+        "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life"
+      ],
+      "sources": [
+        "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/"
+      ],
+      "needs_human_review": true,
+      "id": "cd-c267f319e8a60e06",
+      "topic_id": "c267f319e8a60e06",
+      "created_at": "2027-01-02T06:48:21.751707+00:00",
+      "status": "rendered",
+      "category": "curiosity_science"
     }
   ]
 }
