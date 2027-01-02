@@ -1,116 +1,6 @@
 {
   "topics": [
     {
-      "id": "f4d2a03cf998dee9",
-      "title": "Trophy 2.0",
-      "summary": "AI lifecycle marketing agents for consumer apps Discussion | Link",
-      "url": "https://www.producthunt.com/products/trophy-1-0",
-      "source": "www.producthunt.com",
-      "published": "2026-11-27T05:32:35-08:00",
-      "discovered_at": "2026-11-30T08:19:03.009561+00:00",
-      "score": 27.5,
-      "status": "new"
-    },
-    {
-      "id": "daea4fd5b62f9336",
-      "title": "Afterbuzz",
-      "summary": "Caffeine tracking that shows what's left in you at bedtime Discussion | Link",
-      "url": "https://www.producthunt.com/products/afterbuzz",
-      "source": "www.producthunt.com",
-      "published": "2026-11-29T17:39:55-08:00",
-      "discovered_at": "2026-11-30T08:19:03.010496+00:00",
-      "score": 26.0,
-      "status": "new"
-    },
-    {
-      "id": "892b5dc581a30244",
-      "title": "nullfar",
-      "summary": "Browser video calls over encrypted WebRTC with 0 setup Discussion | Link",
-      "url": "https://www.producthunt.com/products/nullfar",
-      "source": "www.producthunt.com",
-      "published": "2026-11-29T11:52:08-08:00",
-      "discovered_at": "2026-11-30T08:19:03.009697+00:00",
-      "score": 25.2,
-      "status": "new"
-    },
-    {
-      "id": "05aaf0ff3ff581d4",
-      "title": "AEOsome",
-      "summary": "Helps stores get their products recommended by AI Discussion | Link",
-      "url": "https://www.producthunt.com/products/aeosome",
-      "source": "www.producthunt.com",
-      "published": "2026-11-23T10:08:21-08:00",
-      "discovered_at": "2026-11-30T08:19:03.009302+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "0697bb986dff53c5",
-      "title": "HeyArlo",
-      "summary": "Your app can now sell, demo and support itself Discussion | Link",
-      "url": "https://www.producthunt.com/products/heyarlo",
-      "source": "www.producthunt.com",
-      "published": "2026-11-28T00:54:52-08:00",
-      "discovered_at": "2026-11-30T08:19:03.009759+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "12fdfbdbdfcb3d3c",
-      "title": "Nobody Knows My App",
-      "summary": "The shortest way from an app to its ad Discussion | Link",
-      "url": "https://www.producthunt.com/products/nobody-knows-my-app-nykma",
-      "source": "www.producthunt.com",
-      "published": "2026-11-22T13:56:06-08:00",
-      "discovered_at": "2026-11-30T08:19:03.010076+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "c8638fd4bdbe0620",
-      "title": "DeskFit",
-      "summary": "Your AI movement alarm and accountability app Discussion | Link",
-      "url": "https://www.producthunt.com/products/deskfit",
-      "source": "www.producthunt.com",
-      "published": "2026-11-18T20:08:43-08:00",
-      "discovered_at": "2026-11-30T08:19:03.010134+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "aa4347dae2ff0556",
-      "title": "SIGSHIP",
-      "summary": "The go/no-go check for AI-built apps Discussion | Link",
-      "url": "https://www.producthunt.com/products/sigship",
-      "source": "www.producthunt.com",
-      "published": "2026-11-08T01:22:58-08:00",
-      "discovered_at": "2026-11-30T08:19:03.010261+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "2e93ea384ed74c70",
-      "title": "Dekho UI Models",
-      "summary": "On-device icon recognition models for desktop agents Discussion | Link",
-      "url": "https://www.producthunt.com/products/dekho-ui-models",
-      "source": "www.producthunt.com",
-      "published": "2026-11-29T13:50:21-08:00",
-      "discovered_at": "2026-11-30T08:19:03.010644+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
-      "id": "1fce8b0128df3452",
-      "title": "Adject 3.0",
-      "summary": "AI agent for product data, listings and visuals Discussion | Link",
-      "url": "https://www.producthunt.com/products/adject",
-      "source": "www.producthunt.com",
-      "published": "2026-11-29T07:47:37-08:00",
-      "discovered_at": "2026-11-30T08:19:03.010767+00:00",
-      "score": 24.5,
-      "status": "new"
-    },
-    {
       "id": "e1e2b1555a86bd43",
       "title": "August Cyber",
       "summary": "Find and fix real security bugs in your software Discussion | Link",
@@ -10997,6 +10887,116 @@
       "source": "www.producthunt.com",
       "published": "2026-12-31T19:19:51-08:00",
       "discovered_at": "2027-01-02T06:08:59.637053+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "e0c06ba7d2d3a547",
+      "title": "Pastry",
+      "summary": "A Mac design app you share with Claude, Codex and Cursor Discussion | Link",
+      "url": "https://www.producthunt.com/products/pastry-2",
+      "source": "www.producthunt.com",
+      "published": "2026-12-30T23:16:57-08:00",
+      "discovered_at": "2027-01-02T13:40:55.972357+00:00",
+      "score": 29.8,
+      "status": "new"
+    },
+    {
+      "id": "7962b3b5d5e07f54",
+      "title": "Lusor",
+      "summary": "Let your AI agent use real apps on iPhone and Android Discussion | Link",
+      "url": "https://www.producthunt.com/products/lusor",
+      "source": "www.producthunt.com",
+      "published": "2027-01-01T14:18:37-08:00",
+      "discovered_at": "2027-01-02T13:40:55.972294+00:00",
+      "score": 24.5,
+      "status": "new"
+    },
+    {
+      "id": "8eaf4bc864132d4f",
+      "title": "TypeKite",
+      "summary": "The AI keyboard that asks before it changes your text Discussion | Link",
+      "url": "https://www.producthunt.com/products/typekite",
+      "source": "www.producthunt.com",
+      "published": "2027-01-01T08:04:45-08:00",
+      "discovered_at": "2027-01-02T13:40:55.972164+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "7c699ba5cfaf148b",
+      "title": "Repertoire",
+      "summary": "Find and reuse your Claude Code, Codex and Cursor prompts Discussion | Link",
+      "url": "https://www.producthunt.com/products/repertoire-2",
+      "source": "www.producthunt.com",
+      "published": "2026-12-30T11:12:23-08:00",
+      "discovered_at": "2027-01-02T13:40:55.972410+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "bac5a928710e387b",
+      "title": "Timbrel",
+      "summary": "Split any song into stems and play your part Discussion | Link",
+      "url": "https://www.producthunt.com/products/timbrel",
+      "source": "www.producthunt.com",
+      "published": "2027-01-01T08:11:46-08:00",
+      "discovered_at": "2027-01-02T13:40:55.972458+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "304c0675bae418b0",
+      "title": "Fluid",
+      "summary": "GPU machines for AI agents that you can pause and fork Discussion | Link",
+      "url": "https://www.producthunt.com/products/fluid-8",
+      "source": "www.producthunt.com",
+      "published": "2027-01-01T14:31:46-08:00",
+      "discovered_at": "2027-01-02T13:40:55.972502+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "12141cf2f6bddb41",
+      "title": "Spotter",
+      "summary": "See every window on your Mac, and where it is Discussion | Link",
+      "url": "https://www.producthunt.com/products/spotter-7",
+      "source": "www.producthunt.com",
+      "published": "2026-12-31T10:42:32-08:00",
+      "discovered_at": "2027-01-02T13:40:55.972544+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "9b34c6b958e20ae5",
+      "title": "Agent Doctor",
+      "summary": "Your AI agent got it wrong. Let a domain expert fix it. Discussion | Link",
+      "url": "https://www.producthunt.com/products/agent-doctor",
+      "source": "www.producthunt.com",
+      "published": "2026-12-25T00:09:47-08:00",
+      "discovered_at": "2027-01-02T13:40:55.972586+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "b7a46781f1d7208d",
+      "title": "iClare Mail",
+      "summary": "Open-source email client with an AI agent you control Discussion | Link",
+      "url": "https://www.producthunt.com/products/iclare-mail",
+      "source": "www.producthunt.com",
+      "published": "2027-01-01T19:11:47-08:00",
+      "discovered_at": "2027-01-02T13:40:55.972630+00:00",
+      "score": 22.2,
+      "status": "new"
+    },
+    {
+      "id": "6cd838dba633b63b",
+      "title": "Memo",
+      "summary": "One memory for every agent you use Discussion | Link",
+      "url": "https://www.producthunt.com/products/memo-20",
+      "source": "www.producthunt.com",
+      "published": "2026-12-31T15:13:07-08:00",
+      "discovered_at": "2027-01-02T13:40:55.972672+00:00",
       "score": 22.2,
       "status": "new"
     }
